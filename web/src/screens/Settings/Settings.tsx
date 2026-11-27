@@ -27,6 +27,7 @@ import {
   Icon,
   LangSelect,
   Popup,
+  QrPopup,
   share,
   toast,
   useData,
@@ -223,6 +224,7 @@ export default function Settings(_props: ScreenProps) {
       document.getElementById("install")?.scrollIntoView({ block: "center" });
   }, [pop, navId]);
   const shareLink = appUrl();
+  const [qr, setQr] = useState(false);
   // everything forgotten, the app starts as on a first visit
   const reset = () => {
     resetAll();
@@ -299,6 +301,12 @@ export default function Settings(_props: ScreenProps) {
             <Icon name="share" />
             {t("share_send")}
           </button>
+          {/* to show to the people next to you, without having their number */}
+          <button className="linkbtn" type="button" onClick={() => setQr(true)}>
+            <Icon name="qr" />
+            {t("qr_show")}
+          </button>
+          {qr && <QrPopup title="Rotaract Events" url={shareLink} onClose={() => setQr(false)} />}
         </div>
       </section>
       <section className="glass">

@@ -13,6 +13,7 @@
 @import "./components/Links/Links.css";
 @import "./components/Subscribe/Subscribe.feeds.css";
 @import "./components/Popup/Popup.css";
+@import "./components/Share/Share.css";
 @import "./components/Toast/Toast.css";
 @import "./components/Festive/Festive.css";
 @import "./screens/Settings/Settings.css";

@@ -1,6 +1,6 @@
 // The club screen, with the fixture's clubs (clock: 2026-11-11 10:00).
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from "vitest";
-import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { fixture } from "../../test/fixture";
 import { t, tx } from "../../i18n";
 import { getData, initData, loadData } from "../../lib/data";
@@ -153,22 +153,29 @@ describe("club screen", () => {
     expect(document.querySelector("dialog")).toBeNull();
   });
 
-  it("share: navigator.share with the club's share page, else the clipboard and a toast", async () => {
+  it("share: a popup; the club's share page by the share sheet, copied, or as a QR code", async () => {
+    const page = new URL("c/luzern.html", location.href).href;
     const share = vi.fn(async () => {});
     Object.defineProperty(navigator, "share", { value: share, configurable: true });
     show("luzern");
-    await act(async () => {
+    const pick = async (name: string) => {
       fireEvent.click(screen.getByRole("button", { name: "Share" }));
-    });
-    expect(share).toHaveBeenCalledWith({ title: "Rotaract Luzern", url: new URL("c/luzern.html", location.href).href });
-    Object.defineProperty(navigator, "share", { value: undefined, configurable: true });
+      await act(async () => {
+        fireEvent.click(screen.getByRole("button", { name, hidden: true }));
+      });
+    };
+    await pick("Send to someone");
+    expect(share).toHaveBeenCalledWith({ title: "Rotaract Luzern", url: page, text: undefined });
     const writeText = vi.fn(async () => {});
     Object.defineProperty(navigator, "clipboard", { value: { writeText }, configurable: true });
-    await act(async () => {
-      fireEvent.click(screen.getByRole("button", { name: "Share" }));
-    });
-    expect(writeText).toHaveBeenCalledWith(new URL("c/luzern.html", location.href).href);
+    await pick("Copy link");
+    expect(writeText).toHaveBeenCalledWith(page);
     expect(screen.getByRole("status").textContent).toBe("Link copied");
+    Object.defineProperty(navigator, "share", { value: undefined, configurable: true });
+    await pick("QR code");
+    const qr = screen.getByRole("img", { name: "QR code", hidden: true });
+    await waitFor(() => expect(qr.querySelector("svg path")).not.toBeNull());
+    screen.getByText(page);
   });
 
   it("bern: projects, pictures of its past events when it has no photos of its own", () => {

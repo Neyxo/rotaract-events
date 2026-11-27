@@ -145,15 +145,7 @@
     flex-wrap: wrap;
   }
 }
-/* the share popup: one full-width button per way to share */
-.sharepop .btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  text-decoration: none;
-}
-/* its second page: the story pictures to choose from, two to a row; a tile shimmers until its picture is drawn */
+/* the share popup's story page: the story pictures to choose from, two to a row; a tile shimmers until its picture is drawn */
 .storygrid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);

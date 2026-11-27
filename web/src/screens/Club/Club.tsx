@@ -21,7 +21,7 @@ import {
   NextUp,
   Popup,
   Rich,
-  share,
+  SharePopup,
   toast,
   GoPlace,
   MorphHead,
@@ -46,16 +46,20 @@ function IconLink({ name, to, label }: { name: IconName; to: string; label: stri
 
 /** the club's own share page (c/<id>.html, with its own link preview), shared like an event */
 function ShareButton({ c }: { c: ClubT }) {
+  const [open, setOpen] = useState(false);
   return (
-    <button
-      className="btn glass ic"
-      type="button"
-      aria-label={t("share")}
-      title={t("share")}
-      onClick={() => void share({ title: c.name, url: shareUrl({ club: c.id }) })}
-    >
-      <Icon name="share" />
-    </button>
+    <>
+      <button
+        className="btn glass ic"
+        type="button"
+        aria-label={t("share")}
+        title={t("share")}
+        onClick={() => setOpen(true)}
+      >
+        <Icon name="share" />
+      </button>
+      {open && <SharePopup title={c.name} url={shareUrl({ club: c.id })} onClose={() => setOpen(false)} />}
+    </>
   );
 }
 

@@ -14,7 +14,7 @@ import {
   Icon,
   PillarPic,
   QaList,
-  share,
+  SharePopup,
   useData,
   useEventListener,
   Sh,
@@ -31,16 +31,17 @@ const CLOSED_COLOR = BRAND.cranberry;
 
 /** the top bar's share button on this screen (App's route table puts it there) */
 export function ShareButton() {
+  const [open, setOpen] = useState(false);
   return (
-    <button
-      className="hbtn"
-      type="button"
-      title={t("ab_share")}
-      onClick={() => void share({ title: t("ab_title"), text: t("ab_lead"), url: shareUrl("about") })}
-    >
-      <Icon name="share" />
-      <span>{t("share")}</span>
-    </button>
+    <>
+      <button className="hbtn" type="button" title={t("ab_share")} onClick={() => setOpen(true)}>
+        <Icon name="share" />
+        <span>{t("share")}</span>
+      </button>
+      {open && (
+        <SharePopup title={t("ab_title")} text={t("ab_lead")} url={shareUrl("about")} onClose={() => setOpen(false)} />
+      )}
+    </>
   );
 }
 

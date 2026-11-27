@@ -341,6 +341,7 @@ test.describe("dialogs", () => {
     });
     await page.goto("./#/club/luzern");
     await page.locator(".chero").getByRole("button", { name: "Share" }).click();
+    await page.getByRole("button", { name: "Copy link" }).click();
     const toast = page.locator("#toast");
     await expect(toast).toHaveText("Link copied");
     await settle(page);

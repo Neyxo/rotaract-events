@@ -157,6 +157,8 @@ const en = {
   copied: "Link copied",
   rerun: "Show the welcome steps again",
   copy_link: "Copy link",
+  qr_code: "QR code",
+  qr_show: "Show QR code",
   reset: "Reset the app",
   reset_q:
     "Delete your clubs, saved events and all settings on this device? The app then starts like the first time. Calendars you subscribed to stay in your calendar.",

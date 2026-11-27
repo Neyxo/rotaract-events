@@ -156,6 +156,8 @@ const de: Messages = {
   copied: "Link kopiert",
   rerun: "Einführung nochmals anzeigen",
   copy_link: "Link kopieren",
+  qr_code: "QR-Code",
+  qr_show: "QR-Code zeigen",
   reset: "App zurücksetzen",
   reset_q:
     "Deine Clubs, gemerkten Events und alle Einstellungen auf diesem Gerät löschen? Danach startet die App wie beim ersten Mal. Abonnierte Kalender bleiben in deiner Kalender-App.",

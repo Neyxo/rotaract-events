@@ -27,7 +27,7 @@ A screen is `web/src/screens/<Name>/<Name>.tsx`, with `<Name>.css` listed in `ap
 - Links are hashes: `href("event", id)`, `href("club", id)`, `href("discover", null, "clubs=bern")` (`lib/route`).
 - In-page anchors (`#main`, `#results`, settings `#install`) would change the route: use `inPageLink("results")` (`src/router`).
 - Leave the URL with `navigate()`. Discover writes its filters back with `replaceQuery(params)`.
-- Share buttons: `shareUrl({ event: id })`, `shareUrl({ club: id })` or `shareUrl("about")` (`lib/share`).
+- Share buttons: `shareUrl({ event: id })`, `shareUrl({ club: id })` or `shareUrl("about")` (`lib/share`), opened in `<SharePopup>` (Send, Copy link, QR code; extra buttons as children). `<QrPopup>` alone shows a link's QR code (Settings, for the app). The QR code is drawn on the spot by `uqr`, loaded with the first one.
 
 ## Shared pieces
 

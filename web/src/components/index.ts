@@ -3,6 +3,7 @@ export { Icon, ICON, type IconName } from "./Icon";
 export { TopBar, Tabs, type Active } from "./Chrome/Chrome";
 export { Toast, toast, type ToastAction } from "./Toast/Toast";
 export { Popup } from "./Popup/Popup";
+export { SharePopup, QrPopup } from "./Share/Share";
 export { EventCard, NewIds, StarButton, DatePane, DeadlineTag, NextUp, Status, Skel } from "./Event/Event";
 export { ClubMark, ClubLabel, ClubChip, ClubChips, clubLabel } from "./Club/Club";
 export {

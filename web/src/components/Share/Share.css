@@ -1,0 +1,29 @@
+/* the share popup: one full-width button per way to share */
+.sharepop .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+}
+/* the QR code: square, as wide as the popup allows, white with its own margin in both themes; the space is kept while uqr loads */
+.ob .qr {
+  aspect-ratio: 1;
+  width: min(100%, 360px);
+  margin: 4px auto 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+.ob .qr svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.ob .qrurl {
+  margin: 10px 0 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}

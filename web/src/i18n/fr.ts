@@ -156,6 +156,8 @@ const fr: Messages = {
   copied: "Lien copié",
   rerun: "Revoir les étapes de bienvenue",
   copy_link: "Copier le lien",
+  qr_code: "Code QR",
+  qr_show: "Afficher le code QR",
   reset: "Réinitialiser l'app",
   reset_q:
     "Supprimer vos clubs, vos événements enregistrés et tous les réglages sur cet appareil ? L'app redémarre ensuite comme la première fois. Les calendriers auxquels vous êtes abonné restent dans votre calendrier.",

@@ -264,8 +264,15 @@ test.describe("member", () => {
     await expect(page.locator("main h1")).toHaveText("Rotaract Luzern");
     await expect(page.locator(".aboutc .with a.chip[href='#/club/sempachersee']")).toBeVisible();
     await page.locator(".chero").getByRole("button", { name: "Share" }).click();
+    await page.getByRole("button", { name: "Copy link" }).click();
     await expect(page.locator("#toast")).toHaveText("Link copied");
     expect(await copied(page)).toBe(new URL("c/luzern.html", page.url()).href);
+    // the QR code, drawn on the spot, with the same link under it
+    await page.locator(".chero").getByRole("button", { name: "Share" }).click();
+    await page.getByRole("button", { name: "QR code" }).click();
+    await expect(page.locator("dialog.ob[open] .qr svg path")).toBeAttached();
+    await expect(page.locator("dialog.ob[open] .qrurl")).toHaveText(new URL("c/luzern.html", page.url()).href);
+    await page.getByRole("button", { name: "Close" }).click();
     await page.locator(".cstick a.go").click();
     const popup = page.locator("dialog.ob[open]");
     await expect(popup).toBeVisible();

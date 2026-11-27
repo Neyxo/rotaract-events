@@ -89,14 +89,15 @@ describe("about", () => {
     expect(img.getAttribute("referrerpolicy")).toBe("no-referrer");
   });
 
-  it("shares the about page from the top bar: copies the link and says so without Web Share", async () => {
+  it("shares the about page from the top bar: a popup; copying the link says so", async () => {
     const writeText = vi.fn(async () => {});
     vi.stubGlobal("navigator", { ...navigator, share: undefined, clipboard: { writeText } });
     render(<Host />);
     const btn = screen.getByRole("button", { name: "Share" });
     expect(btn.title).toBe("Share this page");
+    fireEvent.click(btn);
     await act(async () => {
-      fireEvent.click(btn);
+      fireEvent.click(screen.getByRole("button", { name: "Copy link", hidden: true }));
     });
     expect(writeText).toHaveBeenCalledWith(expect.stringMatching(/\/s\/en\/about\.html$/));
     await waitFor(() => expect(screen.getByRole("status").textContent).toBe("Link copied"));

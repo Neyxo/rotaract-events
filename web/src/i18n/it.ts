@@ -155,6 +155,8 @@ const it: Messages = {
   copied: "Link copiato",
   rerun: "Mostra di nuovo i passi di benvenuto",
   copy_link: "Copia link",
+  qr_code: "Codice QR",
+  qr_show: "Mostra codice QR",
   reset: "Reimposta l'app",
   reset_q:
     "Eliminare i tuoi club, gli eventi salvati e tutte le impostazioni su questo dispositivo? L'app riparte poi come la prima volta. I calendari a cui sei abbonato restano nel tuo calendario.",

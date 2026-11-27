@@ -73,6 +73,8 @@ const be: Partial<Messages> = {
     "Hey, lueg dr mau Rotaract Events aa: D App zeigt aui Rotaract-Aaläss i dr Schwyz, u du chasch d Kaländer abonniere. Vo Rotaracter für Rotaracter.",
   copy: "Kopiere",
   copy_link: "Link kopiere",
+  qr_code: "QR-Code",
+  qr_show: "QR-Code zeige",
   reset: "App zrüggsetzä",
   reset_yes: "Ja, aues lösche",
   ob_welcome: "Grüessech 👋",

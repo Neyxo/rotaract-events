@@ -20,9 +20,8 @@ import {
   IcsLink,
   StarButton,
   Status,
-  copy,
   Popup,
-  share,
+  SharePopup,
   shareStory,
   GoPlace,
   MorphHead,
@@ -97,57 +96,48 @@ function StoryPicker({ e, lead, onPick }: { e: Ev; lead: ClubT; onPick: (picture
 
 /** Where to share the event: on a phone a story picture or LinkedIn; the system's share sheet (where there is one), or the copied link.
  *  The link is e/<id>.html: a small page with the event's link preview that forwards into the app. */
-function SharePopup({ e, lead, onClose }: { e: Ev; lead: ClubT; onClose: () => void }) {
+function EventShare({ e, lead, onClose }: { e: Ev; lead: ClubT; onClose: () => void }) {
   const url = shareUrl({ event: e.id });
   const text = `${e.title} · ${fmt.full.format(new Date(e.start))}${e.location ? " · " + e.location : ""}`;
   const phone = window.matchMedia?.("(pointer: coarse)").matches;
   const [picking, setPicking] = useState(false);
-  const then = (go: Promise<unknown>) => {
-    void go;
-    onClose();
-  };
   if (picking)
     return (
       <Popup title="Instagram Story" onClose={onClose} back={() => setPicking(false)}>
         {/* shareStory inside the tap: it copies the link while the tap still counts, then waits for the picture */}
-        <StoryPicker e={e} lead={lead} onPick={(picture) => then(shareStory(picture, url))} />
+        <StoryPicker
+          e={e}
+          lead={lead}
+          onPick={(picture) => {
+            void shareStory(picture, url);
+            onClose();
+          }}
+        />
       </Popup>
     );
   return (
-    <Popup title={t("share")} onClose={onClose}>
-      <div className="choice sharepop">
-        {/* phones (touch screens) only: a story is posted from the Instagram app; a desktop shares by the link */}
-        {phone ? (
-          <>
-            <button className="btn big alt" type="button" onClick={() => setPicking(true)}>
-              <Icon name="instagram" />
-              Instagram Story
-            </button>
-            {/* LinkedIn reads the preview (title, picture) from the share page itself */}
-            <a
-              className="btn big alt"
-              href={"https://www.linkedin.com/sharing/share-offsite/?url=" + encodeURIComponent(url)}
-              target="_blank"
-              rel="noopener"
-              onClick={onClose}
-            >
-              <Icon name="linkedin" />
-              LinkedIn
-            </a>
-          </>
-        ) : null}
-        {"share" in navigator ? (
-          <button className="btn big alt" type="button" onClick={() => then(share({ title: e.title, text, url }))}>
-            <Icon name="share" />
-            {t("share_send")}
+    <SharePopup title={e.title} text={text} url={url} onClose={onClose}>
+      {/* phones (touch screens) only: a story is posted from the Instagram app; a desktop shares by the link */}
+      {phone ? (
+        <>
+          <button className="btn big alt" type="button" onClick={() => setPicking(true)}>
+            <Icon name="instagram" />
+            Instagram Story
           </button>
-        ) : null}
-        <button className="btn big alt" type="button" onClick={() => then(copy(url))}>
-          <Icon name="ext" />
-          {t("copy_link")}
-        </button>
-      </div>
-    </Popup>
+          {/* LinkedIn reads the preview (title, picture) from the share page itself */}
+          <a
+            className="btn big alt"
+            href={"https://www.linkedin.com/sharing/share-offsite/?url=" + encodeURIComponent(url)}
+            target="_blank"
+            rel="noopener"
+            onClick={onClose}
+          >
+            <Icon name="linkedin" />
+            LinkedIn
+          </a>
+        </>
+      ) : null}
+    </SharePopup>
   );
 }
 
@@ -249,7 +239,7 @@ function Detail({ e }: { e: Ev }) {
         {e.members ? <p className="desc">{t("members_note")}</p> : null}
         {e.layer === "rotary" ? <p className="desc">{t("rotary_note")}</p> : null}
       </article>
-      {sharing && <SharePopup e={e} lead={lead} onClose={() => setSharing(false)} />}
+      {sharing && <EventShare e={e} lead={lead} onClose={() => setSharing(false)} />}
       {polaris ? null : <HelpLinks keys={["intl"]} />}
       <Sh>{t("more_events")}</Sh>
       {more.map((x, i) => (
