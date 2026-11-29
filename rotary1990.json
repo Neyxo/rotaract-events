@@ -25,7 +25,7 @@
    "description": "",
    "image": "https://rotary1990.ch/media/cache/rotary_website_event_grid/2539148680.jpg",
    "organiser": "Rotary Thun",
-   "registration": "Anmeldung bis: 29.11.2026 12:00"
+   "registration": ""
   },
   "first_seen": "20261111T095123Z",
   "modified": "20261111T095123Z",
@@ -604,21 +604,21 @@
  "222720": {
   "detail": {
    "description": "",
-   "image": "https://rotary1990.ch/media/cache/rotary_website_event_grid/6afd4084d7910.png",
+   "image": "https://rotary1990.ch/media/cache/rotary_website_event_grid/6b0bf9a0cdcd4.png",
    "organiser": "Rotary Fribourg-Sarine",
    "registration": ""
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261118T101703Z",
-  "sequence": 1,
+  "modified": "20261129T103402Z",
+  "sequence": 2,
   "status": "active",
   "vevent": [
    "UID:polaris-222720@rotary.ch",
-   "SUMMARY:REPORTE à décembre - Action en faveur de Diabète Fribourg - 50 ans !",
+   "SUMMARY:REPORTE au 16 décembre 2026 - Action en faveur de Diabète Fribourg - 50 ans !",
    "LOCATION:Marché de Fribourg - Rue de Romont",
    "URL:https://fribourg-sarine.rotary1990.ch/de/agenda/show/222720",
-   "DTSTART;TZID=Europe/Zurich:20261118T080000",
-   "DTEND;TZID=Europe/Zurich:20261209T140000"
+   "DTSTART;TZID=Europe/Zurich:20261216T080000",
+   "DTEND;TZID=Europe/Zurich:20261216T120000"
   ]
  },
  "222864": {
