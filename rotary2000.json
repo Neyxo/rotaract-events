@@ -249,6 +249,27 @@
    "DTEND;TZID=Europe/Zurich:20261229T133000"
   ]
  },
+ "215984": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6ade35617e879.jpg",
+   "organiser": "Rotary Dielsdorf",
+   "registration": "Anmeldung bis: 14.01.2027 19:00"
+  },
+  "first_seen": "20261130T114512Z",
+  "modified": "20261130T114512Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-215984@rotary.ch",
+   "SUMMARY:RotaryKlang Neujahrskonzert 2027",
+   "DESCRIPTION:RotaryKlang NeujahrskonzertDonnerstag\\, 14. Januar 2027 - 19:00 Uhr Circle Convention Hall - Circle Convention Center\\nam Flughafen Zürich-Kloten   Ein Herz für ROKJ Der gute Zweck: Kein Kind im Abseits. Der gesamte Reinerlös des Abends fliesst an rokj.ch eine\\nschweizweite Initiative der Rotary Clubs\\,...",
+   "LOCATION:Auswärts gemäss Programm",
+   "URL:https://dielsdorf.rotary2000.ch/de/agenda/show/215984",
+   "DTSTART;TZID=Europe/Zurich:20270114T190000",
+   "DTEND;TZID=Europe/Zurich:20270114T213000"
+  ]
+ },
  "216085": {
   "detail": {
    "description": "",

@@ -17,6 +17,16 @@
   7.49875,
   false
  ],
+ "4002 Basel // Museum Tinguely": [
+  47.55922,
+  7.6123,
+  false
+ ],
+ "4053 Basel // Manabar": [
+  47.54616,
+  7.58614,
+  false
+ ],
  "4410 Liestal": [
   47.48397,
   7.73478,
@@ -76,6 +86,7 @@
   false
  ],
  "Aregger Holzbau, Industriestrasse 46, 6034 Inwil": null,
+ "Auswärts gemäss Programm": null,
  "B. Braun Medical AG, Seesatz 17, 6204 Sempach": null,
  "Baden": [
   47.47368,
@@ -142,6 +153,7 @@
   false
  ],
  "Beau-Rivage Genève, Quai du Mont-Blanc 13, 1201 Genève": null,
+ "Beau-Rivage Genève, Quai du Mont-Blanc 13, 1201 Genève, Switzerland": null,
  "Beck Maier": null,
  "Bellinzona": [
   46.19205,
@@ -239,6 +251,7 @@
   9.02175,
   false
  ],
+ "Centro sociale Bethlehem, Via Trevano 2, 6948 Porza": null,
  "Chalet Zuriberg, Orellistrasse 21, 8044 Zürich": null,
  "Champions Lounge BSC YB (Stadion Wankdorf)": null,
  "Champions Lounge BSC YB (Stadion Wankdorf), Bern": null,
@@ -357,7 +370,10 @@
   false
  ],
  "Golf Meggen AG, Kreuzbuchweg 1, 6045 Meggen": null,
+ "Grand Bornand": null,
+ "Grand Bornand, Genève": null,
  "Grand Casino Luzern, Haldenstrasse 6, 6006 Luzern": null,
+ "Güterstrasse 99, 4053 Basel // Manabar": null,
  "Haldenstrasse 6, 6006 Luzern": [
   47.05501,
   8.31697,
@@ -732,6 +748,8 @@
   8.56689,
   false
  ],
+ "Otium Meyrin": null,
+ "Otium Meyrin, Genève": null,
  "Parco Tassino": [
   46.00114,
   8.94508,
@@ -753,6 +771,7 @@
   false
  ],
  "Parkplatz Tannwald, Leymen": null,
+ "Paul Sacher-Anlage 2, 4002 Basel // Museum Tinguely": null,
  "Pavillon des Mangettes": [
   46.26711,
   6.96374,
@@ -765,6 +784,11 @@
  "Poststrasse 11, CH-9001 St.Gallen": null,
  "Pumpstation, Zurich": null,
  "Quai du Mont-Blanc 13, 1201 Genève": [
+  46.20922,
+  6.14982,
+  false
+ ],
+ "Quai du Mont-Blanc 13, 1201 Genève, Switzerland": [
   46.20922,
   6.14982,
   false
@@ -830,6 +854,16 @@
  "Romero und anschliessend Rose Baden, Baden": null,
  "Rotdegg Stiftung": null,
  "Rotdegg Stiftung, Rodteggstrasse 3, 6005 Luzern, Raum Bonjour": null,
+ "Rotonde du Mont-Blanc": [
+  46.20901,
+  6.15066,
+  false
+ ],
+ "Rotonde du Mont-Blanc, Genève": [
+  46.20901,
+  6.15066,
+  false
+ ],
  "Rudolfs Weihnacht, Inseliquai, 6005 Luzern": null,
  "Rudolfs Weihnachtsmarkt, Inseliquai, 6005 Luzern": null,
  "Rue des Savoises 15, 1205 Genève, Switzerland": [
@@ -1109,6 +1143,11 @@
  "Via Montalbano 5, 6900 Lugano": [
   45.99338,
   8.93974,
+  false
+ ],
+ "Via Trevano 2, 6948 Porza": [
+  46.02511,
+  8.96066,
   false
  ],
  "Villa Ciani": [

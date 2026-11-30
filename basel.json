@@ -607,5 +607,89 @@
    "LOCATION:Barfüserplatz\\, Steinenberg 14\\, 4051 Basel",
    "CATEGORIES:Rotaract"
   ]
+ },
+ "224196": {
+  "detail": {
+   "description": "Wir bereiten den Bewohnerinnen und Bewohnern des Holbeinhofs eine Freude indem wir ihre Wünsche erfüllen. \n\nDie Liste mir der Verteilung der Geschenke ist in Whatsapp über den Sharepointlink für Mitglieder einsehbar. \n\nBitte schreibt unbedingt den Namen und was für ein Geschenk es ist auf das Geschenk, sodass das Geschenk einfach zugeordnet werden kann! Die Zimmernummern werden vor Ort zugeteilt.\n\nWenn du nicht teilnehmen kannst, bringe deine Geschenke bitte vor dem Anlass einem Mitglied welches anwesend sein wird.",
+   "image": "https://rotaract-basel.ch/media/cache/rotary_website_content_grid_images/rc/LjofteTB/8841594967.png?v=1.6.0",
+   "registration": "Anmeldung bis: Samstag, 16. Januar 2027 um 14:00\n\nMaximale Anzahl Teilnehmer: 1000"
+  },
+  "first_seen": "20261130T114512Z",
+  "modified": "20261130T114512Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224196@rotary.ch",
+   "SUMMARY:Geschenkübergabe Holbeinhof",
+   "DESCRIPTION:",
+   "URL:https://rotaract-basel.ch/de/agenda/show/224196",
+   "DTSTART;TZID=Europe/Zurich:20270117T140000",
+   "DTEND;TZID=Europe/Zurich:20270117T150000",
+   "LOCATION:Bewegungs- und Pflegezentrum Holbeinhof\\, Leimenstrasse 67\\, 4051 Basel",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "224198": {
+  "detail": {
+   "description": "Würfel, Karten und Strategie: Im Februar treffen wir uns zum Spieleabend in der ManaBar.\n\nBringt gute Laune und gerne auch Freund:innen mit, die Rotaract kennenlernen möchten. Ein entspannter Abend, um sich auszutauschen, neue Gesichter zu treffen und herauszufinden, wer bei uns am ehrgeizigsten ist.",
+   "image": "https://rotaract-basel.ch/media/cache/rotary_website_content_grid_images/rc/dAzXfsCh/6b0c782fd7bd0.png?v=1.6.0",
+   "registration": "Anmeldung bis: Freitag, 19. Februar 2027 um 15:00\n\nMaximale Anzahl Teilnehmer: 1000"
+  },
+  "first_seen": "20261130T114512Z",
+  "modified": "20261130T114512Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224198@rotary.ch",
+   "SUMMARY:Spielabend",
+   "DESCRIPTION:",
+   "URL:https://rotaract-basel.ch/de/agenda/show/224198",
+   "DTSTART;TZID=Europe/Zurich:20270219T190000",
+   "DTEND;TZID=Europe/Zurich:20270219T230000",
+   "LOCATION:Güterstrasse 99\\, 4053 Basel // Manabar",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "224199": {
+  "detail": {
+   "description": "Degustieren Sie über 300 Spitzenweine von renommierten Schweizer Winzern. Die Winzer und Winzerinnen sind persönlich am Stand anwesend.\n\nZum 23.  Mal legt das Wyschiff in Ihrer Nähe an und lädt Sie ein zum einmaligen Weinerlebnis. Die Wyschiff Schweizer Winzer heissen Sie herzlich willkommen zur Entdeckungsreise in die Welt der Schweizer Weine. Auf dem Schiff „MS Rhystärn“ präsentieren Ihnen renommierte Selbstkelterer aus Schweizer Familienbetrieben stolz ihre neuen Weinkreationen. Sie freuen sich, wenn Sie von den 300 Weinen kosten und sind gespannt auf Ihr Urteil. Geniessen und philosophieren Sie in persönlicher Atmosphäre über die Schweizer Weine. Bestellen Sie Ihren Wein vom Winzer, den Sie persönlich kennenlernen – ohne Zwischenhandel. \n\nTickets sind 20 CHF pro Person, unter folgendem Link zu kaufen: \n\nWyschiff Basel – WySchiff",
+   "image": "",
+   "registration": "Anmeldung bis: Freitag, 5. März 2027 um 16:00\n\nMaximale Anzahl Teilnehmer: 1000"
+  },
+  "first_seen": "20261130T114512Z",
+  "modified": "20261130T114512Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224199@rotary.ch",
+   "SUMMARY:Whyschiff Basel 2027",
+   "DESCRIPTION:Referenten/innen: ",
+   "URL:https://rotaract-basel.ch/de/agenda/show/224199",
+   "DTSTART;TZID=Europe/Zurich:20270305T170000",
+   "DTEND;TZID=Europe/Zurich:20270305T220000",
+   "LOCATION:MS Rhystärn\\, Schifflände 4051 Basel",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "224200": {
+  "detail": {
+   "description": "Wir treffen uns am Rhein, sammeln gemeinsam Abfall entlang des Ufers und tragen so dazu bei, einen der schönsten Orte Basels sauber und lebenswert zu halten. Mit unseren Taten können wir viel für unseren Planeten bewirken.\n\nNach getaner Arbeit lassen wir den Tag entspannt mit einem Grillabend ausklingen, weil gute Taten auch belohnt werden sollen!",
+   "image": "",
+   "registration": "Anmeldung bis: Samstag, 22. Mai 2027 um 10:00\n\nMaximale Anzahl Teilnehmer: 1000"
+  },
+  "first_seen": "20261130T114512Z",
+  "modified": "20261130T114512Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224200@rotary.ch",
+   "SUMMARY:\"Tag der guten Tat\" Rhein Clean-Up & Grill",
+   "DESCRIPTION:",
+   "URL:https://rotaract-basel.ch/de/agenda/show/224200",
+   "DTSTART;TZID=Europe/Zurich:20270522T110000",
+   "DTEND;TZID=Europe/Zurich:20270522T190000",
+   "LOCATION:Paul Sacher-Anlage 2\\, 4002 Basel // Museum Tinguely",
+   "CATEGORIES:Rotaract"
+  ]
  }
 }

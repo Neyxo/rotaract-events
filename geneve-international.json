@@ -312,5 +312,131 @@
    "LOCATION:tbd",
    "CATEGORIES:Rotaract"
   ]
+ },
+ "224204": {
+  "detail": {
+   "description": "",
+   "image": "https://geneve-international.rotaract.ch/fr/media/cache/resolve/rotary_website_content_grid_images/rc/ESFfqjt1/6b0d59c37d2ed.png?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0&v=1.6.0",
+   "registration": ""
+  },
+  "first_seen": "20261130T114512Z",
+  "modified": "20261130T114512Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224204@rotary.ch",
+   "SUMMARY:Statutory meeting",
+   "DESCRIPTION:Site internet: https://www.beau-rivage.com/fr/",
+   "URL:https://geneve-international.rotaract.ch/fr/agenda/show/224204",
+   "DTSTART;TZID=Europe/Zurich:20270113T190000",
+   "DTEND;TZID=Europe/Zurich:20270113T210000",
+   "LOCATION:Beau-Rivage Genève\\, Quai du Mont-Blanc 13\\, 1201 Genève\\, Switzerland",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "224212": {
+  "detail": {
+   "description": "",
+   "image": "https://geneve-international.rotaract.ch/fr/media/cache/resolve/rotary_website_content_grid_images/rc/ai6L6CzM/6b0d59b2df66a.png?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0&v=1.6.0",
+   "registration": ""
+  },
+  "first_seen": "20261130T114512Z",
+  "modified": "20261130T114512Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224212@rotary.ch",
+   "SUMMARY:Statutory meeting",
+   "DESCRIPTION:Site internet: https://www.beau-rivage.com/fr/",
+   "URL:https://geneve-international.rotaract.ch/fr/agenda/show/224212",
+   "DTSTART;TZID=Europe/Zurich:20270127T190000",
+   "DTEND;TZID=Europe/Zurich:20270127T210000",
+   "LOCATION:Beau-Rivage Genève\\, Quai du Mont-Blanc 13\\, 1201 Genève\\, Switzerland",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "224214": {
+  "detail": {
+   "description": "",
+   "image": "https://geneve-international.rotaract.ch/fr/media/cache/resolve/rotary_website_content_grid_images/rc/2zg7nTKC/6b0d5b218c407.?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0&v=1.6.0",
+   "registration": ""
+  },
+  "first_seen": "20261130T114512Z",
+  "modified": "20261130T114512Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224214@rotary.ch",
+   "SUMMARY:Glisse en Coeur 2026",
+   "DESCRIPTION:Site internet: https://glisse-en.coeur-fde.fr/",
+   "URL:https://geneve-international.rotaract.ch/fr/agenda/show/224214",
+   "DTSTART;TZID=Europe/Zurich:20270319T080000",
+   "DTEND;TZID=Europe/Zurich:20270321T180000",
+   "LOCATION:Grand Bornand",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "224215": {
+  "detail": {
+   "description": "",
+   "image": "https://geneve-international.rotaract.ch/fr/media/cache/resolve/rotary_website_content_grid_images/rc/VVdiCbMF/9342041585.PNG?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0&v=1.6.0",
+   "registration": ""
+  },
+  "first_seen": "20261130T114512Z",
+  "modified": "20261130T114512Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224215@rotary.ch",
+   "SUMMARY:Samedi du Partage | Volunteering event",
+   "DESCRIPTION:",
+   "URL:https://geneve-international.rotaract.ch/fr/agenda/show/224215",
+   "DTSTART;TZID=Europe/Zurich:20270605T080000",
+   "DTEND;TZID=Europe/Zurich:20270605T180000",
+   "LOCATION:tbd",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "224216": {
+  "detail": {
+   "description": "",
+   "image": "https://geneve-international.rotaract.ch/fr/media/cache/resolve/rotary_website_content_grid_images/rc/SQkC6J29/6b0d5cce35685.PNG?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0.00&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0.00&v=1.6.0",
+   "registration": ""
+  },
+  "first_seen": "20261130T114512Z",
+  "modified": "20261130T114512Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224216@rotary.ch",
+   "SUMMARY:Race for a Gift | Volunteering event",
+   "DESCRIPTION:Site internet: https://www.raceforgift.ch/?locale=en",
+   "URL:https://geneve-international.rotaract.ch/fr/agenda/show/224216",
+   "DTSTART;TZID=Europe/Zurich:20270530T080000",
+   "DTEND;TZID=Europe/Zurich:20270530T180000",
+   "LOCATION:Rotonde du Mont-Blanc",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "224218": {
+  "detail": {
+   "description": "",
+   "image": "https://geneve-international.rotaract.ch/fr/media/cache/resolve/rotary_website_content_grid_images/rc/cZHAe3fF/6b0d5dd0c3460.PNG?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0.00&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0.00&v=1.6.0",
+   "registration": ""
+  },
+  "first_seen": "20261130T114512Z",
+  "modified": "20261130T114512Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224218@rotary.ch",
+   "SUMMARY:Egg hunt | Fondation Otium",
+   "DESCRIPTION:Site internet: https://otium.center/",
+   "URL:https://geneve-international.rotaract.ch/fr/agenda/show/224218",
+   "DTSTART;TZID=Europe/Zurich:20270310T140000",
+   "DTEND;TZID=Europe/Zurich:20270310T180000",
+   "LOCATION:Otium Meyrin",
+   "CATEGORIES:Rotaract"
+  ]
  }
 }

@@ -523,5 +523,26 @@
    "LOCATION:Villa Principe Leopoldo",
    "CATEGORIES:Rotaract"
   ]
+ },
+ "224197": {
+  "detail": {
+   "description": "In occasione del periodo natalizio, ci metteremo a disposizione del Centro Sociale Bethlehem di Porza per una giornata di volontariato dedicata agli ospiti del centro.\n\nL'iniziativa, promossa dall'Associazione Intrecci della Solidarietà, dal Centro Sociale Bethlehem e dal Gruppo Carnevale Morcote, prevede diversi momenti conviviali durante la giornata, dalla colazione al tradizionale minestrone di Natale, fino alla panettonata del pomeriggio.\n\nCome Rotaract Club Ticino daremo il nostro contributo occupandoci principalmente del servizio dei pasti, della preparazione dei tavoli e del riordino degli spazi.\n\nPer garantire il nostro supporto durante tutta la giornata, ci organizzeremo in tre turni, con quattro volontari per ciascuna fascia oraria.\n\nTurni di servizio\n\n08:45 – 11:00 | Colazione – Servizio di caffè, yogurt e biscotti, riordino e pulizia.\n\n11:15 – 13:30 | Pranzo – Servizio del minestrone e riordino degli spazi.\n\n13:30 – 16:00 | Merenda – Servizio del panettone e supporto alle attività del pomeriggio.\n\nAl momento dell'iscrizione, vi chiediamo di specificare il turno o i turni per i quali siete disponibili.\n\nL'appuntamento è per sabato 12 dicembre 2026 presso il Centro Sociale Bethlehem, Via Trevano 2, 6948 Porza.\n\nNon sono disponibili parcheggi presso la struttura. Si consiglia di utilizzare i mezzi pubblici oppure i posteggi presso la Cornèr Arena o il Cinestar.\n\nVi aspettiamo per condividere una giornata di servizio e trascorrere qualche ora in compagnia degli ospiti del centro!",
+   "image": "https://rotaract-ticino.ch/media/cache/rotary_website_content_grid_images/rc/jizDaj0a/6b0d429f0dffe.png?v=1.6.0",
+   "registration": "Chiusura delle iscrizioni: venerdì 11 dicembre 2026 alle ore 23:00\n\nNumero massimo di partecipanti: 1000"
+  },
+  "first_seen": "20261130T114512Z",
+  "modified": "20261130T114512Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224197@rotary.ch",
+   "SUMMARY:Service di Natale – Centro Sociale Bethlehem",
+   "DESCRIPTION:",
+   "URL:https://rotaract-ticino.ch/it/agenda/show/224197",
+   "DTSTART;TZID=Europe/Zurich:20261212T111500",
+   "DTEND;TZID=Europe/Zurich:20261212T160000",
+   "LOCATION:Centro sociale Bethlehem\\, Via Trevano 2\\, 6948 Porza",
+   "CATEGORIES:Rotaract"
+  ]
  }
 }
