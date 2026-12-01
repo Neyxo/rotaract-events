@@ -615,8 +615,8 @@
    "registration": "Anmeldung bis: Samstag, 16. Januar 2027 um 14:00\n\nMaximale Anzahl Teilnehmer: 1000"
   },
   "first_seen": "20261130T114512Z",
-  "modified": "20261130T114512Z",
-  "sequence": 0,
+  "modified": "20261201T192828Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-224196@rotary.ch",
@@ -625,7 +625,7 @@
    "URL:https://rotaract-basel.ch/de/agenda/show/224196",
    "DTSTART;TZID=Europe/Zurich:20270117T140000",
    "DTEND;TZID=Europe/Zurich:20270117T150000",
-   "LOCATION:Bewegungs- und Pflegezentrum Holbeinhof\\, Leimenstrasse 67\\, 4051 Basel",
+   "LOCATION:Begegnungs- und Pflegezentrum Holbeinhof\\, Leimenstrasse 67\\, 4051 Basel",
    "CATEGORIES:Rotaract"
   ]
  },

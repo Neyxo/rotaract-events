@@ -155,6 +155,7 @@
  "Beau-Rivage Genève, Quai du Mont-Blanc 13, 1201 Genève": null,
  "Beau-Rivage Genève, Quai du Mont-Blanc 13, 1201 Genève, Switzerland": null,
  "Beck Maier": null,
+ "Begegnungs- und Pflegezentrum Holbeinhof, Leimenstrasse 67, 4051 Basel": null,
  "Bellinzona": [
   46.19205,
   9.02059,
@@ -359,6 +360,11 @@
   false
  ],
  "Gemeinschaftsraum Steini, Ziegeleiweg 1, 6048 Horw": null,
+ "Geneva": [
+  46.20176,
+  6.1466,
+  true
+ ],
  "Genève": [
   46.20176,
   6.1466,
@@ -750,6 +756,8 @@
  ],
  "Otium Meyrin": null,
  "Otium Meyrin, Genève": null,
+ "Otium Plainpalais": null,
+ "Otium Plainpalais, Genève": null,
  "Parco Tassino": [
   46.00114,
   8.94508,

@@ -236,12 +236,12 @@
    "registration": "La date limite d'inscription est dépassée"
   },
   "first_seen": "20261107T103915Z",
-  "modified": "20261110T195045Z",
-  "sequence": 1,
+  "modified": "20261201T192828Z",
+  "sequence": 2,
   "status": "active",
   "vevent": [
    "UID:polaris-222523@rotary.ch",
-   "SUMMARY:Club Meeting & EGA| “From Lab to Patient: The Fight to Develop a Cancer Treatment in Challenging Times“",
+   "SUMMARY:Statutory Meeting & EGA| “From Lab to Patient: The Fight to Develop a Cancer Treatment in Challenging Times“",
    "DESCRIPTION:Site internet: https://www.beau-rivage.com/fr/\\nConférencier(s): Hesham Ismail Hamed",
    "URL:https://geneve-international.rotaract.ch/fr/agenda/show/222523",
    "DTSTART;TZID=Europe/Zurich:20261111T190000",
@@ -253,16 +253,16 @@
  "222524": {
   "detail": {
    "description": "",
-   "image": "",
-   "registration": "Date limite d'inscription: mercredi 25 novembre 2026 à 15:00\n\nNombre max. de participants: 40"
+   "image": "https://geneve-international.rotaract.ch/media/cache/rotary_website_content_grid_images/rc/BByHboTm/6afaf3d6a90f0.jpeg?v=1.6.0",
+   "registration": "La date limite d'inscription est dépassée"
   },
   "first_seen": "20261107T103915Z",
-  "modified": "20261107T103915Z",
-  "sequence": 0,
+  "modified": "20261201T192828Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-222524@rotary.ch",
-   "SUMMARY:Statutory meeting",
+   "SUMMARY:Statutory meeting | Sweet&Co",
    "DESCRIPTION:Site internet: https://www.beau-rivage.com/fr/",
    "URL:https://geneve-international.rotaract.ch/fr/agenda/show/222524",
    "DTSTART;TZID=Europe/Zurich:20261125T190000",
@@ -295,12 +295,12 @@
  "222674": {
   "detail": {
    "description": "",
-   "image": "https://geneve-international.rotaract.ch/fr/media/cache/resolve/rotary_website_content_grid_images/rc/S4P5bMj6/6ae34e2642062.PNG?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0&v=1.5.16",
+   "image": "https://geneve-international.rotaract.ch/media/cache/rotary_website_content_grid_images/rc/S4P5bMj6/6ae34e2642062.PNG?v=1.6.0",
    "registration": ""
   },
   "first_seen": "20261107T103915Z",
-  "modified": "20261107T103915Z",
-  "sequence": 0,
+  "modified": "20261201T192828Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-222674@rotary.ch",
@@ -309,7 +309,7 @@
    "URL:https://geneve-international.rotaract.ch/fr/agenda/show/222674",
    "DTSTART;TZID=Europe/Zurich:20261128T080000",
    "DTEND;TZID=Europe/Zurich:20261128T180000",
-   "LOCATION:tbd",
+   "LOCATION:Geneva",
    "CATEGORIES:Rotaract"
   ]
  },
@@ -421,22 +421,42 @@
  "224218": {
   "detail": {
    "description": "",
-   "image": "https://geneve-international.rotaract.ch/fr/media/cache/resolve/rotary_website_content_grid_images/rc/cZHAe3fF/6b0d5dd0c3460.PNG?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0.00&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0.00&v=1.6.0",
+   "image": "https://geneve-international.rotaract.ch/fr/media/cache/resolve/rotary_website_content_grid_images/rc/iIikdcxc/6b0d6e5d68c97.PNG?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0&v=1.6.0",
    "registration": ""
   },
   "first_seen": "20261130T114512Z",
-  "modified": "20261130T114512Z",
-  "sequence": 0,
+  "modified": "20261201T192828Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-224218@rotary.ch",
-   "SUMMARY:Egg hunt | Fondation Otium",
+   "SUMMARY:Fondation Otium | Egg hunt",
    "DESCRIPTION:Site internet: https://otium.center/",
    "URL:https://geneve-international.rotaract.ch/fr/agenda/show/224218",
    "DTSTART;TZID=Europe/Zurich:20270310T140000",
    "DTEND;TZID=Europe/Zurich:20270310T180000",
    "LOCATION:Otium Meyrin",
    "CATEGORIES:Rotaract"
+  ]
+ },
+ "224286": {
+  "detail": {
+   "description": "",
+   "image": "https://geneve-international.rotaract.ch/media/cache/rotary_website_event_grid/6258379880.PNG",
+   "registration": ""
+  },
+  "first_seen": "20261201T192828Z",
+  "modified": "20261201T192828Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224286@rotary.ch",
+   "SUMMARY:Fondation Otium | Galette des rois",
+   "LOCATION:Otium Plainpalais",
+   "URL:https://geneve-international.rotaract.ch/fr/agenda/show/224286",
+   "DTSTART;TZID=Europe/Zurich:20270113T140000",
+   "DTEND;TZID=Europe/Zurich:20270113T160000",
+   "X-MEMBERS-ONLY:TRUE"
   ]
  }
 }
