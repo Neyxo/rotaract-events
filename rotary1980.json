@@ -824,19 +824,19 @@
    "description": "",
    "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/2807478006.jpg",
    "organiser": "Rotary Laufenburg-Fricktal",
-   "registration": "Anmeldung bis: 11.12.2026 06:30"
+   "registration": "Anmeldung bis: 18.12.2026 06:30"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261203T003729Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215752@rotary.ch",
    "SUMMARY:Präsenzfrühstück",
    "LOCATION:Beck Maier",
    "URL:https://rotary-laufenburg.ch/de/agenda/show/215752",
-   "DTSTART;TZID=Europe/Zurich:20261211T063000",
-   "DTEND;TZID=Europe/Zurich:20261211T073000"
+   "DTSTART;TZID=Europe/Zurich:20261218T063000",
+   "DTEND;TZID=Europe/Zurich:20261218T073000"
   ]
  },
  "216085": {
@@ -1228,7 +1228,7 @@
    "description": "",
    "image": "",
    "organiser": "Rotary Balsthal",
-   "registration": ""
+   "registration": "Anmeldung bis: 07.12.2026 08:00"
   },
   "first_seen": "20261111T095123Z",
   "modified": "20261111T095123Z",
