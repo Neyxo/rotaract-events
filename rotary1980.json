@@ -1223,6 +1223,27 @@
    "DTEND;TZID=Europe/Zurich:20270626T235500"
   ]
  },
+ "222246": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6ad62a6504777.jpg",
+   "organiser": "Rotary Aarau-Alpenzeiger",
+   "registration": "Anmeldung bis: 18.01.2027 18:30"
+  },
+  "first_seen": "20261204T031654Z",
+  "modified": "20261204T031654Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-222246@rotary.ch",
+   "SUMMARY:Aus Aarau in die Welt – mehr als Einstein",
+   "DESCRIPTION:Wie prägen Schulzeit und Bildung den eigenen Berufsweg – in Wirtschaft\\, Film und Unternehmertum? \\nWas gibt eine Schule jungen Menschen mit\\, wenn sie ihren eigenen Weg einschlagen? Und was braucht es\\, damit aus Neugier Verantwortung\\, aus Ideen Unternehmertum und aus Bildung echte Zukunftschancen ent...",
+   "LOCATION:Alte Kantonsschule Aarau",
+   "URL:https://rcaarau-alpenzeiger.ch/de/agenda/show/222246",
+   "DTSTART;TZID=Europe/Zurich:20270120T183000",
+   "DTEND;TZID=Europe/Zurich:20270120T213000"
+  ]
+ },
  "222424": {
   "detail": {
    "description": "",
