@@ -294,6 +294,11 @@
  "Ecocentro di Massagno, Via Lepori 8, 6900 Massagno": null,
  "Eigen, 5325 Leibstadt": null,
  "Ein Bummel in und um Andelfingen herum": null,
+ "Erlacherhof": [
+  46.94744,
+  7.45384,
+  false
+ ],
  "Erlebnis Waldegg, Teufen AR, 9053": null,
  "Eschenbach LU": [
   47.13302,
@@ -533,6 +538,12 @@
   false
  ],
  "Kathedrale St.Gallen": null,
+ "Kernkraftwerk Gösgen": [
+  47.36498,
+  7.96796,
+  false
+ ],
+ "Kernkraftwerk Gösgen, Bern": null,
  "Kernkraftwerk Leibstadt AG, Eigen, 5325 Leibstadt": null,
  "Ketschelenstraße 1": [
   47.26024,
@@ -1059,6 +1070,11 @@
   9.32852,
   false
  ],
+ "Städtle 14, 9490 Vaduz, Liechtenstein": [
+  47.14045,
+  9.52241,
+  false
+ ],
  "Städtle 34": [
   47.13928,
   9.52237,
@@ -1130,6 +1146,7 @@
   8.54701,
   false
  ],
+ "Vadozner Huus, Städtle 14, 9490 Vaduz, Liechtenstein": null,
  "Vaduz": [
   47.13929,
   9.5228,

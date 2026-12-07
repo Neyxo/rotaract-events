@@ -418,5 +418,26 @@
    "LOCATION:Stärnemärit Kleine Schanze Bern",
    "CATEGORIES:Rotaract"
   ]
+ },
+ "224465": {
+  "detail": {
+   "description": "Liebe Rotaracterinnen und Rotaracter\n\nLiebe Freundinnen und Freunde von Rotaract\n\nRund 13 Prozent des Stroms, den die Schweiz verbraucht, stammen aus einem einzigen Werk an der Aare: dem Kernkraftwerk Gösgen. Der Rotaract Club Bern lädt euch ein, am Samstag, 20. Februar 2027, hinter die Kulissen zu schauen. Wir erfahren vor Ort, wie aus Kernenergie Strom wird und was mit den radioaktiven Abfällen geschieht.\n\nDurch das Werk führt uns Rinaldo Gollut vom Rotary Club Bern Rosengarten. Wir danken ihm herzlich für sein Engagement. Nach einer Einführung besuchen wir den Kommandoraum, stehen im Maschinenhaus neben Turbinen und Generator und spüren am 150 Meter hohen Kühlturm, wie viel Luft dort in Bewegung ist. Eine kleine Erfrischung rundet den Nachmittag ab.\n\nPartnerinnen und Partner, Gäste und alle Interessierten sind herzlich willkommen.\n\nAuf einen Blick\n\nDatum\nSamstag, 20. Februar 2027\n\nZeit\n13.00–16.00 Uhr, Treffpunkt 12.45 Uhr\n\nOrt\nBesucherzentrum Kernkraftwerk Gösgen, Däniken (SO)\n\nKosten\nkeine\n\nTeilnehmende\nmaximal 20 Personen\n\nAnmeldeschluss\nMittwoch, 3. Februar 2027\n\nAnreise\n\nDie Anreise erfolgt individuell, gerne auch in Fahrgemeinschaften. Mit dem Zug fahrt ihr bis Däniken (SO), von dort sind es rund 20 Minuten zu Fuss. Mit dem Auto parkiert ihr direkt vor dem Besucherpavillon.\n\nRoute auf Google Maps öffnen\n\nWichtige Hinweise\n\nMindestalter: Teilnehmen können Personen ab 12 Jahren.\n\nAusweis: Ab 16 Jahren ist ein gültiger amtlicher Ausweis mit Foto Pflicht (ID, Pass oder Führerausweis). Unbegleitete Jugendliche unter 16 Jahren müssen sich ebenfalls ausweisen können.\n\nKleidung: Für den Rundgang braucht ihr geschlossene, feste Schuhe und wetterfeste Kleidung.\n\nAnmeldung\n\nBitte meldet euch bis Mittwoch, 3. Februar 2027, über Polaris an. Für die Zutrittskontrolle übermitteln wir dem Kernkraftwerk vorab die Personalien aller Teilnehmenden. Füllt deshalb im Anmeldeformular Name, Vorname, Wohnadresse, PLZ, Wohnort und Geburtsdatum vollständig aus. Begleitpersonen meldet ihr bitte einzeln an. Ohne diese Angaben ist kein Zutritt möglich. Eure Daten sehen nur die Organisatoren, und wir verwenden sie ausschliesslich für die Zutrittskontrolle.\n\nWenn ihr nach der Anmeldung verhindert seid, meldet euch bitte frühzeitig ab, damit jemand anderes nachrücken kann.\n\nWir freuen uns auf einen spannenden Nachmittag und auf viele bekannte und neue Gesichter.\n\nMit rotarischen Grüssen\n\nRotaract Club Bern",
+   "image": "https://bern.rotaract.ch/media/cache/rotary_website_content_grid_images/rc/s2ATgsVr/6b12678530cb4.jpeg?v=1.6.0",
+   "registration": "Anmeldung bis: Mittwoch, 3. Februar 2027 um 23:55\n\nMaximale Anzahl Teilnehmer: 20"
+  },
+  "first_seen": "20261207T114158Z",
+  "modified": "20261207T114158Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224465@rotary.ch",
+   "SUMMARY:Besuch im Kernkraftwerk Gösgen – Energie hautnah erleben",
+   "DESCRIPTION:Webseite: https://www.kkg.ch/de/home/sicher-umweltvertraeglich-wirtschaftlich.html\\nReferenten/innen: Lukas BärtschiRinaldo Gollut",
+   "URL:https://bern.rotaract.ch/de/agenda/show/224465",
+   "DTSTART;TZID=Europe/Zurich:20270220T130000",
+   "DTEND;TZID=Europe/Zurich:20270220T160000",
+   "LOCATION:Kernkraftwerk Gösgen",
+   "CATEGORIES:Rotaract"
+  ]
  }
 }

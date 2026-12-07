@@ -200,5 +200,26 @@
    "DTEND;TZID=Europe/Zurich:20261116T200000",
    "X-MEMBERS-ONLY:TRUE"
   ]
+ },
+ "224250": {
+  "detail": {
+   "description": "",
+   "image": "",
+   "registration": "Anmeldung bis: Dienstag, 22. Dezember 2026 um 07:30\n\nMaximale Anzahl Teilnehmer: 30"
+  },
+  "first_seen": "20261207T114158Z",
+  "modified": "20261207T114158Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224250@rotary.ch",
+   "SUMMARY:Halbjahresversammlung RAC Liechtenstein",
+   "DESCRIPTION:Referenten/innen: Fabian Köffel",
+   "URL:https://rotaract.li/de/agenda/show/224250",
+   "DTSTART;TZID=Europe/Zurich:20261222T193000",
+   "DTEND;TZID=Europe/Zurich:20261222T220000",
+   "LOCATION:Vadozner Huus\\, Städtle 14\\, 9490 Vaduz\\, Liechtenstein",
+   "CATEGORIES:Rotaract"
+  ]
  }
 }

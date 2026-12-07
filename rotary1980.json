@@ -228,18 +228,18 @@
  "215533": {
   "detail": {
    "description": "",
-   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6a30147328e5c.jpg",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6b12cc53584ea.png",
    "organiser": "Rotary Baden",
    "registration": "Anmeldung bis: 18.01.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261207T114158Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215533@rotary.ch",
-   "SUMMARY:Digitale Transformation - Zur Zukunft unserer Gesellschaft",
-   "DESCRIPTION:Die digitale Transformation verändert Wirtschaft\\, Gesellschaft und unseren Alltag grundlegend. Prof. Dr. Andréa Belliger zeigt auf\\, wie neue Technologien nicht nur Prozesse optimieren\\, sondern auch unser Denken\\, unsere Organisationen und unser Zusammenleben nachhaltig prägen. Als Co-Direktorin des ...",
+   "SUMMARY:Wahrheit als Verantwortung - Eine philosophische Betrachtung von KI",
+   "DESCRIPTION:Wo finden wir in einer zunehmend komplexen und digitalisierten Welt noch Wahrheit? Und wenn wir sie nicht eindeutig erkennen können\\, was dürfen wir dann zumindest einfordern? Die Antwort lautet: Verantwortung. Unser geschätzter rotarischer Kollege Prof. Dr. David J. Krieger beleuchtet in seinem Vor...",
    "LOCATION:Hotel Du Parc",
    "URL:https://rotary-baden.ch/de/agenda/show/215533",
    "DTSTART;TZID=Europe/Zurich:20270119T121500",
@@ -1249,7 +1249,7 @@
    "description": "",
    "image": "",
    "organiser": "Rotary Balsthal",
-   "registration": "Anmeldung bis: 07.12.2026 08:00"
+   "registration": ""
   },
   "first_seen": "20261111T095123Z",
   "modified": "20261111T095123Z",
