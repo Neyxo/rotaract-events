@@ -691,5 +691,26 @@
    "LOCATION:Paul Sacher-Anlage 2\\, 4002 Basel // Museum Tinguely",
    "CATEGORIES:Rotaract"
   ]
+ },
+ "224657": {
+  "detail": {
+   "description": "Besuch im Adullam Riehen\n\nThema: Älter werden in\nBasel: ein Blick hinter die Kulissen.    \n\nMehr Infos Ende Februar",
+   "image": "",
+   "registration": "Anmeldung bis: Dienstag, 30. März 2027 um 18:30\n\nMaximale Anzahl Teilnehmer: 1000"
+  },
+  "first_seen": "20261208T132227Z",
+  "modified": "20261208T132227Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224657@rotary.ch",
+   "SUMMARY:Besuch Adullam Riehen",
+   "DESCRIPTION:",
+   "URL:https://rotaract-basel.ch/de/agenda/show/224657",
+   "DTSTART;TZID=Europe/Zurich:20270330T183000",
+   "DTEND;TZID=Europe/Zurich:20270330T210000",
+   "LOCATION:Adullam Riehen\\, Schützengasse 60\\, 4125 Riehen",
+   "CATEGORIES:Rotaract"
+  ]
  }
 }

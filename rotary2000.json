@@ -108,7 +108,7 @@
    "description": "",
    "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/5084783421.jpeg",
    "organiser": "Rotary St. Moritz",
-   "registration": "Anmeldung bis: 07.12.2026 19:00"
+   "registration": ""
   },
   "first_seen": "20261111T095123Z",
   "modified": "20261111T095123Z",
@@ -799,7 +799,7 @@
    "description": "",
    "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6a87d5a639a0f.JPG",
    "organiser": "Rotary Zurich International",
-   "registration": "Anmeldung bis: 07.12.2026 18:00"
+   "registration": ""
   },
   "first_seen": "20261111T095123Z",
   "modified": "20261111T095123Z",
@@ -1340,12 +1340,12 @@
    "registration": ""
   },
   "first_seen": "20261126T105921Z",
-  "modified": "20261126T105921Z",
-  "sequence": 0,
+  "modified": "20261208T132227Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-224062@rotary.ch",
-   "SUMMARY:Referat\\, Thema noch offen",
+   "SUMMARY:Referat über die Organisation Buy food with plastic. Details folgen",
    "LOCATION:Landgasthof zum Bahnhof",
    "URL:https://rotary-zuercherweinland.ch/de/agenda/show/224062",
    "DTSTART;TZID=Europe/Zurich:20270218T121500",

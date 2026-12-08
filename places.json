@@ -80,6 +80,7 @@
   8.57627,
   false
  ],
+ "Adullam Riehen, Schützengasse 60, 4125 Riehen": null,
  "Alpeneggstrasse 8, 3012 Bern": [
   46.95281,
   7.43836,
@@ -944,6 +945,11 @@
  "Schönauweg 5, 9000 St. Gallen": [
   47.41753,
   9.34605,
+  false
+ ],
+ "Schützengasse 60, 4125 Riehen": [
+  47.58578,
+  7.6553,
   false
  ],
  "Seefeldstrasse 223, 8008 Zurich": [
