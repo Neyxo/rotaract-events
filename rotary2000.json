@@ -1335,17 +1335,18 @@
  "224062": {
   "detail": {
    "description": "",
-   "image": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b196bf780b02.JPEG",
    "organiser": "Rotary Zürcher Weinland",
-   "registration": ""
+   "registration": "Anmeldung bis: 18.02.2027 10:15"
   },
   "first_seen": "20261126T105921Z",
-  "modified": "20261208T132227Z",
-  "sequence": 1,
+  "modified": "20261209T145836Z",
+  "sequence": 2,
   "status": "active",
   "vevent": [
    "UID:polaris-224062@rotary.ch",
-   "SUMMARY:Referat über die Organisation Buy food with plastic. Details folgen",
+   "SUMMARY:Referat über die Organisation Buy food with plastic.",
+   "DESCRIPTION:Sarah\\nVaclavik\\, Impact & Partnerschafts-Managerin bei Buy Food with Plastic®\\n\\nSeit 2020 engagiert sich Sarah Elena Vaclavik für die\\nOrganisation\\, zuerst ehrenamtlich und seit 2026 als Partnership & Impact\\nManager. Von Zürich aus baut sie Partnerschaften mit Unternehmen\\,\\nOrganisationen u...",
    "LOCATION:Landgasthof zum Bahnhof",
    "URL:https://rotary-zuercherweinland.ch/de/agenda/show/224062",
    "DTSTART;TZID=Europe/Zurich:20270218T121500",

@@ -1587,5 +1587,45 @@
    "DTSTART;TZID=Europe/Zurich:20270522T100000",
    "DTEND;TZID=Europe/Zurich:20270522T140000"
   ]
+ },
+ "224767": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/9303407727.png",
+   "organiser": "Rotary Laufenburg-Fricktal",
+   "registration": "Anmeldung bis: 25.03.2027 00:00"
+  },
+  "first_seen": "20261209T145836Z",
+  "modified": "20261209T145836Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224767@rotary.ch",
+   "SUMMARY:Plauderlunch",
+   "LOCATION:Park-Hotel am Rhein",
+   "URL:https://rotary-laufenburg.ch/de/agenda/show/224767",
+   "DTSTART;TZID=Europe/Zurich:20270325T120000",
+   "DTEND;TZID=Europe/Zurich:20270325T133000"
+  ]
+ },
+ "224768": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/5885303756.png",
+   "organiser": "Rotary Laufenburg-Fricktal",
+   "registration": "Anmeldung bis: 27.05.2027 00:00"
+  },
+  "first_seen": "20261209T145836Z",
+  "modified": "20261209T145836Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224768@rotary.ch",
+   "SUMMARY:Plauderlunch",
+   "LOCATION:Park-Hotel am Rhein",
+   "URL:https://rotary-laufenburg.ch/de/agenda/show/224768",
+   "DTSTART;TZID=Europe/Zurich:20270527T120000",
+   "DTEND;TZID=Europe/Zurich:20270527T133000"
+  ]
  }
 }

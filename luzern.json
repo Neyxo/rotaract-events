@@ -6781,5 +6781,26 @@
    "LOCATION:B. Braun Medical AG\\, Seesatz 17\\, 6204 Sempach",
    "CATEGORIES:Rotaract"
   ]
+ },
+ "224780": {
+  "detail": {
+   "description": "Am Mittwoch, 17. März 2027, ab 18.00 Uhr erwartet uns ein spannender Einblick in den Neubau des Gymnasiums Immensee bei Küssnacht.\n\nDer Anlass beginnt mit einem Klassifikationsvortrag des Rektors. Anschliessend erhalten wir bei einer Besichtigung die Gelegenheit, den Neubau näher kennenzulernen und mehr über das Bauprojekt zu erfahren.\n\nBesonders schön: Unsere liebe Anna war während der vergangenen zwei Jahre in das Projekt involviert und hat die Bauleitung übernommen. Sie kann uns somit spannende Einblicke aus erster Hand geben.\n\nOrganisiert wird der Anlass vom Rotary Club Küssnacht/Rigi/Meggen. Einige kennen Claudia Steinegger bereits von unserem gemeinsamen Workshop.\n\nAnmeldung: Die Anmeldung erfolgt direkt über den Rotary Club Küssnacht/Rigi/Meggen.\n\nWir freuen uns auf einen interessanten Abend mit spannenden Einblicken in ein besonderes Bauprojekt!",
+   "image": "https://rotaract-luzern.ch/media/cache/rotary_website_content_grid_images/rc/WvRTy4YT/6b192cb5bee72.jfif?v=1.07",
+   "registration": ""
+  },
+  "first_seen": "20261209T145836Z",
+  "modified": "20261209T145836Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224780@rotary.ch",
+   "SUMMARY:Einblick in den Neubau des Gymnasiums Immensee",
+   "DESCRIPTION:",
+   "URL:https://rotaract-luzern.ch/de/agenda/show/224780",
+   "DTSTART;TZID=Europe/Zurich:20270317T180000",
+   "DTEND;TZID=Europe/Zurich:20270317T210000",
+   "LOCATION:Bethlehemweg 12\\, 6405 Immensee",
+   "CATEGORIES:Rotaract"
+  ]
  }
 }

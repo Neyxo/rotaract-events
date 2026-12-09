@@ -446,12 +446,13 @@
    "registration": ""
   },
   "first_seen": "20261201T192828Z",
-  "modified": "20261201T192828Z",
-  "sequence": 0,
+  "modified": "20261209T145836Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-224286@rotary.ch",
    "SUMMARY:Fondation Otium | Galette des rois",
+   "DESCRIPTION:Rotaract Genève International and Rotary Genève International are co-organising a special volunteering afternoon with Fondation Otium. It is dedicated to children and teenagers affected by cancer\\, either personally or through a parent\\, and their families. Around a traditional Galette des Rois\\, we w...",
    "LOCATION:Otium Plainpalais",
    "URL:https://geneve-international.rotaract.ch/fr/agenda/show/224286",
    "DTSTART;TZID=Europe/Zurich:20270113T140000",
