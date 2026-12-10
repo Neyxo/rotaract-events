@@ -213,15 +213,15 @@
    "description": "",
    "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6ace1c177dd0c.jpg",
    "organiser": "Rotary Zürcher Weinland",
-   "registration": "Anmeldung bis: 10.12.2026 10:15"
+   "registration": ""
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261210T165652Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215765@rotary.ch",
-   "SUMMARY:Vortrag von Danilo Della Casa\\, COO of Event Structures bei der Firma Nüssli",
+   "SUMMARY:Vortrag von Danilo Della Ca\\, COO of Event Structures bei der Firma Nüssli",
    "DESCRIPTION:NÜSSLI – Connecting You. Als weltweit\\nführender Event- und Baudienstleister trägt NÜSSLI dazu bei\\, dass Emotionen bei Sport-\\,\\nKultur- und Business-Projekten hautnah miterlebt werden können. Nüssli steht international an der Spitze im Projektmanagement und in der baulichen Umsetzung\\nkomplexer Infras...",
    "LOCATION:Landgasthof zum Bahnhof",
    "URL:https://rotary-zuercherweinland.ch/de/agenda/show/215765",
