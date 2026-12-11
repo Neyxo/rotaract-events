@@ -249,17 +249,18 @@
  "215544": {
   "detail": {
    "description": "",
-   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/9280710191.jpg",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6b1c2ccce263b.jpg",
    "organiser": "Rotary Baden",
    "registration": "Anmeldung bis: 08.02.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261211T181840Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215544@rotary.ch",
-   "SUMMARY:Plauderlunch",
+   "SUMMARY:Rotaract Baden stellt vor: Karma Floor an der Badenfahrt",
+   "DESCRIPTION:Nicolas Chapuis und Marc Güntensperger stellen den Karmafloor des Rotaract Baden an der Badenfahrt vor. Gemeinschaft\\, Engagement und Spass sind unser Ding. Mit dem Karma Floor bringt der Rotaract Baden gute Musik\\, coole Drinks und beste Stimmung an die Badenfahrt. Hier wird getanzt\\, angestossen ...",
    "LOCATION:Hotel Du Parc",
    "URL:https://rotary-baden.ch/de/agenda/show/215544",
    "DTSTART;TZID=Europe/Zurich:20270209T121500",

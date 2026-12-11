@@ -275,12 +275,12 @@
  "218891": {
   "detail": {
    "description": "Wir freuen uns sehr, Cyrill Stadler bei Rotaract St. Gallen begrüssen zu dürfen. Als langjähriger Experte in der Eventbranche wird er uns spannende Einblicke in seinen beruflichen Werdegang und seine vielseitigen Erfahrungen geben.\n\nAls Mitgestalter und Organisator von renommierten Festivals wie dem OpenAir St. Gallen und den SummerDays in Arbon kennt er die Eventbranche wie kaum ein anderer und weiss, was es braucht, um Grossveranstaltungen erfolgreich umzusetzen. \n\nOb hinter den Kulissen von Grossveranstaltungen, über die Herausforderungen der Eventorganisation oder über persönliche Erfahrungen aus seinem Berufsalltag – wir dürfen uns auf einen inspirierenden und abwechslungsreichen Abend freuen. Der Vortrag bietet die Gelegenheit, mehr über eine faszinierende Branche zu erfahren und mit einem erfahrenen Praktiker ins Gespräch zu kommen.\n\nThis is a publicly advertised event where photos and/or videos may be taken and subsequently published. By registering for and participating in the event, attendees agree to these conditions.\n\nIf you do not wish to appear in any photos or videos, please inform the organiser in advance.",
-   "image": "https://rotaract-stgallen.ch/media/cache/rotary_website_content_grid_images/rc/IHD8zbZg/6a71fec550ed8.jpg?v=1.5.16",
-   "registration": ""
+   "image": "https://rotaract-stgallen.ch/media/cache/rotary_website_content_grid_images/rc/IHD8zbZg/6a71fec550ed8.jpg?v=1.07",
+   "registration": "Anmeldung bis: Sonntag, 21. Februar 2027 um 23:55\n\nMaximale Anzahl Teilnehmer: 50"
   },
   "first_seen": "20261107T103915Z",
-  "modified": "20261107T103915Z",
-  "sequence": 0,
+  "modified": "20261211T181840Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-218891@rotary.ch",
@@ -289,7 +289,7 @@
    "URL:https://rotaract-stgallen.ch/de/agenda/show/218891",
    "DTSTART;TZID=Europe/Zurich:20270225T190000",
    "DTEND;TZID=Europe/Zurich:20270225T210000",
-   "LOCATION:St.Gallen",
+   "LOCATION:Unterstrasse 6\\, 9000 St.Gallen",
    "CATEGORIES:Rotaract"
   ]
  },
@@ -380,12 +380,12 @@
  "218906": {
   "detail": {
    "description": "Was braucht es, um als Profisportler konstant Höchstleistungen zu erbringen? Welche Rolle spielt die mentale Stärke auf dem Weg zum Erfolg und wie geht man mit Rückschlägen, Druck und grossen Zielen um?\n\nWir freuen uns sehr, Florin Parfuss, Profi-Triathlet aus St.Gallen, bei Rotaract St. Gallen begrüssen zu dürfen. Er wird uns von seinem Weg in den Spitzensport, seinem Alltag als Profisportler und den Herausforderungen erzählen, die das Leben als Leistungssportler mit sich bringt.\n\nNeben spannenden Einblicken in Training, Wettkampf und Regeneration wird insbesondere das Thema mentale Stärke im Mittelpunkt stehen. Wie motiviert man sich Tag für Tag? Wie geht man mit Niederlagen um? Und welche Strategien helfen dabei, auch in anspruchsvollen Situationen fokussiert zu bleiben?\n\nFreut euch auf einen inspirierenden Abend mit persönlichen Geschichten, spannenden Einblicken in den Triathlonsport und wertvollen Impulsen, die sich nicht nur im Sport, sondern auch im Studium, Beruf und Alltag anwenden lassen.\n\nThis is a publicly advertised event where photos and/or videos may be taken and subsequently published. By registering for and participating in the event, attendees agree to these conditions.\n\nIf you do not wish to appear in any photos or videos, please inform the organiser in advance.",
-   "image": "https://rotaract-stgallen.ch/media/cache/rotary_website_content_grid_images/rc/7raHcBf6/6a74987f941ab.png?v=1.5.16",
-   "registration": ""
+   "image": "https://rotaract-stgallen.ch/media/cache/rotary_website_content_grid_images/rc/7raHcBf6/6a74987f941ab.png?v=1.07",
+   "registration": "Anmeldung bis: Donnerstag, 6. Mai 2027 um 23:55\n\nMaximale Anzahl Teilnehmer: 50"
   },
   "first_seen": "20261107T103915Z",
-  "modified": "20261107T103915Z",
-  "sequence": 0,
+  "modified": "20261211T181840Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-218906@rotary.ch",
@@ -394,7 +394,7 @@
    "URL:https://rotaract-stgallen.ch/de/agenda/show/218906",
    "DTSTART;TZID=Europe/Zurich:20270513T190000",
    "DTEND;TZID=Europe/Zurich:20270513T210000",
-   "LOCATION:St.Gallen",
+   "LOCATION:Unterstrasse 6\\, 9000 St.Gallen",
    "CATEGORIES:Rotaract"
   ]
  },

@@ -1315,17 +1315,18 @@
  "224031": {
   "detail": {
    "description": "",
-   "image": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b1bc3348f4f6.jpg",
    "organiser": "Rotary Zürcher Weinland",
    "registration": "Anmeldung bis: 29.04.2027 10:15"
   },
   "first_seen": "20261126T105921Z",
-  "modified": "20261126T105921Z",
-  "sequence": 0,
+  "modified": "20261211T181840Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-224031@rotary.ch",
    "SUMMARY:Referat von Thomas Peyer\\, Finanzchef Fifa",
+   "DESCRIPTION:Thomas Peyer Nach seinem Abschluss in Volks- und Betriebswirtschaft an der\\nFachhochschule Zürich arbeitete Thomas Peyer als Senior-Projektmanager bei der\\nWinterthur Versicherung Schweiz und Winterthur International in Zürich und\\nLondon. 1999 kam er zu Kuoni als Leiter der Finanzbuchhaltung bei Kuoni...",
    "LOCATION:Landgasthof zum Bahnhof",
    "URL:https://rotary-zuercherweinland.ch/de/agenda/show/224031",
    "DTSTART;TZID=Europe/Zurich:20270429T121500",
