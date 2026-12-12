@@ -712,5 +712,131 @@
    "LOCATION:Adullam Riehen\\, Schützengasse 60\\, 4125 Riehen",
    "CATEGORIES:Rotaract"
   ]
+ },
+ "224997": {
+  "detail": {
+   "description": "Wir kommen zusammen, um aktuelle Themen zu besprechen, Ideen auszutauschen und die nächsten Schritte im Club gemeinsam zu gestalten.",
+   "image": "https://rotaract-basel.ch/de/media/cache/resolve/rotary_website_content_grid_images/rc/ojzx2o8Y/4154950678.png?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0&v=1.07",
+   "registration": "Anmeldung bis: Samstag, 12. Dezember 2026 um 19:30\n\nMaximale Anzahl Teilnehmer: 1000"
+  },
+  "first_seen": "20261212T165820Z",
+  "modified": "20261212T165820Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224997@rotary.ch",
+   "SUMMARY:Regelmeeting Januar",
+   "DESCRIPTION:Webseite: https://www.heubergkeller.ch/",
+   "URL:https://rotaract-basel.ch/de/agenda/show/224997",
+   "DTSTART;TZID=Europe/Zurich:20270112T193000",
+   "DTEND;TZID=Europe/Zurich:20270112T210000",
+   "LOCATION:Heubergkeller\\, Heuberg 26\\, 4051 Basel\\, Switzerland",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "224998": {
+  "detail": {
+   "description": "Wir kommen zusammen, um aktuelle Themen zu besprechen, Ideen auszutauschen und die nächsten Schritte im Club gemeinsam zu gestalten.",
+   "image": "https://rotaract-basel.ch/de/media/cache/resolve/rotary_website_content_grid_images/rc/oqeRIpwH/4756342755.png?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0&v=1.07",
+   "registration": "Anmeldung bis: Samstag, 12. Dezember 2026 um 19:30\n\nMaximale Anzahl Teilnehmer: 1000"
+  },
+  "first_seen": "20261212T165820Z",
+  "modified": "20261212T165820Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224998@rotary.ch",
+   "SUMMARY:Regelmeeting Februar",
+   "DESCRIPTION:Webseite: https://www.heubergkeller.ch/",
+   "URL:https://rotaract-basel.ch/de/agenda/show/224998",
+   "DTSTART;TZID=Europe/Zurich:20270209T193000",
+   "DTEND;TZID=Europe/Zurich:20270209T210000",
+   "LOCATION:Heubergkeller\\, Heuberg 26\\, 4051 Basel\\, Switzerland",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "224999": {
+  "detail": {
+   "description": "Wir kommen zusammen, um aktuelle Themen zu besprechen, Ideen auszutauschen und die nächsten Schritte im Club gemeinsam zu gestalten.",
+   "image": "https://rotaract-basel.ch/de/media/cache/resolve/rotary_website_content_grid_images/rc/0kCLkgiz/5608079877.png?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0&v=1.07",
+   "registration": "Anmeldung bis: Samstag, 12. Dezember 2026 um 19:30\n\nMaximale Anzahl Teilnehmer: 1000"
+  },
+  "first_seen": "20261212T165820Z",
+  "modified": "20261212T165820Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224999@rotary.ch",
+   "SUMMARY:Regelmeeting März",
+   "DESCRIPTION:Webseite: https://www.heubergkeller.ch/",
+   "URL:https://rotaract-basel.ch/de/agenda/show/224999",
+   "DTSTART;TZID=Europe/Zurich:20270309T193000",
+   "DTEND;TZID=Europe/Zurich:20270309T210000",
+   "LOCATION:Heubergkeller\\, Heuberg 26\\, 4051 Basel\\, Switzerland",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "225000": {
+  "detail": {
+   "description": "Wir kommen zusammen, um aktuelle Themen zu besprechen, Ideen auszutauschen und die nächsten Schritte im Club gemeinsam zu gestalten.",
+   "image": "https://rotaract-basel.ch/de/media/cache/resolve/rotary_website_content_grid_images/rc/4TRtSFxB/8405581001.png?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0&v=1.07",
+   "registration": "Anmeldung bis: Samstag, 12. Dezember 2026 um 19:30\n\nMaximale Anzahl Teilnehmer: 1000"
+  },
+  "first_seen": "20261212T165820Z",
+  "modified": "20261212T165820Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225000@rotary.ch",
+   "SUMMARY:Regelmeeting April",
+   "DESCRIPTION:Webseite: https://www.heubergkeller.ch/",
+   "URL:https://rotaract-basel.ch/de/agenda/show/225000",
+   "DTSTART;TZID=Europe/Zurich:20270413T193000",
+   "DTEND;TZID=Europe/Zurich:20270413T210000",
+   "LOCATION:Heubergkeller\\, Heuberg 26\\, 4051 Basel\\, Switzerland",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "225001": {
+  "detail": {
+   "description": "Wir kommen zusammen, um aktuelle Themen zu besprechen, Ideen auszutauschen und die nächsten Schritte im Club gemeinsam zu gestalten.",
+   "image": "https://rotaract-basel.ch/de/media/cache/resolve/rotary_website_content_grid_images/rc/iXfsj585/8568416695.png?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0&v=1.07",
+   "registration": "Anmeldung bis: Samstag, 12. Dezember 2026 um 19:30\n\nMaximale Anzahl Teilnehmer: 1000"
+  },
+  "first_seen": "20261212T165820Z",
+  "modified": "20261212T165820Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225001@rotary.ch",
+   "SUMMARY:Regelmeeting Mai",
+   "DESCRIPTION:Webseite: https://www.heubergkeller.ch/",
+   "URL:https://rotaract-basel.ch/de/agenda/show/225001",
+   "DTSTART;TZID=Europe/Zurich:20270511T193000",
+   "DTEND;TZID=Europe/Zurich:20270511T210000",
+   "LOCATION:Heubergkeller\\, Heuberg 26\\, 4051 Basel\\, Switzerland",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "225002": {
+  "detail": {
+   "description": "Wir kommen zusammen, um aktuelle Themen zu besprechen, Ideen auszutauschen und die nächsten Schritte im Club gemeinsam zu gestalten.",
+   "image": "https://rotaract-basel.ch/de/media/cache/resolve/rotary_website_content_grid_images/rc/A9FB3D2Z/8997374684.png?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0&v=1.07",
+   "registration": "Anmeldung bis: Samstag, 12. Dezember 2026 um 19:30\n\nMaximale Anzahl Teilnehmer: 1000"
+  },
+  "first_seen": "20261212T165820Z",
+  "modified": "20261212T165820Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225002@rotary.ch",
+   "SUMMARY:Regelmeeting Juni",
+   "DESCRIPTION:Webseite: https://www.heubergkeller.ch/",
+   "URL:https://rotaract-basel.ch/de/agenda/show/225002",
+   "DTSTART;TZID=Europe/Zurich:20270608T193000",
+   "DTEND;TZID=Europe/Zurich:20270608T210000",
+   "LOCATION:Heubergkeller\\, Heuberg 26\\, 4051 Basel\\, Switzerland",
+   "CATEGORIES:Rotaract"
+  ]
  }
 }
