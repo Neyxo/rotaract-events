@@ -274,12 +274,12 @@
  "222672": {
   "detail": {
    "description": "",
-   "image": "",
-   "registration": ""
+   "image": "https://geneve-international.rotaract.ch/media/cache/rotary_website_event_grid/6b0d5b606fc85.png",
+   "registration": "Date limite d'inscription: 15.12.2026 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261214T173501Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-222672@rotary.ch",
@@ -287,8 +287,8 @@
    "DESCRIPTION:A special meeting with the\\n\\nGovernor of District1990\\, René Loretan\\, followed by a friendly gathering with our members to celebrate the end of the year and wish everyone happy holidays!",
    "LOCATION:Beau-Rivage Genève",
    "URL:https://geneve-international.rotaract.ch/fr/agenda/show/222672",
-   "DTSTART;TZID=Europe/Zurich:20261216T180000",
-   "DTEND;TZID=Europe/Zurich:20261216T200000",
+   "DTSTART;TZID=Europe/Zurich:20261216T191500",
+   "DTEND;TZID=Europe/Zurich:20261216T210000",
    "X-MEMBERS-ONLY:TRUE"
   ]
  },

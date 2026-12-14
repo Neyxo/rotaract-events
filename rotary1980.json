@@ -127,7 +127,7 @@
    "description": "",
    "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6a2fe648cb4e3.jpg",
    "organiser": "Rotary Baden",
-   "registration": "Anmeldung bis: 14.12.2026 18:00"
+   "registration": ""
   },
   "first_seen": "20261111T095123Z",
   "modified": "20261122T095206Z",
@@ -1270,7 +1270,7 @@
    "description": "",
    "image": "",
    "organiser": "Rotary Balsthal",
-   "registration": "Anmeldung bis: 14.12.2026 08:15"
+   "registration": ""
   },
   "first_seen": "20261111T095123Z",
   "modified": "20261111T095123Z",
@@ -1627,6 +1627,254 @@
    "URL:https://rotary-laufenburg.ch/de/agenda/show/224768",
    "DTSTART;TZID=Europe/Zurich:20270527T120000",
    "DTEND;TZID=Europe/Zurich:20270527T133000"
+  ]
+ },
+ "225142": {
+  "detail": {
+   "description": "",
+   "image": "",
+   "organiser": "Rotary Balsthal",
+   "registration": ""
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225142@rotary.ch",
+   "SUMMARY:Halbjahres-GV",
+   "LOCATION:Gasthof Kreuz Egerkingen",
+   "URL:https://balsthal.rotary1980.ch/de/agenda/show/225142",
+   "DTSTART;TZID=Europe/Zurich:20270111T120000",
+   "DTEND;TZID=Europe/Zurich:20270111T140000"
+  ]
+ },
+ "225143": {
+  "detail": {
+   "description": "",
+   "image": "",
+   "organiser": "Rotary Balsthal",
+   "registration": ""
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225143@rotary.ch",
+   "SUMMARY:Neujahrsapèro",
+   "LOCATION:Gasthof Kreuz Egerkingen",
+   "URL:https://balsthal.rotary1980.ch/de/agenda/show/225143",
+   "DTSTART;TZID=Europe/Zurich:20270106T170000",
+   "DTEND;TZID=Europe/Zurich:20270106T190000"
+  ]
+ },
+ "225144": {
+  "detail": {
+   "description": "",
+   "image": "",
+   "organiser": "Rotary Balsthal",
+   "registration": ""
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225144@rotary.ch",
+   "SUMMARY:Vortrag: Finanzen im Alter",
+   "LOCATION:Gasthof Kreuz Egerkingen",
+   "URL:https://balsthal.rotary1980.ch/de/agenda/show/225144",
+   "DTSTART;TZID=Europe/Zurich:20270125T120000",
+   "DTEND;TZID=Europe/Zurich:20270125T133000"
+  ]
+ },
+ "225145": {
+  "detail": {
+   "description": "",
+   "image": "",
+   "organiser": "Rotary Balsthal",
+   "registration": ""
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225145@rotary.ch",
+   "SUMMARY:Vortrag: Spiritualität heute",
+   "LOCATION:Gasthof Kreuz Egerkingen",
+   "URL:https://balsthal.rotary1980.ch/de/agenda/show/225145",
+   "DTSTART;TZID=Europe/Zurich:20270118T120000",
+   "DTEND;TZID=Europe/Zurich:20270118T140000"
+  ]
+ },
+ "225181": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/7591581595.jpg",
+   "organiser": "Rotary Olten",
+   "registration": "Anmeldung bis: 13.01.2027 18:00"
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225181@rotary.ch",
+   "SUMMARY:Regio Apéro",
+   "DESCRIPTION:Regio Apéro\\nJeden 2. Mittwoch im Monat",
+   "LOCATION:Galerie - Bar",
+   "URL:https://rotary-olten.ch/de/agenda/show/225181",
+   "DTSTART;TZID=Europe/Zurich:20270113T180000",
+   "DTEND;TZID=Europe/Zurich:20270113T190000"
+  ]
+ },
+ "225183": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/9626476975.jpg",
+   "organiser": "Rotary Olten",
+   "registration": "Anmeldung bis: 10.02.2027 18:00"
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225183@rotary.ch",
+   "SUMMARY:Regio Apéro",
+   "DESCRIPTION:Regio Apéro\\nJeden 2. Mittwoch im Monat",
+   "LOCATION:Galerie - Bar",
+   "URL:https://rotary-olten.ch/de/agenda/show/225183",
+   "DTSTART;TZID=Europe/Zurich:20270210T180000",
+   "DTEND;TZID=Europe/Zurich:20270210T190000"
+  ]
+ },
+ "225184": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/2963261649.jpg",
+   "organiser": "Rotary Olten",
+   "registration": "Anmeldung bis: 10.03.2027 18:00"
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225184@rotary.ch",
+   "SUMMARY:Regio Apéro",
+   "DESCRIPTION:Regio Apéro\\nJeden 2. Mittwoch im Monat",
+   "LOCATION:Galerie - Bar",
+   "URL:https://rotary-olten.ch/de/agenda/show/225184",
+   "DTSTART;TZID=Europe/Zurich:20270310T180000",
+   "DTEND;TZID=Europe/Zurich:20270310T190000"
+  ]
+ },
+ "225185": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/4511752912.jpg",
+   "organiser": "Rotary Olten",
+   "registration": "Anmeldung bis: 14.04.2027 18:00"
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225185@rotary.ch",
+   "SUMMARY:Regio Apéro",
+   "DESCRIPTION:Regio Apéro\\nJeden 2. Mittwoch im Monat",
+   "LOCATION:Galerie - Bar",
+   "URL:https://rotary-olten.ch/de/agenda/show/225185",
+   "DTSTART;TZID=Europe/Zurich:20270414T180000",
+   "DTEND;TZID=Europe/Zurich:20270414T190000"
+  ]
+ },
+ "225187": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/7998612043.jpg",
+   "organiser": "Rotary Olten",
+   "registration": "Anmeldung bis: 21.01.2027 06:15"
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225187@rotary.ch",
+   "SUMMARY:Earlybird",
+   "DESCRIPTION:Earlybird\\nJeden 3. Donnerstag im Monat",
+   "LOCATION:Hotel Arte",
+   "URL:https://rotary-olten.ch/de/agenda/show/225187",
+   "DTSTART;TZID=Europe/Zurich:20270121T061500",
+   "DTEND;TZID=Europe/Zurich:20270121T070000"
+  ]
+ },
+ "225188": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/9901888982.jpg",
+   "organiser": "Rotary Olten",
+   "registration": "Anmeldung bis: 18.02.2027 06:15"
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225188@rotary.ch",
+   "SUMMARY:Earlybird",
+   "DESCRIPTION:Earlybird\\nJeden 3. Donnerstag im Monat",
+   "LOCATION:Hotel Arte",
+   "URL:https://rotary-olten.ch/de/agenda/show/225188",
+   "DTSTART;TZID=Europe/Zurich:20270218T061500",
+   "DTEND;TZID=Europe/Zurich:20270218T070000"
+  ]
+ },
+ "225189": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/7191400378.jpg",
+   "organiser": "Rotary Olten",
+   "registration": "Anmeldung bis: 18.03.2027 06:15"
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225189@rotary.ch",
+   "SUMMARY:Earlybird",
+   "DESCRIPTION:Earlybird\\nJeden 3. Donnerstag im Monat",
+   "LOCATION:Hotel Arte",
+   "URL:https://rotary-olten.ch/de/agenda/show/225189",
+   "DTSTART;TZID=Europe/Zurich:20270318T061500",
+   "DTEND;TZID=Europe/Zurich:20270318T070000"
+  ]
+ },
+ "225191": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6247569962.jpg",
+   "organiser": "Rotary Olten",
+   "registration": "Anmeldung bis: 15.04.2027 06:15"
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225191@rotary.ch",
+   "SUMMARY:Earlybird",
+   "DESCRIPTION:Earlybird\\nJeden 3. Donnerstag im Monat",
+   "LOCATION:Hotel Arte",
+   "URL:https://rotary-olten.ch/de/agenda/show/225191",
+   "DTSTART;TZID=Europe/Zurich:20270415T061500",
+   "DTEND;TZID=Europe/Zurich:20270415T070000"
   ]
  }
 }

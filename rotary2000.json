@@ -986,7 +986,7 @@
    "description": "",
    "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6ab0ec06d7ec9.jpg",
    "organiser": "Rotary Zürich-Nord",
-   "registration": "Anmeldung bis: 14.12.2026 11:45"
+   "registration": ""
   },
   "first_seen": "20261111T095123Z",
   "modified": "20261111T095123Z",
@@ -1352,6 +1352,108 @@
    "URL:https://rotary-zuercherweinland.ch/de/agenda/show/224062",
    "DTSTART;TZID=Europe/Zurich:20270218T121500",
    "DTEND;TZID=Europe/Zurich:20270218T140000"
+  ]
+ },
+ "224915": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b1ffefaec441.jpg",
+   "organiser": "Rotary Liechtenstein",
+   "registration": "Anmeldung bis: 12.01.2027 10:15"
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224915@rotary.ch",
+   "SUMMARY:Neujahrsfeier",
+   "DESCRIPTION:Neujahrsfeier des Rotary Club Liechtenstein\\nDer Rotary Club Liechtenstein freut sich sehr\\, zum Beginn des neuen Jahres zu einem Neujahrsempfang in sein Clublokal im Hotel Löwen einzuladen. Gerne möchten wir diesen besonderen Anlass nutzen\\, um gemeinsam mit unseren Partnerinnen in geselliger Atmosp...",
+   "LOCATION:Hotel Gasthof Löwen",
+   "URL:https://liechtenstein.rotary2000.ch/de/agenda/show/224915",
+   "DTSTART;TZID=Europe/Zurich:20270112T180000",
+   "DTEND;TZID=Europe/Zurich:20270112T220000"
+  ]
+ },
+ "225171": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/9668083775.jpg",
+   "organiser": "Rotary Liechtenstein",
+   "registration": "Anmeldung bis: 21.01.2027 07:00"
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225171@rotary.ch",
+   "SUMMARY:Gipfel-Treffen bei Peter Demmel",
+   "LOCATION:Kaffeeösterei Demmel",
+   "URL:https://liechtenstein.rotary2000.ch/de/agenda/show/225171",
+   "DTSTART;TZID=Europe/Zurich:20270121T070000",
+   "DTEND;TZID=Europe/Zurich:20270121T090000"
+  ]
+ },
+ "225173": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/4134298851.jpg",
+   "organiser": "Rotary Liechtenstein",
+   "registration": "Anmeldung bis: 18.02.2027 07:00"
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225173@rotary.ch",
+   "SUMMARY:Gipfel-Treffen bei Peter Demmel",
+   "LOCATION:Kaffeeösterei Demmel",
+   "URL:https://liechtenstein.rotary2000.ch/de/agenda/show/225173",
+   "DTSTART;TZID=Europe/Zurich:20270218T070000",
+   "DTEND;TZID=Europe/Zurich:20270218T090000"
+  ]
+ },
+ "225174": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/5519201341.jpg",
+   "organiser": "Rotary Liechtenstein",
+   "registration": "Anmeldung bis: 18.03.2027 07:00"
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225174@rotary.ch",
+   "SUMMARY:Gipfel-Treffen bei Peter Demmel",
+   "LOCATION:Kaffeeösterei Demmel",
+   "URL:https://liechtenstein.rotary2000.ch/de/agenda/show/225174",
+   "DTSTART;TZID=Europe/Zurich:20270318T070000",
+   "DTEND;TZID=Europe/Zurich:20270318T090000"
+  ]
+ },
+ "225192": {
+  "detail": {
+   "description": "",
+   "image": "",
+   "organiser": "Rotary Liechtenstein",
+   "registration": ""
+  },
+  "first_seen": "20261214T173501Z",
+  "modified": "20261214T173501Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225192@rotary.ch",
+   "SUMMARY:Reporting Dienstprojekte 1. Halbjahr\\; Präsentation neue Projekte",
+   "DESCRIPTION:Die Dienste mit externer Wirkung (Gemein-\\, Jugend- und Berufsdienst) haben im Dezember ihre Strategien konsolidiert\\, künftige Fokus- oder Herzensprojekte vorevaluiert und das Projektreporting an die Mitglieder konzipiert. Im Meeting  Partnerinnen und Partner sind herzlich willkommen.",
+   "LOCATION:Hotel Gasthof Löwen",
+   "URL:https://liechtenstein.rotary2000.ch/de/agenda/show/225192",
+   "DTSTART;TZID=Europe/Zurich:20270119T121500",
+   "DTEND;TZID=Europe/Zurich:20270119T134500"
   ]
  }
 }
