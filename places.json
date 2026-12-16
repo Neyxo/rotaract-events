@@ -12,6 +12,7 @@
   true
  ],
  "21 - Lugano, Lugano": null,
+ "3012 Bern / Seminarraum A 015": null,
  "3123 Belp": [
   46.88888,
   7.49875,
@@ -914,6 +915,7 @@
  "Saanen, Ferienhaus Eggli": null,
  "Salon d’Or": null,
  "Salon d’Or, Bern": null,
+ "Schanzeneckstrasse 1, 3012 Bern / Seminarraum A 015": null,
  "Schanzenstrasse 5, 3008 Bern": [
   46.94789,
   7.43614,
@@ -1139,6 +1141,12 @@
   7.43866,
   false
  ],
+ "Universität Bern (UniS)": [
+  46.94992,
+  7.43578,
+  false
+ ],
+ "Universität Bern (UniS), Schanzeneckstrasse 1, 3012 Bern / Seminarraum A 015": null,
  "Universität Bern, Bern": [
   46.95095,
   7.43866,

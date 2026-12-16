@@ -337,7 +337,7 @@
    "description": "",
    "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b0e658e1c359.jpeg",
    "organiser": "Rotary St. Gallen-Freudenberg",
-   "registration": "Anmeldung bis: 15.12.2026 14:00"
+   "registration": ""
   },
   "first_seen": "20261111T095123Z",
   "modified": "20261111T095123Z",
@@ -1312,6 +1312,27 @@
    "DTEND;TZID=Europe/Zurich:20270415T140000"
   ]
  },
+ "223800": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/3777638828.jpg",
+   "organiser": "Rotary Liechtenstein",
+   "registration": "Anmeldung bis: 09.03.2027 10:15"
+  },
+  "first_seen": "20261216T133211Z",
+  "modified": "20261216T133211Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-223800@rotary.ch",
+   "SUMMARY:Klassifikationsvortrag Gerald Hosp",
+   "DESCRIPTION:Rotary ist eine berufsständisch aufgebaute Gemeinschaft. Sie lebt von und mit Vertretern der verschiedenen beruflichen Klassifikationen. Rotarier wird man durch seinen Beruf. Jeder Rotarier ist im Club der Repräsentant seines Berufszweiges. Klassifikationsvorträge dienen dem Berufsdienst für die ro...",
+   "LOCATION:Hotel Gasthof Löwen",
+   "URL:https://liechtenstein.rotary2000.ch/de/agenda/show/223800",
+   "DTSTART;TZID=Europe/Zurich:20270309T121500",
+   "DTEND;TZID=Europe/Zurich:20270309T134500"
+  ]
+ },
  "224031": {
   "detail": {
    "description": "",
@@ -1438,22 +1459,64 @@
  "225192": {
   "detail": {
    "description": "",
-   "image": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b20451647e62.png",
    "organiser": "Rotary Liechtenstein",
-   "registration": ""
+   "registration": "Anmeldung bis: 19.01.2027 10:15"
   },
   "first_seen": "20261214T173501Z",
-  "modified": "20261214T173501Z",
-  "sequence": 0,
+  "modified": "20261216T133211Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-225192@rotary.ch",
-   "SUMMARY:Reporting Dienstprojekte 1. Halbjahr\\; Präsentation neue Projekte",
-   "DESCRIPTION:Die Dienste mit externer Wirkung (Gemein-\\, Jugend- und Berufsdienst) haben im Dezember ihre Strategien konsolidiert\\, künftige Fokus- oder Herzensprojekte vorevaluiert und das Projektreporting an die Mitglieder konzipiert. Im Meeting  Partnerinnen und Partner sind herzlich willkommen.",
+   "SUMMARY:Planung und Reporting Dienstprojekte RC Liechtenstein",
+   "DESCRIPTION:Die Dienste mit externer Wirkung (Gemein-\\, Jugend- und Berufsdienst) haben im Dezember ihre Einzelstrategien konsolidiert\\, künftige Fokus- oder Herzensprojekte vorevaluiert und das Projektreporting an die Mitglieder konzipiert. Im Meeting  werden die Resultate und die Wirkung der laufenden Projekte...",
    "LOCATION:Hotel Gasthof Löwen",
    "URL:https://liechtenstein.rotary2000.ch/de/agenda/show/225192",
    "DTSTART;TZID=Europe/Zurich:20270119T121500",
    "DTEND;TZID=Europe/Zurich:20270119T134500"
+  ]
+ },
+ "225204": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/1013836968.jpg",
+   "organiser": "Rotary Liechtenstein",
+   "registration": "Anmeldung bis: 26.01.2027 10:15"
+  },
+  "first_seen": "20261216T133211Z",
+  "modified": "20261216T133211Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225204@rotary.ch",
+   "SUMMARY:Büttenrede von Rot. Walter Boss",
+   "DESCRIPTION:Die Büttenrede unseres rotarischen Freunds Walter Boss ist ein wesentlicher Bestandteil unserer Clubtradition. Mit seinem feinen Witz und treffenden Pointen hat Walter die Ereignisse des vergangenen Kalenderjahres in überraschende Reime gefasst und wird uns so nicht nur zum Schmunzeln\\, sondern auch ...",
+   "LOCATION:Hotel Gasthof Löwen",
+   "URL:https://liechtenstein.rotary2000.ch/de/agenda/show/225204",
+   "DTSTART;TZID=Europe/Zurich:20270126T121500",
+   "DTEND;TZID=Europe/Zurich:20270126T134500"
+  ]
+ },
+ "225223": {
+  "detail": {
+   "description": "",
+   "image": "",
+   "organiser": "Rotary Liechtenstein",
+   "registration": "Anmeldung bis: 02.03.2027 10:15"
+  },
+  "first_seen": "20261216T133211Z",
+  "modified": "20261216T133211Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225223@rotary.ch",
+   "SUMMARY:Vortragsmeeting mit Dr. Jürn Sanders",
+   "DESCRIPTION:tbd Dr. Jürn Sanders ist Agrarökonom\\, Politik- und Wirtschaftswissenschaftler sowie Vorsitzender der Geschäftsleitung von FiBL Schweiz (Forschungsinstitut für biologischen Landbau in Frick) und Präsident von FiBL Europe. Partnerinnen sind zu Vortragsmeetings willkommen.",
+   "LOCATION:Hotel Gasthof Löwen",
+   "URL:https://liechtenstein.rotary2000.ch/de/agenda/show/225223",
+   "DTSTART;TZID=Europe/Zurich:20270302T121500",
+   "DTEND;TZID=Europe/Zurich:20270302T134500"
   ]
  }
 }

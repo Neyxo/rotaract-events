@@ -380,12 +380,12 @@
  "222512": {
   "detail": {
    "description": "Liebe Rotaracterinnen und Rotaracter\n\nBitte tragt euch schon jetzt den Donnerstag, 21. Januar 2027, in die Agenda ein. An diesem Abend findet unsere Winter-Generalversammlung statt.\n\nDie GV ist der Moment, in dem wir gemeinsam auf das erste halbe Clubjahr zurückblicken und die Weichen für die Zukunft stellen. Jede Stimme zählt. Wir freuen uns deshalb, wenn möglichst viele von euch dabei sind und mitentscheiden.\n\nVorgesehene Traktanden\n\nBegrüssung und Wahl der Stimmenzähler\n\nGenehmigung der Traktandenliste und des letzten GV-Protokolls\n\nRückblick der Präsidentin auf das erste Halbjahr\n\nFinanzen und Zwischenstand Budget\n\nMitgliedermutationen\n\nAusblick auf das zweite Halbjahr\n\nAnträge und Diverses\nWir freuen uns auf einen lebendigen Abend mit euch!\n\nHerzliche Grüsse\n\nCaroline & das Vorstandsteam",
-   "image": "https://bern.rotaract.ch/media/cache/rotary_website_content_grid_images/rc/NaR3AzHW/3539242357.png?v=1.6.0",
+   "image": "https://bern.rotaract.ch/media/cache/rotary_website_content_grid_images/rc/NaR3AzHW/3539242357.png?v=1.07",
    "registration": "Anmeldung bis: Mittwoch, 20. Januar 2027 um 17:00\n\nMaximale Anzahl Teilnehmer: 25"
   },
   "first_seen": "20261122T095206Z",
-  "modified": "20261122T095206Z",
-  "sequence": 0,
+  "modified": "20261216T133211Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-222512@rotary.ch",
@@ -394,7 +394,7 @@
    "URL:https://bern.rotaract.ch/de/agenda/show/222512",
    "DTSTART;TZID=Europe/Zurich:20270121T181500",
    "DTEND;TZID=Europe/Zurich:20270121T203000",
-   "LOCATION:Universität Bern",
+   "LOCATION:Universität Bern (UniS)\\, Schanzeneckstrasse 1\\, 3012 Bern / Seminarraum A 015",
    "CATEGORIES:Rotaract"
   ]
  },
