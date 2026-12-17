@@ -1048,5 +1048,26 @@
    "LOCATION:Neuweg 12\\, 8125 Zollikerberg",
    "CATEGORIES:Rotaract"
   ]
+ },
+ "225279": {
+  "detail": {
+   "description": "Komm mit uns ins Tierheim Zürich und\n\nleiste einen wertvollen Beitrag für die Tiere!\n\nWas dich erwartet:\n\nMithilfe bei der Reinigung und Instandhaltung der Außengehege\nLeichte Gartenarbeiten (z. B. Unkrautjäten)\nUnterstützung bei kleinen Verbesserungsprojekten, wie dem Bau von Hecken für Hundegehege\nEine kurze Führung durch das Tierheim (wenn es die Zeit erlaubt)\nWir freuen uns darauf, dich dort zu sehen und gemeinsam etwas zu verändern!",
+   "image": "https://rotaract-zuerich.ch/media/cache/rotary_website_content_grid_images/rc/JJnoYpg6/8232836434.jpg?v=1.07",
+   "registration": "Anmeldung bis: Donnerstag, 11. März 2027 um 23:55\n\nMaximale Anzahl Teilnehmer: 8"
+  },
+  "first_seen": "20261217T083145Z",
+  "modified": "20261217T083145Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225279@rotary.ch",
+   "SUMMARY:Sozialprojekt: Tierschutz",
+   "DESCRIPTION:Webseite: https://www.zuerchertierschutz.ch/de/\\nReferenten/innen: ",
+   "URL:https://rotaract-zuerich.ch/de/agenda/show/225279",
+   "DTSTART;TZID=Europe/Zurich:20270313T090000",
+   "DTEND;TZID=Europe/Zurich:20270313T130000",
+   "LOCATION:Tierschutz Zürich\\, Zürichbergstrasse 263\\, 8044 Zürich",
+   "CATEGORIES:Rotaract"
+  ]
  }
 }
