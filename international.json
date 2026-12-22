@@ -2,7 +2,7 @@
  "eu2067": {
   "detail": {
    "description": "",
-   "image": "",
+   "image": "https://rotaracteurope.eu/wp-content/uploads/2026/12/cluj-napoca-city.jpg",
    "registration": ""
   },
   "first_seen": "20261111T095123Z",
@@ -20,7 +20,7 @@
  "eu2069": {
   "detail": {
    "description": "",
-   "image": "",
+   "image": "https://rotaracteurope.eu/wp-content/uploads/2026/12/satu-mare-city.jpg",
    "registration": ""
   },
   "first_seen": "20261111T095123Z",
@@ -38,7 +38,7 @@
  "eu2071": {
   "detail": {
    "description": "",
-   "image": "",
+   "image": "https://rotaracteurope.eu/wp-content/uploads/2026/12/sibiu-city.jpg",
    "registration": ""
   },
   "first_seen": "20261111T095123Z",
@@ -56,7 +56,7 @@
  "eu2074": {
   "detail": {
    "description": "",
-   "image": "",
+   "image": "https://rotaracteurope.eu/wp-content/uploads/2026/12/napoli-city.jpg",
    "registration": ""
   },
   "first_seen": "20261111T095123Z",
@@ -69,6 +69,42 @@
    "URL:https://rotaracteurope.eu/event/euco-napoli/",
    "DTSTART;VALUE=DATE:20270414",
    "DTEND;VALUE=DATE:20270419"
+  ]
+ },
+ "eu3007": {
+  "detail": {
+   "description": "",
+   "image": "https://rotaracteurope.eu/wp-content/uploads/2026/12/napoli-city.jpg",
+   "registration": ""
+  },
+  "first_seen": "20261222T090254Z",
+  "modified": "20261222T090254Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:rotaract-europe-3007@rotaracteurope.eu",
+   "SUMMARY:Pre-EUCO Napoli",
+   "URL:https://rotaracteurope.eu/event/pre-euco-napoli/",
+   "DTSTART;VALUE=DATE:20270412",
+   "DTEND;VALUE=DATE:20270415"
+  ]
+ },
+ "eu3008": {
+  "detail": {
+   "description": "",
+   "image": "https://rotaracteurope.eu/wp-content/uploads/2026/12/napoli-city.jpg",
+   "registration": ""
+  },
+  "first_seen": "20261222T090254Z",
+  "modified": "20261222T090254Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:rotaract-europe-3008@rotaracteurope.eu",
+   "SUMMARY:Post-EUCO Napoli",
+   "URL:https://rotaracteurope.eu/event/post-euco-napoli/",
+   "DTSTART;VALUE=DATE:20270418",
+   "DTEND;VALUE=DATE:20270421"
   ]
  },
  "ri-convention-2027": {

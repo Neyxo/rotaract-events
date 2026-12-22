@@ -61,5 +61,47 @@
    "LOCATION:Basel",
    "CATEGORIES:Rotaract"
   ]
+ },
+ "225562": {
+  "detail": {
+   "description": "Was ist das KidsCamp?\n\nEin Sommerlager für Kinder im Alter von 6 bis 11 Jahren aus sozial oder finanziell benachteiligten Familien.\n\nEin soziales Projekt von Rotaract- und Rotary-Clubs, das durch Spenden finanziert wird und für die Kinder kostenlos ist.\n\nDie gesamte Organisation und Betreuung erfolgt ehrenamtlich.\n\nWie kannst du helfen?\n\nZeltbetreuerinnen und Zeltbetreuer\n\nProgrammhelferinnen und Programmhelfer\n\nSpringerteam\n\nKüchenteam\n\nInfrastruktur und verschiedene Aufgaben\n\nAnmeldung: KidsCamp Schweiz 2027 - Helferanmeldung - Doodle\n\nKontakt: kidscampswitzerland@outlook.com\n\nMeldet euch bei Rückfragen oder Anliegen direkt beim Team des KidsCamp.",
+   "image": "https://rotaract.ch/media/cache/rotary_website_content_grid_images/rc/8vwMbMwk/6b298b7aef1b9.png?v=1.07",
+   "registration": ""
+  },
+  "first_seen": "20261222T090254Z",
+  "modified": "20261222T090254Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225562@rotary.ch",
+   "SUMMARY:KidsCamp 2027",
+   "DESCRIPTION:Webseite: https://swiss.rotaract-kidscamp.de",
+   "URL:https://rotaract.ch/de/agenda/show/225562",
+   "DTSTART;TZID=Europe/Zurich:20270724T090000",
+   "DTEND;TZID=Europe/Zurich:20270731T180000",
+   "LOCATION:Saanen · Bernese Oberland",
+   "CATEGORIES:Rotaract"
+  ]
+ },
+ "225563": {
+  "detail": {
+   "description": "Rotary International hautnah erleben! 🌍\n\nWir werden unseren Distriktevent im Rotary Office in Zürich haben.\n\nDu möchtest mehr darüber erfahren, wie Rotary International funktioniert und welche Möglichkeiten die Mitgliedschaft in unserem Distrikt bietet?\n\nDann sei am 27. Februar 2027 dabei, wenn die Rotaract Mitlgieder des Distrikt 1980 das Rotary International Office in Zürich besuchen!",
+   "image": "https://rotaract.ch/media/cache/rotary_website_content_grid_images/rc/BS19VITq/6b2992fe4130c.png?v=1.07",
+   "registration": "Anmeldung bis: Samstag, 27. Februar 2027 um 11:00\n\nMaximale Anzahl Teilnehmer: 1000"
+  },
+  "first_seen": "20261222T090254Z",
+  "modified": "20261222T090254Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225563@rotary.ch",
+   "SUMMARY:D1980: Besuch des RI Office",
+   "DESCRIPTION:",
+   "URL:https://rotaract.ch/de/agenda/show/225563",
+   "DTSTART;TZID=Europe/Zurich:20270227T110000",
+   "DTEND;TZID=Europe/Zurich:20270227T150000",
+   "LOCATION:Rotary International\\, Witikonerstrasse 15\\, 8032 Zürich\\, Schweiz",
+   "CATEGORIES:Rotaract"
+  ]
  }
 }

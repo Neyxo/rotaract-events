@@ -883,6 +883,7 @@
  "Rodteggstrasse 3, 6005 Luzern, Raum Bonjour": null,
  "Romero und anschliessend Rose Baden": null,
  "Romero und anschliessend Rose Baden, Baden": null,
+ "Rotary International, Witikonerstrasse 15, 8032 Zürich, Schweiz": null,
  "Rotdegg Stiftung": null,
  "Rotdegg Stiftung, Rodteggstrasse 3, 6005 Luzern, Raum Bonjour": null,
  "Rotonde du Mont-Blanc": [
@@ -908,6 +909,11 @@
   false
  ],
  "Saanen": [
+  46.48976,
+  7.26158,
+  true
+ ],
+ "Saanen · Bernese Oberland": [
   46.48976,
   7.26158,
   true
@@ -1257,6 +1263,11 @@
   47.49917,
   8.72915,
   true
+ ],
+ "Witikonerstrasse 15, 8032 Zürich, Schweiz": [
+  47.36409,
+  8.56708,
+  false
  ],
  "Ziegeleiweg 1, 6048 Horw": [
   47.01827,
