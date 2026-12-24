@@ -20,6 +20,7 @@ const STATUS: Status = {
   run: "",
 };
 let status: Status | null = STATUS;
+let polaris: () => Promise<unknown> = async () => ({}); // a club's site, asked from the device
 const run = (conclusion: string | null, created_at: string, i = 1) => ({
   html_url: "https://github.com/x/runs/" + i,
   event: "push",
@@ -86,6 +87,7 @@ beforeAll(async () => {
           ],
         };
       if (url.endsWith("/runs?per_page=30")) return { ok: true, json: async () => ({ workflow_runs: RUNS }) };
+      if (url.endsWith("/robots.txt")) return polaris();
       if (url === "status.json") {
         if (!status) throw new Error("offline");
         return { ok: true, json: async () => structuredClone(status) };
@@ -282,6 +284,16 @@ describe("developer screen", () => {
     expect(document.querySelectorAll<HTMLElement>(".devlight small")[1]!.textContent).toMatch(
       / · run of commit abc1234$/,
     );
+  });
+
+  it("a run without connection: this device asks Polaris itself, so a block is told from an outage", async () => {
+    status = { ...STATUS, failures: ["bern: no connection to the server (timed out)"] };
+    (await page()).getByText(/^Polaris answers this device right now\./);
+    polaris = () => Promise.reject(new TypeError("Failed to fetch"));
+    (await page()).getByText(/^Polaris doesn't answer this device either/);
+    polaris = async () => ({});
+    status = { ...STATUS, failures: ["bern: the server had an internal error (HTTP 500)"] };
+    expect((await page()).queryByText(/Polaris (answers|doesn)/)).toBeNull();
   });
 
   it("runs and commits pages, the run that built this page marked", async () => {

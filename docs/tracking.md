@@ -21,7 +21,7 @@ Each run syncs Polaris into `data/<club-id>.json` and builds the feeds and the s
 
 ## status.json
 
-Each run writes `status.json` next to the site: when it ran, event counts per club, `failures` (the run is marked failed), `warnings` (worth a look, not a failure: an empty list, a club that had upcoming events and now lists none, a site with no upcoming events at all, unreadable list dates), `unreadable` (per club, the number of list items without a readable date), and the commit and Actions run that built it. The developer screen shows it, the failures grouped by reason. Instagram problems are warnings there and never fail a run.
+Each run writes `status.json` next to the site: when it ran, event counts per club, `failures` (the run is marked failed), `warnings` (worth a look, not a failure: an empty list, a club that had upcoming events and now lists none, a site with no upcoming events at all, unreadable list dates), `unreadable` (per club, the number of list items without a readable date), and the commit and Actions run that built it. The developer screen shows it, the failures grouped by reason. When a run got no connection or was refused, the screen also asks one club's site from the device: an answer there means Polaris is up and only GitHub can't get through. Instagram problems are warnings there and never fail a run.
 
 History starts with the current year; clubs with `backfill = true` import every past year on their first run. Feeds and the site carry the last 24 months plus the future.
 

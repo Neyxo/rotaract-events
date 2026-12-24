@@ -368,11 +368,34 @@ export function groupFailures(failures: string[], names: Record<string, string>)
     }));
 }
 
+/** Is Polaris down, or can only GitHub not reach it? This device asks one club's site itself. The answer can't be read (the site
+ *  allows no other origin), but that there is one is enough. It is the state now, not at the time of the run. */
+function BlockCheck({ url }: { url: string }) {
+  const [up, setUp] = useState<boolean | null>(null);
+  useEffect(() => {
+    fetch(url + "/robots.txt", { mode: "no-cors", cache: "no-store", signal: AbortSignal.timeout(10_000) }).then(
+      () => setUp(true),
+      () => setUp(false),
+    );
+  }, [url]);
+  if (up === null) return <p>Checking whether Polaris answers this device…</p>;
+  return (
+    <p>
+      {up
+        ? "Polaris answers this device right now. If it still fails on GitHub, GitHub is probably blocked or cut off on the way."
+        : "Polaris doesn't answer this device either: it is probably down, or this device is offline."}
+    </p>
+  );
+}
+
 /** what could not be read, and that the old events are still there */
 function Failures({ failures }: { failures: string[] }) {
   const { data, rotary } = useData();
   const names = Object.fromEntries([...data.clubs, ...rotary.clubs].map((c) => [c.id, c.short]));
   if (!failures.length) return <p className="devok">✓ No failures in the last run</p>;
+  // a whole club without an answer, or refused (see reason() in polaris_feed.py)
+  const cutOff = failures.some((f) => /: (no connection to|the server (refused|stopped))/.test(f));
+  const site = data.clubs.find((c) => !c.source)?.url;
   return (
     <div className="devfail">
       {groupFailures(failures, names).map(({ reason, what }) => (
@@ -381,6 +404,7 @@ function Failures({ failures }: { failures: string[] }) {
           {what ? <span>{what}</span> : null}
         </p>
       ))}
+      {cutOff && site ? <BlockCheck url={site} /> : null}
       <p>The events from the last good reading stay in the app.</p>
     </div>
   );
