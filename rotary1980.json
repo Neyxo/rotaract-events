@@ -172,12 +172,12 @@
    "registration": "Anmeldung bis: 28.12.2026 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215479@rotary.ch",
-   "SUMMARY:Plauderlunch",
+   "SUMMARY:Plauderlunch [LETZTES MAL IM DU PARC]",
    "LOCATION:Hotel Du Parc",
    "URL:https://rotary-baden.ch/de/agenda/show/215479",
    "DTSTART;TZID=Europe/Zurich:20261229T121500",
@@ -192,14 +192,14 @@
    "registration": "Anmeldung bis: 04.01.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215527@rotary.ch",
-   "SUMMARY:Vorstellung Pfarrleitung des Katholisches Pfarramts Baden",
-   "DESCRIPTION:Mit Claudio Tomassini-Balmer und Stefan Essig darf der Rotary Club Baden zwei Persönlichkeiten kennenlernen\\, die seit vielen Jahren mit grossem Engagement in der Seelsorge und Gemeindearbeit wirken. Gemeinsam übernehmen sie die Leitung der Pfarrei Baden und bringen dabei unterschiedliche\\, wertvolle...",
-   "LOCATION:Hotel Du Parc",
+   "SUMMARY:Vorstellung Pfarrleitung des Katholisches Pfarramts Baden [NEUE LOCATION]",
+   "DESCRIPTION:WICHTIG: Ab jetzt finden unsere Mittagsanlässe im Restaurant Paradies in Baden statt. Mit Claudio Tomassini-Balmer und Stefan Essig darf der Rotary Club Baden zwei Persönlichkeiten kennenlernen\\, die seit vielen Jahren mit grossem Engagement in der Seelsorge und Gemeindearbeit wirken. Gemeinsam über...",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215527",
    "DTSTART;TZID=Europe/Zurich:20270105T121500",
    "DTEND;TZID=Europe/Zurich:20270105T133000"
@@ -208,18 +208,19 @@
  "215528": {
   "detail": {
    "description": "",
-   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/7721389660.jpg",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6b28d2fb3933a.jpg",
    "organiser": "Rotary Baden",
    "registration": "Anmeldung bis: 11.01.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215528@rotary.ch",
-   "SUMMARY:Präsenzlunch",
-   "LOCATION:Hotel Du Parc",
+   "SUMMARY:Präsenzlunch [NEUE LOCATION]",
+   "DESCRIPTION:WICHTIG: Ab jetzt finden unsere Mittagsanlässe im Restaurant Paradies in Baden statt.",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215528",
    "DTSTART;TZID=Europe/Zurich:20270112T121500",
    "DTEND;TZID=Europe/Zurich:20270112T133000"
@@ -233,14 +234,14 @@
    "registration": "Anmeldung bis: 18.01.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261207T114158Z",
-  "sequence": 1,
+  "modified": "20261224T001333Z",
+  "sequence": 2,
   "status": "active",
   "vevent": [
    "UID:polaris-215533@rotary.ch",
-   "SUMMARY:Wahrheit als Verantwortung - Eine philosophische Betrachtung von KI",
-   "DESCRIPTION:Wo finden wir in einer zunehmend komplexen und digitalisierten Welt noch Wahrheit? Und wenn wir sie nicht eindeutig erkennen können\\, was dürfen wir dann zumindest einfordern? Die Antwort lautet: Verantwortung. Unser geschätzter rotarischer Kollege Prof. Dr. David J. Krieger beleuchtet in seinem Vor...",
-   "LOCATION:Hotel Du Parc",
+   "SUMMARY:Wahrheit als Verantwortung - Eine philosophische Betrachtung von KI [NEUE LOCATION]",
+   "DESCRIPTION:WICHTIG: Ab jetzt finden unsere Mittagsanlässe im Restaurant Paradies in Baden statt. Wo finden wir in einer zunehmend komplexen und digitalisierten Welt noch Wahrheit? Und wenn wir sie nicht eindeutig erkennen können\\, was dürfen wir dann zumindest einfordern? Die Antwort lautet: Verantwortung. Uns...",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215533",
    "DTSTART;TZID=Europe/Zurich:20270119T121500",
    "DTEND;TZID=Europe/Zurich:20270119T133000"
@@ -254,14 +255,14 @@
    "registration": "Anmeldung bis: 08.02.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261211T181840Z",
-  "sequence": 1,
+  "modified": "20261224T001333Z",
+  "sequence": 2,
   "status": "active",
   "vevent": [
    "UID:polaris-215544@rotary.ch",
    "SUMMARY:Rotaract Baden stellt vor: Karma Floor an der Badenfahrt",
    "DESCRIPTION:Nicolas Chapuis und Marc Güntensperger stellen den Karmafloor des Rotaract Baden an der Badenfahrt vor. Gemeinschaft\\, Engagement und Spass sind unser Ding. Mit dem Karma Floor bringt der Rotaract Baden gute Musik\\, coole Drinks und beste Stimmung an die Badenfahrt. Hier wird getanzt\\, angestossen ...",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215544",
    "DTSTART;TZID=Europe/Zurich:20270209T121500",
    "DTEND;TZID=Europe/Zurich:20270209T133000"
@@ -270,18 +271,18 @@
  "215545": {
   "detail": {
    "description": "",
-   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/1056255910.jpg",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6b28d2fc9b8b8.jpg",
    "organiser": "Rotary Baden",
    "registration": "Anmeldung bis: 15.02.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215545@rotary.ch",
    "SUMMARY:Plauderlunch",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215545",
    "DTSTART;TZID=Europe/Zurich:20270216T121500",
    "DTEND;TZID=Europe/Zurich:20270216T133000"
@@ -290,18 +291,18 @@
  "215546": {
   "detail": {
    "description": "",
-   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/1647983928.jpg",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6b28d2fe14fa7.jpg",
    "organiser": "Rotary Baden",
    "registration": "Anmeldung bis: 22.02.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215546@rotary.ch",
    "SUMMARY:Präsenzlunch (Dienstag)",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215546",
    "DTSTART;TZID=Europe/Zurich:20270223T121500",
    "DTEND;TZID=Europe/Zurich:20270223T133000"
@@ -315,14 +316,14 @@
    "registration": "Anmeldung bis: 01.03.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215550@rotary.ch",
    "SUMMARY:Zukunft von KI im Recht - Die grossen Änderungen",
    "DESCRIPTION:Künstliche Intelligenz verändert die Arbeitswelt – und die Juristerei steht dabei im Zentrum eines tiefgreifenden Wandels. Welche Aufgaben wird KI künftig übernehmen? Wo liegen Chancen\\, wo die rechtlichen und ethischen Grenzen? David Rosenthal gibt Einblicke in die Zukunft der Rechtsberatung im Zei...",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215550",
    "DTSTART;TZID=Europe/Zurich:20270302T121500",
    "DTEND;TZID=Europe/Zurich:20270302T133000"
@@ -331,18 +332,18 @@
  "215555": {
   "detail": {
    "description": "",
-   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/3792731751.jpg",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6b28d2fef2cc6.jpg",
    "organiser": "Rotary Baden",
    "registration": "Anmeldung bis: 15.03.2027 18:30"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215555@rotary.ch",
    "SUMMARY:Präsenzlunch",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215555",
    "DTSTART;TZID=Europe/Zurich:20270316T121500",
    "DTEND;TZID=Europe/Zurich:20270316T133000"
@@ -351,18 +352,18 @@
  "215568": {
   "detail": {
    "description": "",
-   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/8109306594.jpg",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6b28d30038a9c.jpg",
    "organiser": "Rotary Baden",
    "registration": "Anmeldung bis: 05.04.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215568@rotary.ch",
    "SUMMARY:Plauderlunch",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215568",
    "DTSTART;TZID=Europe/Zurich:20270406T121500",
    "DTEND;TZID=Europe/Zurich:20270406T133000"
@@ -371,18 +372,18 @@
  "215569": {
   "detail": {
    "description": "",
-   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/9043978446.jpg",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6b28d3014d8f4.jpg",
    "organiser": "Rotary Baden",
    "registration": "Anmeldung bis: 12.04.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215569@rotary.ch",
    "SUMMARY:Präsenzlunch (Dienstag)",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215569",
    "DTSTART;TZID=Europe/Zurich:20270413T121500",
    "DTEND;TZID=Europe/Zurich:20270413T133000"
@@ -391,18 +392,18 @@
  "215578": {
   "detail": {
    "description": "",
-   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/2671664959.jpg",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6b28d302c1ad0.jpg",
    "organiser": "Rotary Baden",
    "registration": "Anmeldung bis: 19.04.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215578@rotary.ch",
    "SUMMARY:Plauderlunch",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215578",
    "DTSTART;TZID=Europe/Zurich:20270420T121500",
    "DTEND;TZID=Europe/Zurich:20270420T133000"
@@ -416,14 +417,14 @@
    "registration": "Anmeldung bis: 26.04.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215579@rotary.ch",
    "SUMMARY:Old-Timer Rallies - Erlebnisse von \"Team Paddy Murphy\"",
    "DESCRIPTION:Mick Schneider vom „Team Paddy Murphy“ gibt spannende Einblicke in die Welt der Oldtimer-Rallyes – aus der Perspektive eines Fahrers und Organisators. Er berichtet aus erster Hand\\, wie solche Rallyes geplant\\, geführt und auf der Strecke erlebt werden. Dabei geht es nicht nur um klassische Fahrzeuge...",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215579",
    "DTSTART;TZID=Europe/Zurich:20270427T121500",
    "DTEND;TZID=Europe/Zurich:20270427T133000"
@@ -437,14 +438,14 @@
    "registration": "Anmeldung bis: 03.05.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215581@rotary.ch",
    "SUMMARY:Der Wert des Debattierens",
    "DESCRIPTION:Debatten sind ein zentrales Element demokratischer Bildung – sie schulen Urteilsfähigkeit\\, fördern differenziertes Argumentieren und stärken die Fähigkeit\\, komplexe gesellschaftliche Fragen einzuordnen. Im Lunch-Referat gibt Prof. Dr. Monika Waldis einen Einblick in aktuelle Forschungsarbeiten der ...",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215581",
    "DTSTART;TZID=Europe/Zurich:20270504T121500",
    "DTEND;TZID=Europe/Zurich:20270504T133000"
@@ -458,13 +459,13 @@
    "registration": "Anmeldung bis: 10.05.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215582@rotary.ch",
    "SUMMARY:Präsenzlunch",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215582",
    "DTSTART;TZID=Europe/Zurich:20270511T121500",
    "DTEND;TZID=Europe/Zurich:20270511T133000"
@@ -473,18 +474,18 @@
  "215584": {
   "detail": {
    "description": "",
-   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/7407969485.jpg",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6b28d303ddc6b.jpg",
    "organiser": "Rotary Baden",
    "registration": "Anmeldung bis: 17.05.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215584@rotary.ch",
    "SUMMARY:Plauderlunch",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215584",
    "DTSTART;TZID=Europe/Zurich:20270518T121500",
    "DTEND;TZID=Europe/Zurich:20270518T133000"
@@ -498,14 +499,14 @@
    "registration": "Anmeldung bis: 08.06.2027 13:30"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215587@rotary.ch",
    "SUMMARY:Einsatz von KI beim SVA Aargau - Digitalisierung in der Verwaltung",
    "DESCRIPTION:Wie verändert Künstliche Intelligenz die Bearbeitung staatlicher Leistungen konkret? Wir erhalten einen praxisnahen Einblick\\, wie KI bereits heute in der Prämienverbilligung eingesetzt wird – von Effizienzsteigerung über Prozessautomatisierung bis hin zu verbesserten Entscheidungsgrundlagen. Michel...",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215587",
    "DTSTART;TZID=Europe/Zurich:20270608T121500",
    "DTEND;TZID=Europe/Zurich:20270608T133000"
@@ -519,14 +520,14 @@
    "registration": "Anmeldung bis: 14.06.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215588@rotary.ch",
    "SUMMARY:Risikobasierter Ansatz im juristischen Alltag",
    "DESCRIPTION:Ein spannender Lunch im Zeichen moderner Rechtsanwendung: Der risikobasierte Ansatz prägt zunehmend\\, wie Juristinnen und Juristen Fälle beurteilen\\, Prioritäten setzen und rechtliche Entscheidungen strukturieren. David Vasella\\, Partner bei Walder Wyss\\, gibt Einblicke in die praktische Umsetzung dies...",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215588",
    "DTSTART;TZID=Europe/Zurich:20270615T121500",
    "DTEND;TZID=Europe/Zurich:20270615T141500"
@@ -535,18 +536,18 @@
  "215589": {
   "detail": {
    "description": "",
-   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/1301860455.jpg",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6b28d305196a9.jpg",
    "organiser": "Rotary Baden",
    "registration": "Anmeldung bis: 21.06.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-215589@rotary.ch",
    "SUMMARY:Präsenzlunch",
-   "LOCATION:Hotel Du Parc",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
    "URL:https://rotary-baden.ch/de/agenda/show/215589",
    "DTSTART;TZID=Europe/Zurich:20270622T121500",
    "DTEND;TZID=Europe/Zurich:20270622T133000"
@@ -1229,11 +1230,11 @@
    "description": "",
    "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6ad62a6504777.jpg",
    "organiser": "Rotary Aarau-Alpenzeiger",
-   "registration": "Anmeldung bis: 18.01.2027 18:30"
+   "registration": "Anmeldung bis: 15.01.2027 12:00"
   },
   "first_seen": "20261204T031654Z",
-  "modified": "20261204T031654Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-222246@rotary.ch",
@@ -1242,7 +1243,7 @@
    "LOCATION:Alte Kantonsschule Aarau",
    "URL:https://rcaarau-alpenzeiger.ch/de/agenda/show/222246",
    "DTSTART;TZID=Europe/Zurich:20270120T183000",
-   "DTEND;TZID=Europe/Zurich:20270120T213000"
+   "DTEND;TZID=Europe/Zurich:20270120T220000"
   ]
  },
  "222424": {
@@ -1413,7 +1414,7 @@
    "description": "",
    "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6af5736d087b5.png",
    "organiser": "Rotary Laufenburg-Fricktal",
-   "registration": "Anmeldung bis: 23.12.2026 23:55"
+   "registration": ""
   },
   "first_seen": "20261112T095421Z",
   "modified": "20261112T095421Z",
@@ -1637,8 +1638,8 @@
    "registration": ""
   },
   "first_seen": "20261214T173501Z",
-  "modified": "20261214T173501Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-225142@rotary.ch",
@@ -1646,7 +1647,7 @@
    "LOCATION:Gasthof Kreuz Egerkingen",
    "URL:https://balsthal.rotary1980.ch/de/agenda/show/225142",
    "DTSTART;TZID=Europe/Zurich:20270111T120000",
-   "DTEND;TZID=Europe/Zurich:20270111T140000"
+   "DTEND;TZID=Europe/Zurich:20270111T133000"
   ]
  },
  "225143": {
@@ -1654,15 +1655,16 @@
    "description": "",
    "image": "",
    "organiser": "Rotary Balsthal",
-   "registration": ""
+   "registration": "Anmeldung bis: 04.01.2027 12:00"
   },
   "first_seen": "20261214T173501Z",
-  "modified": "20261214T173501Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-225143@rotary.ch",
-   "SUMMARY:Neujahrsapèro",
+   "SUMMARY:Partneranlass: Dreikönigsapéro",
+   "DESCRIPTION:Liebe Rotarierinnen und Rotarier\\, liebe Partnerinnen und Partner Zum Start ins neue Jahr laden wir euch herzlich zum Dreikönigsapéro ein. Ab 16.00 Uhr sind wir für euch bereit – gerne auch später\\, und auch spontan Entschlossene sind herzlich willkommen. Bei feinen Apéro-Häppchen stossen wir in gem...",
    "LOCATION:Gasthof Kreuz Egerkingen",
    "URL:https://balsthal.rotary1980.ch/de/agenda/show/225143",
    "DTSTART;TZID=Europe/Zurich:20270106T170000",
@@ -1697,8 +1699,8 @@
    "registration": ""
   },
   "first_seen": "20261214T173501Z",
-  "modified": "20261214T173501Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-225145@rotary.ch",
@@ -1706,7 +1708,7 @@
    "LOCATION:Gasthof Kreuz Egerkingen",
    "URL:https://balsthal.rotary1980.ch/de/agenda/show/225145",
    "DTSTART;TZID=Europe/Zurich:20270118T120000",
-   "DTEND;TZID=Europe/Zurich:20270118T140000"
+   "DTEND;TZID=Europe/Zurich:20270118T133000"
   ]
  },
  "225181": {
@@ -1875,6 +1877,66 @@
    "URL:https://rotary-olten.ch/de/agenda/show/225191",
    "DTSTART;TZID=Europe/Zurich:20270415T061500",
    "DTEND;TZID=Europe/Zurich:20270415T070000"
+  ]
+ },
+ "225332": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/6b23ae247af86.JPG",
+   "organiser": "Rotary Laufenburg-Fricktal",
+   "registration": "Anmeldung bis: 11.02.2027 11:30"
+  },
+  "first_seen": "20261224T001333Z",
+  "modified": "20261224T001333Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225332@rotary.ch",
+   "SUMMARY:Switcher: Eine Schweizer Erfolgsgeschichte aus dem Fricktal",
+   "LOCATION:Restaurant Post",
+   "URL:https://rotary-laufenburg.ch/de/agenda/show/225332",
+   "DTSTART;TZID=Europe/Zurich:20270211T120000",
+   "DTEND;TZID=Europe/Zurich:20270211T140000"
+  ]
+ },
+ "225338": {
+  "detail": {
+   "description": "",
+   "image": "",
+   "organiser": "Rotary Balsthal",
+   "registration": ""
+  },
+  "first_seen": "20261224T001333Z",
+  "modified": "20261224T001333Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225338@rotary.ch",
+   "SUMMARY:Partneranlass: Chirurgie heute - der Operationsroboter da Vinci\\, danach Apéro",
+   "LOCATION:Kantonsspital Olten Haupteingang",
+   "URL:https://balsthal.rotary1980.ch/de/agenda/show/225338",
+   "DTSTART;TZID=Europe/Zurich:20270114T172000",
+   "DTEND;TZID=Europe/Zurich:20270114T213000"
+  ]
+ },
+ "225340": {
+  "detail": {
+   "description": "",
+   "image": "",
+   "organiser": "Rotary Balsthal",
+   "registration": ""
+  },
+  "first_seen": "20261224T001333Z",
+  "modified": "20261224T001333Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225340@rotary.ch",
+   "SUMMARY:Präsenzapéro",
+   "LOCATION:Restaurant Eintracht Kestenholz",
+   "URL:https://balsthal.rotary1980.ch/de/agenda/show/225340",
+   "DTSTART;TZID=Europe/Zurich:20270107T180000",
+   "DTEND;TZID=Europe/Zurich:20270107T200000"
   ]
  }
 }

@@ -1,4 +1,25 @@
 {
+ "210171": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1990.ch/media/cache/rotary_website_event_grid/6b24cfdd140bd.jpg",
+   "organiser": "Rotary Distrikt 1990",
+   "registration": ""
+  },
+  "first_seen": "20261224T001333Z",
+  "modified": "20261224T001333Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-210171@rotary.ch",
+   "SUMMARY:SAVE THE DATE : PELS1 & Assemblée de District 13.03.2027",
+   "DESCRIPTION:Das Programm befindet sich derzeit in der Entwicklung.",
+   "LOCATION:Palais de Beaulieu",
+   "URL:https://rotary1990.ch/de/agenda/show/210171",
+   "DTSTART;TZID=Europe/Zurich:20270313T090000",
+   "DTEND;TZID=Europe/Zurich:20270313T170000"
+  ]
+ },
  "212918": {
   "detail": {
    "description": "",
@@ -378,7 +399,7 @@
    "description": "",
    "image": "https://rotary1990.ch/media/cache/rotary_website_event_grid/6afd371368e63.jpg",
    "organiser": "Rotary Vevey-Montreux-Riviera",
-   "registration": ""
+   "registration": "Anmeldung bis: 05.01.2027 12:00"
   },
   "first_seen": "20261118T101703Z",
   "modified": "20261118T235504Z",
@@ -599,6 +620,27 @@
    "URL:https://chablais.rotary1990.ch/de/agenda/show/222250",
    "DTSTART;TZID=Europe/Zurich:20270829T080000",
    "DTEND;TZID=Europe/Zurich:20270829T150000"
+  ]
+ },
+ "222449": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1990.ch/media/cache/rotary_website_event_grid/5056408372.jpg",
+   "organiser": "Rotary Vevey-Montreux-Riviera",
+   "registration": "Anmeldung bis: 26.01.2027 12:00"
+  },
+  "first_seen": "20261224T001333Z",
+  "modified": "20261224T001333Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-222449@rotary.ch",
+   "SUMMARY:Lunch d'amitié",
+   "DESCRIPTION:Inscription obligatoire jusqu'au mardi 12h - ou sinon\\, merci de vous annoncer à la réception.",
+   "LOCATION:Hôtellerie de Châtonneyre",
+   "URL:https://vevey-montreux-riviera.rotary1990.ch/de/agenda/show/222449",
+   "DTSTART;TZID=Europe/Zurich:20270127T114500",
+   "DTEND;TZID=Europe/Zurich:20270127T140000"
   ]
  },
  "222720": {
@@ -1041,6 +1083,26 @@
    "URL:https://koeniz.rotary1990.ch/de/agenda/show/224629",
    "DTSTART;TZID=Europe/Zurich:20270114T180000",
    "DTEND;TZID=Europe/Zurich:20270114T210000"
+  ]
+ },
+ "225417": {
+  "detail": {
+   "description": "",
+   "image": "",
+   "organiser": "Rotary Vevey-Montreux-Riviera",
+   "registration": ""
+  },
+  "first_seen": "20261224T001333Z",
+  "modified": "20261224T001333Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225417@rotary.ch",
+   "SUMMARY:BALLERS FOR GOOD EVITA OPEN 2027 La fête solidaire du basket sur la Riviera !",
+   "LOCATION:BALLERS FOR GOOD EVITA OPEN 2027 La fête solidaire du basket sur la Riviera !",
+   "URL:https://vevey-montreux-riviera.rotary1990.ch/de/agenda/show/225417",
+   "DTSTART;TZID=Europe/Zurich:20270207T070000",
+   "DTEND;TZID=Europe/Zurich:20270207T120000"
   ]
  }
 }

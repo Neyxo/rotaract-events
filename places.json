@@ -11,6 +11,7 @@
   6.14141,
   true
  ],
+ "2027 La fête solidaire du basket sur la Riviera !": null,
  "21 - Lugano, Lugano": null,
  "3012 Bern / Seminarraum A 015": null,
  "3123 Belp": [
@@ -36,6 +37,11 @@
  "5325 Leibstadt": [
   47.59051,
   8.17566,
+  true
+ ],
+ "5400 Baden": [
+  47.4745,
+  8.30022,
   true
  ],
  "6005 Luzern, Raum Bonjour": null,
@@ -95,6 +101,7 @@
  "Aregger Holzbau, Industriestrasse 46, 6034 Inwil": null,
  "Auswärts gemäss Programm": null,
  "B. Braun Medical AG, Seesatz 17, 6204 Sempach": null,
+ "BALLERS FOR GOOD EVITA OPEN 2027 La fête solidaire du basket sur la Riviera !": null,
  "Baden": [
   47.47368,
   8.30868,
@@ -209,6 +216,7 @@
   8.54416,
   false
  ],
+ "Bootshaus am Obersee in Arosa": null,
  "Bowling Universum, Industriestraße 15, 6010 Kriens": null,
  "Brandschenkestrasse 178, 8002 Zürich": [
   47.3624,
@@ -485,6 +493,11 @@
   9.84599,
   false
  ],
+ "Hotel Gspan": [
+  46.77534,
+  9.65834,
+  false
+ ],
  "Hotel Hyatt": null,
  "Hotel Kettenbrücken": null,
  "Hotel Kreuz, Zeughausgasse 41, 3011 Bern": [
@@ -503,6 +516,7 @@
   8.31017,
   false
  ],
+ "Hotel Sonnenhalde": null,
  "Hôtellerie de Châtonneyre": [
   46.472,
   6.83394,
@@ -539,6 +553,7 @@
   9.38085,
   false
  ],
+ "Kantonsspital Olten Haupteingang": null,
  "Kasernenstrasse 22, 4410 Liestal": [
   47.48242,
   7.73724,
@@ -719,6 +734,11 @@
   8.2792,
   false
  ],
+ "Murgseehütte, Murgsee 878, 8877 Murg": [
+  47.03904,
+  9.15732,
+  false
+ ],
  "Mythenquai 59, 8002 Zürich": [
   47.35196,
   8.53417,
@@ -765,6 +785,7 @@
   false
  ],
  "Oberdorfstrasse 20, 8001 Zurich": null,
+ "Obere Gasse 2 / Mittlere Gasse 3 5400 Baden": null,
  "Opatija, Kroatien": [
   45.33845,
   14.309,
@@ -781,6 +802,11 @@
  "Otium Meyrin, Genève": null,
  "Otium Plainpalais": null,
  "Otium Plainpalais, Genève": null,
+ "Palais de Beaulieu": [
+  46.52956,
+  6.6229,
+  false
+ ],
  "Parco Tassino": [
   46.00114,
   8.94508,
@@ -854,6 +880,7 @@
   false
  ],
  "Restaurant Feldschlösschen": null,
+ "Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden": null,
  "Restaurant Post": null,
  "Restaurant Schifflände": [
   47.29059,

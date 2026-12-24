@@ -4,7 +4,7 @@
    "description": "",
    "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/7541044462.jpg",
    "organiser": "Rotary St. Gallen-Freudenberg",
-   "registration": "Anmeldung bis: 19.12.2026 23:59"
+   "registration": ""
   },
   "first_seen": "20261111T095123Z",
   "modified": "20261111T095123Z",
@@ -317,7 +317,7 @@
    "description": "",
    "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/1062764221.JPG",
    "organiser": "Rotary Zürcher Weinland",
-   "registration": "Anmeldung bis: 21.12.2026 23:00"
+   "registration": ""
   },
   "first_seen": "20261111T095123Z",
   "modified": "20261111T095123Z",
@@ -1115,13 +1115,13 @@
    "registration": "Anmeldung bis: 28.02.2027 23:55"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261111T095123Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-222447@rotary.ch",
    "SUMMARY:RYLA 2027",
-   "DESCRIPTION:Das RYLA (Rotary Youth Leadership Academy) ist ein Seminar voller Inspiration und Impulse zur Entdeckung und Entwicklung der Persönlichkeit junger Erwachsener. Im viertägigen Seminar dreht sich alles um das Thema Führung. Die Teilnehmenden setzen sich mit den verschiedenen Aspekten dieses Themas au...",
+   "DESCRIPTION:Das RYLA (Rotary Youth Leadership Awards) ist ein Seminar voller Inspiration und Impulse zur Entdeckung und Entwicklung der Persönlichkeit junger Erwachsener. Im viertägigen Seminar dreht sich alles um das Thema Führung. Die Teilnehmenden setzen sich mit den verschiedenen Aspekten dieses Themas aus...",
    "LOCATION:Stump's Alpenrose",
    "URL:https://rotary2000.ch/de/agenda/show/222447",
    "DTSTART;TZID=Europe/Zurich:20270429T080000",
@@ -1383,17 +1383,97 @@
    "registration": "Anmeldung bis: 12.01.2027 10:15"
   },
   "first_seen": "20261214T173501Z",
-  "modified": "20261214T173501Z",
-  "sequence": 0,
+  "modified": "20261224T001333Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-224915@rotary.ch",
    "SUMMARY:Neujahrsfeier",
-   "DESCRIPTION:Neujahrsfeier des Rotary Club Liechtenstein\\nDer Rotary Club Liechtenstein freut sich sehr\\, zum Beginn des neuen Jahres zu einem Neujahrsempfang in sein Clublokal im Hotel Löwen einzuladen. Gerne möchten wir diesen besonderen Anlass nutzen\\, um gemeinsam mit unseren Partnerinnen in geselliger Atmosp...",
+   "DESCRIPTION:Neujahrsfeier des Rotary Club Liechtenstein\\nDer Rotary Club Liechtenstein freut sich\\, zum Beginn des neuen Jahres zu einem Neujahrsempfang in sein Clublokal im Hotel Löwen einzuladen. Gerne möchten wir diesen besonderen Anlass nutzen\\, um gemeinsam mit Partnerinnen und Gästen aus benachbarten Clubs...",
    "LOCATION:Hotel Gasthof Löwen",
    "URL:https://liechtenstein.rotary2000.ch/de/agenda/show/224915",
    "DTSTART;TZID=Europe/Zurich:20270112T180000",
    "DTEND;TZID=Europe/Zurich:20270112T220000"
+  ]
+ },
+ "224917": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b24d2a2c62dc.jpg",
+   "organiser": "Rotary Rotary Club Arosa",
+   "registration": "Anmeldung bis: 30.12.2026 14:00"
+  },
+  "first_seen": "20261224T001333Z",
+  "modified": "20261224T001333Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224917@rotary.ch",
+   "SUMMARY:Altjahresapéro im Gspan an der Öxlibar",
+   "LOCATION:Hotel Gspan",
+   "URL:https://arosa.rotary2000.ch/de/agenda/show/224917",
+   "DTSTART;TZID=Europe/Zurich:20261230T180000",
+   "DTEND;TZID=Europe/Zurich:20261230T200000"
+  ]
+ },
+ "224920": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b24d64f62867.jpg",
+   "organiser": "Rotary Rotary Club Arosa",
+   "registration": "Anmeldung bis: 17.02.2027 10:00"
+  },
+  "first_seen": "20261224T001333Z",
+  "modified": "20261224T001333Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224920@rotary.ch",
+   "SUMMARY:Lunch mit Vortrag Gieri Maissen / Entenrennen 2027",
+   "LOCATION:Hotel Astoria",
+   "URL:https://arosa.rotary2000.ch/de/agenda/show/224920",
+   "DTSTART;TZID=Europe/Zurich:20270217T120000",
+   "DTEND;TZID=Europe/Zurich:20270217T140000"
+  ]
+ },
+ "224921": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b24d86a6a06b.jpg",
+   "organiser": "Rotary Rotary Club Arosa",
+   "registration": "Anmeldung bis: 03.03.2027 08:00"
+  },
+  "first_seen": "20261224T001333Z",
+  "modified": "20261224T001333Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224921@rotary.ch",
+   "SUMMARY:Lunch mit Vortrag Yvonne Altmann Gemeindepräsidentin Arosa",
+   "LOCATION:Hotel Astoria",
+   "URL:https://arosa.rotary2000.ch/de/agenda/show/224921",
+   "DTSTART;TZID=Europe/Zurich:20270303T120000",
+   "DTEND;TZID=Europe/Zurich:20270303T140000"
+  ]
+ },
+ "224923": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b24dac8a7c12.jpg",
+   "organiser": "Rotary Rotary Club Arosa",
+   "registration": "Anmeldung bis: 31.03.2027 06:00"
+  },
+  "first_seen": "20261224T001333Z",
+  "modified": "20261224T001333Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-224923@rotary.ch",
+   "SUMMARY:Rotary Fondueplausch zum Saisonende",
+   "LOCATION:Hotel Sonnenhalde",
+   "URL:https://arosa.rotary2000.ch/de/agenda/show/224923",
+   "DTSTART;TZID=Europe/Zurich:20270331T180000",
+   "DTEND;TZID=Europe/Zurich:20270331T210000"
   ]
  },
  "225171": {
@@ -1517,6 +1597,47 @@
    "URL:https://liechtenstein.rotary2000.ch/de/agenda/show/225223",
    "DTSTART;TZID=Europe/Zurich:20270302T121500",
    "DTEND;TZID=Europe/Zurich:20270302T134500"
+  ]
+ },
+ "225629": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b2a9c096bc37.jpg",
+   "organiser": "Rotary Zürich-Nord",
+   "registration": "Anmeldung bis: 03.01.2027 11:45"
+  },
+  "first_seen": "20261224T001333Z",
+  "modified": "20261224T001333Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225629@rotary.ch",
+   "SUMMARY:Patrick Spichiger: Vermögen verwalten & vererben",
+   "DESCRIPTION:Zeltner & Co bietet Family-Office-Dienstleistungen und verwaltet Vermögen über Generationen hinweg. CEO & CFO Patrick Spichiger spricht über die Herausforderung\\, Vermögen zu verwalten\\, zu mehren und an die nächsten Generationen zu vererben.\\n\\nZeltner & Co",
+   "LOCATION:Zunfthaus zur Zimmerleuten",
+   "URL:https://rotary-zh-nord.ch/de/agenda/show/225629",
+   "DTSTART;TZID=Europe/Zurich:20270104T114500",
+   "DTEND;TZID=Europe/Zurich:20270104T133000"
+  ]
+ },
+ "225658": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b2b8626a36fa.JPG",
+   "organiser": "Rotary Rotary Club Arosa",
+   "registration": ""
+  },
+  "first_seen": "20261224T001333Z",
+  "modified": "20261224T001333Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225658@rotary.ch",
+   "SUMMARY:Entenrennen / Rotary Arosa",
+   "LOCATION:Bootshaus am Obersee in Arosa",
+   "URL:https://arosa.rotary2000.ch/de/agenda/show/225658",
+   "DTSTART;TZID=Europe/Zurich:20270801T140000",
+   "DTEND;TZID=Europe/Zurich:20270801T180000"
   ]
  }
 }

@@ -6802,5 +6802,26 @@
    "LOCATION:Bethlehemweg 12\\, 6405 Immensee",
    "CATEGORIES:Rotaract"
   ]
+ },
+ "225076": {
+  "detail": {
+   "description": "🎉 25 Jahre Rotaract Luzern – Wir feiern! 🥂\n\nReserviert euch den 25.–26. September 2027 und freut euch auf ein unvergessliches Jubiläumswochenende in der Murgseehütte!\n\n💰 Kosten & Leistungen\nDas Wochenende kostet CHF 100 pro Person (exkl. Kurtaxe) und beinhaltet:\n\nUnterkunft: Übernachtung im Massenlager der Murgseehütte (max. 39 Personen).\nHalbpension:Abendessen (18:30 Uhr): Vegetarisches 3-Gang-Menü (Fleischoption auf Vorbestellung möglich).\nFrühstück (07:00 – 08:00 Uhr): Brot, Butter, Konfitüre, Käse, Müesli-Buffet sowie Kaffee oder Tee.\n\nBitte beachten: Das Mitbringen und Konsumieren eigener Speisen und Getränke ist nicht gestattet.\n🥾 Anreise & Hüttenregeln\n\nWanderung: Vom Parkplatz Moren dauert der Aufstieg zur Murgseehütte ca. 2 Stunden (457 Höhenmeter).\nObligatorische Ausrüstung: Für alle Übernachtungen ist ein Hüttenschlafsack (Seide oder Baumwolle) Pflicht.\nGepäck: Aus Sicherheitsgründen sind Rucksäcke im Schlafraum nicht erlaubt.\nWetter: Etwas schlechtes Wetter hält uns nicht auf – der Anlass findet bei jeder Witterung statt, ausser bei einer offiziellen Sturmwarnung.\n📝 Anmeldung & Versicherung\n\nAnmeldeschluss: Bitte meldet euch bis zum 20. Februar 2027 an, um euch euren Platz zu sichern.\nBestätigung: Eure Anmeldung ist definitiv bestätigt, sobald die Zahlung per E-Banking eingegangen ist.\nVersicherung: Versicherung ist Sache der Teilnehmenden. Bei Krankheit oder Unfall gibt es keine Rückerstattung – bitte sorgt selbst für entsprechenden Schutz.\nMeldet euch bald an – wir freuen uns riesig darauf, diesen Meilenstein mit euch zu feiern! 🏔️✨",
+   "image": "https://rotaract-luzern.ch/media/cache/rotary_website_content_grid_images/rc/KBWAG9ad/6b1ec38a595d7.png?v=1.07",
+   "registration": "Anmeldung bis: Samstag, 20. Februar 2027 um 23:55\n\nMaximale Anzahl Teilnehmer: 39"
+  },
+  "first_seen": "20261224T001333Z",
+  "modified": "20261224T001333Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225076@rotary.ch",
+   "SUMMARY:Charterfeier RAC Luzern",
+   "DESCRIPTION:Webseite: https://www.murgsee.ch/",
+   "URL:https://rotaract-luzern.ch/de/agenda/show/225076",
+   "DTSTART;TZID=Europe/Zurich:20270925T140000",
+   "DTEND;TZID=Europe/Zurich:20270926T160000",
+   "LOCATION:Murgseehütte\\, Murgsee 878\\, 8877 Murg",
+   "CATEGORIES:Rotaract"
+  ]
  }
 }
