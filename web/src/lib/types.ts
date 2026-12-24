@@ -71,6 +71,8 @@ export interface Club {
   links: Record<string, string>;
   /** "" for a real club, "international" or "rotary" for a pseudo-club */
   source: string;
+  /** when its agenda was last read ("2026-12-17T08:44:15Z"); "" or absent when not known */
+  synced?: string;
   /** "How to join", in the rich() text format */
   how: string;
   partners: Partner[];

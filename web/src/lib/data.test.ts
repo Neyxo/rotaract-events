@@ -193,3 +193,18 @@ describe("helpers", () => {
     expect(m.freshNews(c, now).map((n) => n.url)).toEqual(["a", "c"]);
   });
 });
+
+describe("freshness", () => {
+  const now = Date.parse("2026-12-23T12:00:00Z");
+  const c = (id: string, synced?: string) => ({ ...fixture.clubs[0]!, id, synced });
+  const of = async (generated: string, ...clubs: ReturnType<typeof c>[]) =>
+    (await fresh()).freshness({ ...fixture, generated, clubs }, now);
+  it("a run that reached no club doesn't make its events look new", async () => {
+    const f = await of("2026-12-23T09:51", c("a", "2026-12-17T08:44:15Z"), c("b", "2026-12-23T08:51:00Z"), c("intl"));
+    expect([f.late.map((x) => x.id), f.at.toISOString(), f.old]).toEqual([["a"], "2026-12-17T08:44:15.000Z", true]);
+  });
+  it("without late clubs it is the run's own time", async () => {
+    expect(await of("2026-12-23T09:51", c("a", "2026-12-23T08:51:00Z"))).toMatchObject({ late: [], old: false });
+    expect(await of("2026-12-20T09:51", c("a"))).toMatchObject({ late: [], old: true });
+  });
+});

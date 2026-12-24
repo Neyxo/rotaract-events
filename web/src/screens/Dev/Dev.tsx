@@ -2,7 +2,7 @@
 // English only: it is for the people who run the app.
 import { useEffect, useState, type ReactNode } from "react";
 import { I18N, t, tx } from "../../i18n";
-import { club } from "../../lib/data";
+import { club, freshness, OLD_HOURS } from "../../lib/data";
 import { clubVars, cx, DISTRICT_IDS, DISTRICTS } from "../../lib/color";
 import { dayLine, fmt, isPast, racYear, racYearLabel } from "../../lib/dates";
 import { devFlag } from "../../lib/dev";
@@ -133,7 +133,7 @@ function Instagram({ st, insta }: { st: Stat; insta: number }) {
   if (ig.state === "off") return <p className="meta">{`Instagram layer: off, ${ig.note}.`}</p>;
   if (ig.state === "error")
     return (
-      <p className="devstate bad">
+      <p className="devstate warn">
         <i />
         {`Instagram layer: failed, ${ig.note}. No pictures in this build.`}
       </p>
@@ -289,26 +289,30 @@ const runClass = (state: string, ended: boolean): Level => {
   return ended ? "bad" : "warn";
 };
 /** how old the data is, in hours: fine until the app shows its banner (30 h); a nightly run that starts late is no problem */
-const levelOfAge = (hours: number): Level => (hours < 30 ? "ok" : "bad");
+const levelOfAge = (hours: number): Level => (hours < OLD_HOURS ? "ok" : "bad");
 
 /** The card's three lights. Only the newest finished run counts (older failures show in the strip of dots alone), and yellow
- *  means one thing: a run is going right now. The app is red when the last run failed (what it should have built isn't live);
+ *  means one thing: a run is going right now. The app is red when the last run failed (what it should have built isn't live),
+ *  unless it is the run that built this page: that one published and failed for the clubs it could not read;
  *  the data goes by its own age and the clubs it could not read, since a failed push leaves the last events as they were. */
 export function cardState({
   runs,
   failures,
   ageHours,
+  built,
 }: {
   runs: GhRunRow[] | null;
   failures: number;
   ageHours: number;
+  /** the run that built this page (status.json) */
+  built?: string;
 }): { all: Level; app: Level; data: Level; running: GhRunRow | null } {
   const running = runs?.find((r) => r.status !== "completed") ?? null;
   const last = runs?.find(
     (r) => r.status === "completed" && r.conclusion !== "cancelled" && r.conclusion !== "skipped",
   );
   let app: Level = "ok";
-  if (last && last.conclusion !== "success") app = "bad";
+  if (last && last.conclusion !== "success" && last.html_url !== built) app = "bad";
   else if (running) app = "warn";
   const data = worst(levelOfAge(ageHours), failures ? "bad" : "ok");
   return { all: worst(app, data), app, data, running };
@@ -337,6 +341,49 @@ export function runHealth(runs: GhRunRow[]): { level: Level; text: string } {
   if (failed.length)
     return { level: "warn", text: `Last run worked · ${failed.length} of ${done.length} failed${since}` };
   return { level: "ok", text: `All ${done.length} runs worked${since}` };
+}
+
+/** The failures of a run by their reason, the most frequent first: a server that is down fails every club the same way. The feed
+ *  writes "<club>: <reason>" for a whole club, "<club> <event id>: <reason>" for one event; anything else stays as it is. */
+export function groupFailures(failures: string[], names: Record<string, string>): { reason: string; what: string }[] {
+  const by = new Map<string, { clubs: string[]; events: Map<string, number> }>();
+  for (const f of failures) {
+    const [, id = "", event, why = ""] = /^(\S+?)( [^:]+)?: (.*)$/s.exec(f) ?? [];
+    const name = names[id];
+    const g = by.get(name ? why : f) ?? { clubs: [], events: new Map<string, number>() };
+    by.set(name ? why : f, g);
+    if (name && event) g.events.set(name, (g.events.get(name) ?? 0) + 1);
+    else if (name) g.clubs.push(name);
+  }
+  return [...by]
+    .sort(([, a], [, b]) => b.clubs.length - a.clubs.length || b.events.size - a.events.size)
+    .map(([reason, { clubs, events }]) => ({
+      reason,
+      what: [
+        clubs.length ? `Not read (${clubs.length}): ${clubs.join(", ")}` : "",
+        events.size ? `Single events: ${[...events].map(([n, k]) => `${n} ${k}`).join(", ")}` : "",
+      ]
+        .filter(Boolean)
+        .join(". "),
+    }));
+}
+
+/** what could not be read, and that the old events are still there */
+function Failures({ failures }: { failures: string[] }) {
+  const { data, rotary } = useData();
+  const names = Object.fromEntries([...data.clubs, ...rotary.clubs].map((c) => [c.id, c.short]));
+  if (!failures.length) return <p className="devok">✓ No failures in the last run</p>;
+  return (
+    <div className="devfail">
+      {groupFailures(failures, names).map(({ reason, what }) => (
+        <p key={reason}>
+          <b>{reason}</b>
+          {what ? <span>{what}</span> : null}
+        </p>
+      ))}
+      <p>The events from the last good reading stay in the app.</p>
+    </div>
+  );
 }
 
 /** one dot per run, oldest left, newest right */
@@ -411,12 +458,6 @@ function Commits() {
   );
 }
 
-/** how old this build's data is: when the clubs were last read, not when the app was built */
-function useAge(): { gen: Date; age: number } {
-  const { data } = useData();
-  const gen = new Date(data.generated);
-  return { gen, age: (Date.now() - gen.getTime()) / 36e5 };
-}
 /** "8 h ago"; minutes under an hour, so a deploy shows right away; days past two. Never negative (a pretend date in the past). */
 function ago(d: Date): string {
   const min = Math.max(0, Math.round((Date.now() - d.getTime()) / 6e4));
@@ -489,15 +530,29 @@ function Light({
   );
 }
 
+/** Instagram only ever warns: its pictures are an extra, the events are what counts */
+function instagramWarnings({ instagram: ig }: Stat): string[] {
+  if (ig?.state === "error") return [`Instagram: ${ig.note}`];
+  const failed = Object.values(ig?.clubs ?? {}).filter((v) => typeof v === "string").length;
+  return failed ? [`Instagram: ${failed} clubs could not be read (see Clubs and layers)`] : [];
+}
+
 function Health({ st }: { st: Stat }) {
   const fromGh = !!st.run?.startsWith("https://github.com/"); // a local build has no runs of its own: no request
   const r = useGh<{ workflow_runs: GhRunRow[] }>(fromGh ? RUNS : null);
-  const { gen, age } = useAge();
-  const n = useData().data.events.length;
-  const warnings = st.warnings ?? [];
+  const { data } = useData();
+  const { at, late } = freshness(data);
+  const gen = new Date(data.generated);
+  const n = data.events.length;
+  const warnings = [...(st.warnings ?? []), ...instagramWarnings(st)];
   const runs = r && r !== "error" ? r.workflow_runs : null;
   const h = runs ? runHealth(runs) : null;
-  const c = cardState({ runs, failures: st.failures.length, ageHours: age });
+  const c = cardState({
+    runs,
+    failures: st.failures.length,
+    ageHours: (Date.now() - at.getTime()) / 36e5,
+    built: st.run,
+  });
   const newer = outdated(runs, __APP_COMMIT__);
   // what changed last, app or data: after a push, the one line to look for
   const latest = APP_BUILT > gen ? APP_BUILT : gen;
@@ -539,16 +594,12 @@ function Health({ st }: { st: Stat }) {
           level={c.data}
           name="Data"
           what={`${n} events`}
-          age={ago(gen)}
-          sub={`${fmt.stamp.format(gen)} · ${st.commit ? `run of commit ${st.commit}` : "local run"}`}
+          age={ago(at)}
+          sub={`${fmt.stamp.format(at)} · ${late.length ? `last try ${fmt.stamp.format(gen)} · ` : ""}${st.commit ? `run of commit ${st.commit}` : "local run"}`}
         />
       </div>
       <RunsState runs={runs} health={h} fromGh={fromGh} failed={r === "error"} />
-      {st.failures.length ? (
-        <pre className="devfail">{st.failures.join("\n")}</pre>
-      ) : (
-        <p className="devok">✓ No failures in the last run</p>
-      )}
+      <Failures failures={st.failures} />
       {/* a run that worked but looks suspicious (layout changes, lists gone empty); no line when there are none */}
       {warnings.map((w, i) => (
         <p key={i} className="devstate warn">
@@ -567,7 +618,7 @@ function Health({ st }: { st: Stat }) {
 /** the build this page came from: its run's steps, the layers, the counts and the raw files */
 function Build({ st, own, up, rot }: { st: Stat; own: Event[]; up: Event[]; rot: Event[] }) {
   const { data } = useData();
-  const { gen } = useAge();
+  const gen = new Date(data.generated);
   const insta = data.clubs.filter((c) => (c.instagram || []).length).length;
   return (
     <>
@@ -846,6 +897,7 @@ function Clubs({ st, own, rot, rotClubs }: { st: Stat; own: Event[]; rot: Event[
     const ig = st.instagram?.clubs[c.id]; // only for clubs with an Instagram link, while the layer ran
     const insta = typeof ig === "number" ? ` · ${ig} Instagram posts` : ` · Instagram: ${ig}`; // a count, or why it failed
     return (
+      (c.synced ? `read ${ago(new Date(c.synced))} · ` : "") +
       `${upBy[c.id] || 0} upcoming · ${s.events ?? "?"} in history` +
       (s.cancelled ? ` · ${s.cancelled} cancelled` : "") +
       (s.without_detail ? ` · ${s.without_detail} without details` : "") +

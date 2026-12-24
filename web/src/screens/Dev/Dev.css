@@ -44,8 +44,16 @@
   background: color-mix(in srgb, var(--danger) 12%, transparent);
   color: var(--danger);
   font-size: 0.78rem;
-  white-space: pre-wrap;
   overflow-wrap: anywhere;
+}
+.devfail p {
+  margin: 0 0 6px;
+}
+.devfail p:last-child {
+  margin: 0;
+}
+.devfail span {
+  display: block;
 }
 .devfacts {
   margin: 10px 0;

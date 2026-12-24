@@ -2,6 +2,7 @@
 // the event list with month headings, the stale banner and the footer. The filter logic itself is lib/filters.ts.
 import { useEffect, useEffectEvent, useLayoutEffect, useRef, useState } from "react";
 import { nEvents, t, type StrKey } from "../../i18n";
+import { freshness } from "../../lib/data";
 import { fmt } from "../../lib/dates";
 import { devFlag } from "../../lib/dev";
 import { fromParams, radiusOf, toParams, type Filters, type ListResult, type View } from "../../lib/filters";
@@ -181,14 +182,15 @@ export function useFilters(query: URLSearchParams, page: Page, init: (f: Filters
   };
 }
 
-/** "Last updated ..., may be out of date": events.json is more than 30 hours old */
+/** "Last updated ..., may be out of date": the events, or those of some clubs, were not read for 30 hours. Up to three clubs are named. */
 export function StaleBanner() {
   const D = useData();
-  const generated = new Date(D.data.generated);
-  const stale = Date.now() - generated.getTime() > 30 * 3600e3 || !!devFlag("Stale");
+  const { at, late, old } = freshness(D.data);
+  const stale = old || !!devFlag("Stale");
+  const names = late.length && late.length <= 3 ? late.map((c) => c.short).join(", ") + ": " : "";
   return (
     <div className="banner" role="status" hidden={!stale}>
-      {stale ? t("stale", { t: fmt.stamp.format(generated) }) : null}
+      {stale ? names + t("stale", { t: fmt.stamp.format(at) }) : null}
     </div>
   );
 }
@@ -295,10 +297,11 @@ export function Results({ res, view, onClear }: { res: ListResult | null; view: 
 /** when the data was fetched, where registration happens, who made the app */
 export function Foot() {
   const D = useData();
+  const { at, late } = freshness(D.data);
   return (
     <div id="foot">
       <div className="meta">
-        {t("updated", { t: fmt.stamp.format(new Date(D.data.generated)) }) + " · "}
+        {t("updated", { t: fmt.stamp.format(late.length > 3 ? at : new Date(D.data.generated)) }) + " · "}
         <a href={href("public")}>{t("foot_polaris")}</a>
       </div>
       <Footer />

@@ -136,6 +136,20 @@ export function setRotary(on: boolean): void {
   if (raw) initData(raw);
 }
 
+/** the data counts as old from here: a nightly run that starts late is no problem */
+export const OLD_HOURS = 30;
+/** How fresh the events are. late: the clubs whose agenda was not read for OLD_HOURS (their site did not answer; the last events
+ *  stay); at: the oldest reading among them, else when the last run was. */
+export function freshness(
+  { generated, clubs }: EventsJson,
+  now = Date.now(),
+): { at: Date; late: Club[]; old: boolean } {
+  const read = (c: Club) => Date.parse(c.synced ?? "");
+  const late = clubs.filter((c) => now - read(c) > OLD_HOURS * 36e5);
+  const at = new Date(late.length ? Math.min(...late.map(read)) : generated);
+  return { at, late, old: now - at.getTime() > OLD_HOURS * 36e5 };
+}
+
 // What follows reads a snapshot (the D of useData(), or getData() outside a render): a component that shows any of it calls
 // useData(), so it re-renders when the state changes.
 

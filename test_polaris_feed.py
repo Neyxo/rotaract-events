@@ -548,6 +548,32 @@ assert polaris_feed.global_brake(b, {c: cut(h, 3) for c, h in b.items()}, NOW) =
 assert polaris_feed.global_brake(b, {c: cut(h, 4) for c, h in b.items()}, NOW), "20 of 50 is over 30%"
 assert polaris_feed.global_brake({"x": up(9, "cancelled")}, {"x": up(9, "cancelled")}, NOW) == "", "already cancelled events don't count"
 
+# --- a server that is down: after three requests without an answer each gets one short try; any answer ends that
+import urllib.error
+saved = polaris_feed.urllib.request.urlopen, polaris_feed.time.sleep
+tries = []
+def no_answer(req, timeout):
+    tries.append(timeout)
+    raise urllib.error.URLError(TimeoutError("timed out"))
+def refused(req, timeout):
+    raise urllib.error.HTTPError(req.full_url, 403, "Forbidden", None, None)
+polaris_feed.urllib.request.urlopen, polaris_feed.time.sleep = no_answer, lambda s: None
+for _ in range(3):
+    try:
+        polaris_feed.get("https://x.ch/")
+        raise AssertionError("no answer: raises")
+    except OSError as e:
+        assert polaris_feed.reason(e) == "no connection to the server (timed out)", polaris_feed.reason(e)
+assert tries == [30, 30, 30, 10, 10], tries
+assert polaris_feed.get_picture("https://x.ch/a.jpg") is None and len(tries) == 5, "no pictures asked from a server that is down"
+polaris_feed.urllib.request.urlopen = refused
+try:
+    polaris_feed.get("https://x.ch/")
+except OSError as e:
+    assert polaris_feed.reason(e) == "the server refused the request (HTTP 403)" and polaris_feed.misses == 0
+polaris_feed.urllib.request.urlopen, polaris_feed.time.sleep = saved
+assert polaris_feed.iso_utc("20261217T084415Z") == "2026-12-17T08:44:15Z" and polaris_feed.iso_utc("T") == ""
+
 # --- a whole run (main) against faked Polaris in a temp dir: dist/ copied, data/ written or left alone, warnings, share pages
 import json, sys
 def run_main(tmp, listed, fetched):
@@ -609,6 +635,21 @@ with tempfile.TemporaryDirectory() as tmp:
     assert st["unreadable"] == {"y": 1} and "::warning::y: 1 agenda list item" in log, (st, log)
     assert any("x: the agenda list is empty but 4" in w for w in st["warnings"]) and any(w == "y: had upcoming events, now lists none" for w in st["warnings"]), st
     assert not any("no upcoming events at all" in w for w in st["warnings"])
+    synced = lambda: json.loads((tmp / "data" / "synced.json").read_text())
+    entry = lambda c: next(e for e in json.loads((tmp / "out" / "events.json").read_text())["clubs"] if e["id"] == c)
+    assert synced().keys() == set("xyz") and entry("x")["synced"] == polaris_feed.iso_utc(synced()["x"])
+    # x can't be reached: asked once more at the end, keeps its events and says when it was last read
+    (tmp / "data" / "synced.json").write_text(json.dumps({**synced(), "x": "20200101T000000Z"}))
+    asked = []
+    class Down(dict):
+        def __getitem__(self, c):
+            asked.append(c)
+            if c == "x":
+                raise urllib.error.URLError(TimeoutError("timed out"))
+            return super().__getitem__(c)
+    code, st, log = run_main(tmp, Down(listed), alive)
+    assert code == 1 and st["failures"] == ["x: no connection to the server (timed out)"] and asked == ["x", "y", "z", "x"], (st, asked)
+    assert entry("x")["synced"] == "2020-01-01T00:00:00Z" and synced()["x"] == "20200101T000000Z" and synced()["y"] != "20200101T000000Z"
     for c in "xz":
         (tmp / "data" / f"{c}.json").write_text("{}")
     code, st, log = run_main(tmp, {"x": {}, "y": {}, "z": {}}, {})

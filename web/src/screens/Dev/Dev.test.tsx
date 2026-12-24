@@ -6,7 +6,7 @@ import { loadData } from "../../lib/data";
 import { parseHash } from "../../lib/route";
 import type { Status } from "../../lib/types";
 import { Toast } from "../../components";
-import Dev, { browserName, cardState, nextRun, outdated, runHealth } from "./Dev";
+import Dev, { browserName, cardState, groupFailures, nextRun, outdated, runHealth } from "./Dev";
 
 const STATUS: Status = {
   generated: "20261111T005856Z",
@@ -164,6 +164,29 @@ describe("cardState", () => {
     expect(at(8, [run("cancelled", "2026-11-11T09:00:00Z"), ...RUNS]).all).toBe("ok"); // replaced by a newer push
     expect(at(31)).toMatchObject({ all: "bad", app: "ok", data: "bad" }); // the app's banner shows from 30 h
     expect(at(8, RUNS, 1)).toMatchObject({ all: "bad", app: "ok", data: "bad" });
+    // the failed run is the one that built this page: it published, only clubs are missing
+    const failed = run("failure", "2026-11-11T09:00:00Z", 7);
+    expect(cardState({ runs: [failed], failures: 1, ageHours: 8, built: failed.html_url })).toMatchObject({
+      app: "ok",
+      data: "bad",
+    });
+  });
+});
+
+describe("groupFailures", () => {
+  it("one entry per reason, whole clubs apart from single events, anything else as it is", () => {
+    const down = "no connection to the server (timed out)";
+    const brake = "this run would cancel 6 of 12 upcoming events; refused: check Polaris";
+    expect(
+      groupFailures([brake, `bern 12: ${down}`, `luzern: ${down}`, `bern 13 detail: ${down}`, `basel: ${down}`], {
+        luzern: "Luzern",
+        bern: "Bern",
+        basel: "Basel",
+      }),
+    ).toEqual([
+      { reason: down, what: "Not read (2): Luzern, Basel. Single events: Bern 2" },
+      { reason: brake, what: "" },
+    ]);
   });
 });
 
@@ -238,7 +261,8 @@ describe("developer screen", () => {
   it("overview turns red on failures and lists the warnings", async () => {
     status = {
       ...STATUS,
-      failures: ["bern: 500"],
+      failures: ["bern: the server had an internal error (HTTP 500)"],
+      instagram: { state: "error", note: "the token is expired", clubs: {} },
       warnings: ["luzern: 2 agenda list item(s) without a readable date"],
       commit: "abc1234",
     };
@@ -250,7 +274,9 @@ describe("developer screen", () => {
       "devlight ok",
       "devlight bad",
     ]);
-    m.getByText("bern: 500");
+    m.getByText("the server had an internal error (HTTP 500)");
+    m.getByText("Not read (1): Bern");
+    expect(m.getByText("Instagram: the token is expired").className).toBe("devstate warn");
     expect(m.queryByText(/No failures/)).toBeNull();
     expect(m.getByText("luzern: 2 agenda list item(s) without a readable date").className).toBe("devstate warn");
     expect(document.querySelectorAll<HTMLElement>(".devlight small")[1]!.textContent).toMatch(
@@ -333,7 +359,7 @@ describe("developer screen", () => {
       },
     };
     build = await page("build");
-    expect(build.getByText(/^Instagram layer: failed, the token is expired/).className).toBe("devstate bad");
+    expect(build.getByText(/^Instagram layer: failed, the token is expired/).className).toBe("devstate warn");
     status = {
       ...STATUS,
       notes: ["bern news: HTTP 500 (kept the last list)"],

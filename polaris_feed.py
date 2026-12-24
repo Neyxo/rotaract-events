@@ -77,20 +77,49 @@ END:STANDARD
 END:VTIMEZONE""".splitlines()
 
 
+misses = 0  # requests in a row that got no answer at all. All clubs share one Polaris server, so from DOWN on it counts as down
+DOWN = 3
+
+
+def read(url, limit=-1):
+    """One GET -> bytes. While the server is down it gets 10 s to answer instead of 30; any answer, an HTTP error too, ends that."""
+    global misses
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": USER_AGENT}), timeout=10 if misses >= DOWN else 30) as r:
+            body = r.read(limit)
+    except urllib.error.HTTPError:
+        misses = 0
+        raise
+    except OSError:
+        misses += 1
+        raise
+    misses = 0
+    return body
+
+
 def get(url, attempts=3):
-    """GET with retries on network errors and 5xx. 4xx is raised right away."""
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    """GET with retries on network errors and 5xx. 4xx is raised right away, and so is a network error while the server is down:
+    three patient tries for every page of every club once kept a run going for over two hours."""
     for n in range(attempts):
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return r.read().decode("utf-8")
+            return read(url).decode("utf-8")
         except urllib.error.HTTPError as e:
             if e.code < 500 or n == attempts - 1:
                 raise
         except OSError:
-            if n == attempts - 1:
+            if n == attempts - 1 or misses >= DOWN:
                 raise
         time.sleep(5 * 2**n)
+
+
+def reason(e):
+    """Why a source could not be read, in words: for the developer screen and the run's log."""
+    if isinstance(e, urllib.error.HTTPError):
+        what = "refused the request" if e.code in (401, 403, 429) else "had an internal error" if e.code >= 500 else "answered with an error"
+        return f"the server {what} (HTTP {e.code})"
+    if isinstance(e, urllib.error.URLError):
+        return "no connection to the server (" + ("timed out" if isinstance(e.reason, TimeoutError) else str(e.reason)) + ")"
+    return "the server stopped answering (timed out)" if isinstance(e, TimeoutError) else str(e) or type(e).__name__
 
 
 def parse_list(page):
@@ -372,12 +401,11 @@ def full_picture(url):
 
 def get_picture(url):
     """One picture's bytes, or None if it is not https, too big, empty or unreachable."""
-    if not url.startswith("https://"):
+    if not url.startswith("https://") or misses >= DOWN:  # the pictures are on the clubs' server too
         return None
     time.sleep(0.4)
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": USER_AGENT}), timeout=30) as r:
-            body = r.read(PIC_MAX_BYTES + 1)
+        body = read(url, PIC_MAX_BYTES + 1)
     except OSError:
         return None
     return body if body and len(body) <= PIC_MAX_BYTES else None
@@ -530,7 +558,7 @@ def sync(history, listed, fetch, now, stamp):
         try:
             fresh[i] = fetch(i)
         except Exception as e:
-            errors.append(f"{i}: {e}")
+            errors.append(f"{i}: {reason(e)}")
 
     gone = [i for i, ev in fresh.items() if ev is None and i in history and history[i]["status"] == "active"]
     # Counted twice: among all live events, and among the upcoming ones alone. A source that keeps its past events
@@ -671,7 +699,12 @@ def merged_history(clubs, histories):
     return {i: rec for club in clubs if club.get("source") != "rotary" for i, rec in histories[club["id"]].items()}
 
 
-def site_data(clubs, histories, now, cache, news=None, projects=None, instagram=None):
+def iso_utc(stamp):
+    """20261217T084415Z -> 2026-12-17T08:44:15Z, which JavaScript can read. '' for anything else."""
+    return re.sub(r"(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z", r"\1-\2-\3T\4:\5:\6Z", stamp) if re.fullmatch(r"\d{8}T\d{6}Z", stamp) else ""
+
+
+def site_data(clubs, histories, now, cache, news=None, projects=None, instagram=None, read_at=None):
     """events.json for the search site: every visible event, merged across clubs by Polaris id.
 
     The Rotary layer (district pseudo-clubs and their events) sits under its own "rotary" key, so "clubs" and "events"
@@ -715,6 +748,7 @@ def site_data(clubs, histories, now, cache, news=None, projects=None, instagram=
                    "projects": (projects or {}).get(c["id"], []),
                    "instagram": (instagram or {}).get(c["id"], []),  # latest posts, see fetch_instagram(); [] while that layer is off
                    "links": {k: c[k] for k in ("instagram", "linkedin") if c.get(k)},
+                   "synced": iso_utc((read_at or {}).get(c["id"], "")),  # when its agenda was last read; "" if never
                    "source": c.get("source", ""), "about": c.get("about", ""), "how": c.get("how", ""), "partners": c.get("partners", [])} for c in clubs]
     return {
         "generated": now.isoformat(timespec="minutes"),
@@ -920,7 +954,7 @@ def sync_polaris(club, history, now, stamp, report=None):
             try:
                 rec["detail"] = fetch_detail(club, i)
             except Exception as e:
-                errors.append(f"{i} detail: {e}")  # left out; retried next run
+                errors.append(f"{i} detail: {reason(e)}")  # left out; retried next run
     return errors
 
 
@@ -948,7 +982,10 @@ def main():
     projects = json.loads(projects_path.read_text()) if projects_path.exists() else {}
     names_path = data / "rotary_clubs.json"  # Polaris host -> name of the Rotary club, for the organiser label
     names = json.loads(names_path.read_text()) if names_path.exists() else {}
-    for club in clubs:
+    synced_path = data / "synced.json"  # club -> when its agenda was last read
+    read_at = json.loads(synced_path.read_text()) if synced_path.exists() else {}
+    queue = list(clubs)  # a club that can't be reached goes to the back once: the server may answer again by then
+    for n, club in enumerate(queue):
         path = data / f"{club['id']}.json"
         before[club["id"]] = json.loads(path.read_text()) if path.exists() else {}
         history = copy.deepcopy(before[club["id"]])
@@ -963,8 +1000,11 @@ def main():
             synced.add(club["id"])
             failures += [f"{club['id']} {e}" for e in errors]
         except Exception as e:
+            if isinstance(e, OSError) and n < len(clubs):
+                queue.append(club)
+                continue
             # Keep the last good history; the feed below is built from it.
-            failures.append(f"{club['id']}: {e}")
+            failures.append(f"{club['id']}: {reason(e)}")
             history = before[club["id"]]
         histories[club["id"]] = history
         if upcoming(before[club["id"]], now) and not upcoming(history, now):
@@ -974,8 +1014,8 @@ def main():
                 if not club.get("source"):
                     lists[club["id"]] = fetch_news(club, page)
             except Exception as e:
-                print(f"{club['id']} {page}: {e} (keeping the last list)")  # teasers only, not worth failing the run
-                report["notes"].append(f"{club['id']} {page}: {e} (kept the last list)")
+                print(f"{club['id']} {page}: {reason(e)} (keeping the last list)")  # teasers only, not worth failing the run
+                report["notes"].append(f"{club['id']} {page}: {reason(e)} (kept the last list)")
 
     # Nothing reached data/ yet: a run that would cancel too much overall is dropped whole, every club keeps its last history.
     if brake := global_brake(before, histories, now):
@@ -984,6 +1024,8 @@ def main():
     else:
         for cid in synced:
             (data / f"{cid}.json").write_text(json.dumps(histories[cid], indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+            read_at[cid] = stamp
+        synced_path.write_text(json.dumps(read_at, indent=1, sort_keys=True) + "\n")
     for club in clubs:
         history = histories[club["id"]]
         (out / f"{club['id']}.ics").write_text(build_calendar(club, history, now), newline="")
@@ -997,7 +1039,7 @@ def main():
     cache_path = data / "places.json"
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     instagram = fetch_instagram(clubs, out, os.environ.get("INSTAGRAM_TOKEN"), os.environ.get("INSTAGRAM_USER_ID"), report=report)
-    site = site_data(clubs, histories, now, cache, news, projects, instagram)
+    site = site_data(clubs, histories, now, cache, news, projects, instagram, read_at)
     if not brake:
         for path, value in ((news_path, news), (projects_path, projects), (names_path, names), (cache_path, cache)):
             path.write_text(json.dumps(value, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
