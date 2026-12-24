@@ -522,9 +522,10 @@ keep_get, polaris_feed.get_picture = polaris_feed.get_picture, lambda url: pics.
 with tempfile.TemporaryDirectory() as tmp:
     (Path(tmp) / "pic").mkdir()
     (Path(tmp) / "pic" / "old.jpg").write_bytes(b"x")
+    (Path(tmp) / "pic" / "3.webp").write_bytes(b"last copy")
+    (Path(tmp) / "pic" / "2.jpg").write_bytes(b"x")
     mirror_pictures(mirrored, Path(tmp), NOW)
-    assert [e.get("pic") for e in mirrored] == ["pic/1.jpg", "pic/2.png", None, None, None, None, None], mirrored
-    assert sorted(f.name for f in (Path(tmp) / "pic").iterdir()) == ["1.jpg", "2.png"], "last run's copies go; not a picture, past, cancelled, odd id: none"
+    assert sorted(f.name for f in (Path(tmp) / "pic").iterdir()) == ["1.jpg", "2.png", "3.webp"], "gone events' copies go, one that can't be fetched keeps its last; past, cancelled, odd id: none"
     assert (Path(tmp) / "pic" / "1.jpg").read_bytes() == b"\xff\xd8\xff big" and (Path(tmp) / "pic" / "2.png").read_bytes() == b"\x89PNG\r\n small"
 polaris_feed.get_picture = keep_get
 try:  # CI installs Pillow: a big picture becomes a WebP of at most PIC_SIDE px; without Pillow shrink() leaves it alone
@@ -575,7 +576,7 @@ polaris_feed.urllib.request.urlopen, polaris_feed.time.sleep = saved
 assert polaris_feed.iso_utc("20261217T084415Z") == "2026-12-17T08:44:15Z" and polaris_feed.iso_utc("T") == ""
 
 # --- a whole run (main) against faked Polaris in a temp dir: dist/ copied, data/ written or left alone, warnings, share pages
-import json, sys
+import json, shutil, sys
 def run_main(tmp, listed, fetched):
     polaris_feed.listed_events = lambda club, backfill=False: listed[club["id"]]
     polaris_feed.fetch_event = lambda club, i, item=None: fetched.get(i)
@@ -650,6 +651,25 @@ with tempfile.TemporaryDirectory() as tmp:
     code, st, log = run_main(tmp, Down(listed), alive)
     assert code == 1 and st["failures"] == ["x: no connection to the server (timed out)"] and asked == ["x", "y", "z", "x"], (st, asked)
     assert entry("x")["synced"] == "2020-01-01T00:00:00Z" and synced()["x"] == "20200101T000000Z" and synced()["y"] != "20200101T000000Z"
+    # publishing alone: no source is asked, the last reading's failures, time and pictures are passed on, and the run itself worked
+    (tmp / "data" / "pic" / "z1.webp").write_bytes(b"pic")
+    asked.clear()
+    (tmp / "data" / "report.json").write_text(json.dumps({**json.loads((tmp / "data" / "report.json").read_text()), "read": "20260701T010000Z"}))
+    sys.argv = ["x", "--publish", *sys.argv[1:]]
+    with contextlib.redirect_stdout(io.StringIO()):
+        try:
+            polaris_feed.main()
+        except SystemExit as e:
+            assert e.code == 0
+    st, ev = (json.loads((tmp / "out" / f).read_text()) for f in ("status.json", "events.json"))
+    assert asked == [] and st["failures"] == ["x: no connection to the server (timed out)"] and st["generated"] == "20260701T010000Z", st
+    assert ev["generated"] == "2026-07-01T03:00" and [e["pic"] for e in ev["events"] if "pic" in e] == ["pic/z1.webp"] and (tmp / "out" / "pic" / "z1.webp").exists()
+    # reading alone: data/ only
+    shutil.rmtree(tmp / "out")
+    sys.argv[1] = "--read"
+    with contextlib.redirect_stdout(io.StringIO()):
+        polaris_feed.main()
+    assert asked and not (tmp / "out").exists() and json.loads((tmp / "data" / "report.json").read_text())["read"] != "20260701T010000Z"
     for c in "xz":
         (tmp / "data" / f"{c}.json").write_text("{}")
     code, st, log = run_main(tmp, {"x": {}, "y": {}, "z": {}}, {})

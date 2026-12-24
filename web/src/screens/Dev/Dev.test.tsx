@@ -128,9 +128,9 @@ async function page(id = "") {
 }
 
 describe("nextRun", () => {
-  it("is the next 02:17 UTC", () => {
-    expect(nextRun(new Date("2026-11-12T09:54:00Z")).toISOString()).toBe("2026-11-13T02:17:00.000Z");
-    expect(nextRun(new Date("2026-11-12T01:00:00Z")).toISOString()).toBe("2026-11-12T02:17:00.000Z");
+  it("is the next 03:20 local time", () => {
+    expect(nextRun(new Date("2026-11-12T09:54:00Z")).toISOString()).toBe("2026-11-13T02:20:00.000Z");
+    expect(nextRun(new Date("2026-11-12T01:00:00Z")).toISOString()).toBe("2026-11-12T02:20:00.000Z");
   });
 });
 
@@ -237,7 +237,7 @@ describe("developer screen", () => {
     expect(data!.className).toBe("devlight ok"); // 8 h old: a night's run that starts late is fine
     expect(data!.querySelector("time")!.textContent).toBe("8 h ago");
     expect(data!.querySelector("small")!.textContent).toBe("11 Nov, 01:58 · local run");
-    m.getByText(/^Next nightly run about /);
+    m.getByText(/^Next reading about /);
     m.getByText("✓ No failures in the last run");
     expect(
       m
@@ -336,7 +336,7 @@ describe("developer screen", () => {
     status = { ...STATUS, run: "https://github.com/x/runs/1", commit: "abc1234" };
     const build = await page("build");
     build.getByText(/^App version \d+\.\d+\.\d+ · test build · built .+ ago · (local build|commit [0-9a-f]{7})\.$/);
-    build.getByText(/^The events were read 11 Nov, 01:58, 8 h ago by the run of commit abc1234; /);
+    build.getByText(/^The events were read 11 Nov, 01:58, 8 h ago; published by the run of commit abc1234, below\. /);
     expect(build.getByText("Run: failure · nightly · 7 min").className).toBe("devstate bad");
     expect(texts([...build.getAllByRole("list")[0]!.querySelectorAll("li")])).toEqual([
       "✓Build the app",

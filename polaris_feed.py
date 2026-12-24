@@ -9,7 +9,9 @@ the feed from that history:
   it's gone (404 / login page) is it marked cancelled,
 - feeds and site carry the last 24 months plus the future; data/ keeps everything.
 
-Usage: python3 polaris_feed.py [clubs.toml] [out_dir] [data_dir]
+Usage: python3 polaris_feed.py [--read | --publish] [clubs.toml] [out_dir] [data_dir]
+--read only updates data_dir (tools/nightly.sh, every night); --publish only builds out_dir from it (GitHub Actions);
+without either it does both.
 """
 import copy
 import datetime as dt
@@ -411,26 +413,32 @@ def get_picture(url):
     return body if body and len(body) <= PIC_MAX_BYTES else None
 
 
-def mirror_pictures(events, out, now):
-    """Copies of the upcoming events' pictures on the site itself: pic/<id>.<ext>, named in the event as "pic". The clubs' sites
+def mirror_pictures(events, data, now):
+    """Copies of the upcoming events' pictures for the site itself: data/pic/<id>.<ext>, which publish() names in the event as "pic". The clubs' sites
     send no CORS headers, and a story picture (a canvas) with their picture on it can't be exported. The larger copy first, shrunk
-    to WebP, the thumbnail if there is none or it stays over PIC_SERVE_BYTES. The type comes from the bytes: some addresses end in a bare dot. Never worth failing the run."""
-    shutil.rmtree(out / "pic", ignore_errors=True)
+    to WebP, the thumbnail if there is none or it stays over PIC_SERVE_BYTES. The type comes from the bytes: some addresses end in a bare dot.
+    A picture that can't be fetched keeps its last copy. Never worth failing the run."""
+    pic, wanted = data / "pic", set()
+    pic.mkdir(exist_ok=True)
     stamp = now.isoformat(timespec="minutes")
     for e in events:
         if not e["image"] or e["cancelled"] or e["end"] < stamp or not re.fullmatch(r"[\w-]+", e["id"]):
             continue
+        wanted.add(e["id"])
         try:
             # the thumbnail is fetched only if the larger copy is missing or stays too big
             got = (shrink(b) for b in map(get_picture, (full_picture(e["image"]), e["image"])) if b)
             body = next((b for b in got if len(b) <= PIC_SERVE_BYTES), None)
             ext = next((x for magic, x in PIC_TYPES if body and body.startswith(magic)), None)
             if ext:
-                (out / "pic").mkdir(exist_ok=True)
-                (out / "pic" / f"{e['id']}.{ext}").write_bytes(body)
-                e["pic"] = f"pic/{e['id']}.{ext}"
+                for old in pic.glob(f"{e['id']}.*"):
+                    old.unlink()
+                (pic / f"{e['id']}.{ext}").write_bytes(body)
         except Exception as err:
             print(f"{e['id']} picture: {err}")
+    for old in pic.iterdir():
+        if old.stem not in wanted:
+            old.unlink()
 
 
 def fetch_instagram(clubs, out, token, user_id, fetch=ig_get, download=ig_download, report=None):
@@ -958,36 +966,24 @@ def sync_polaris(club, history, now, stamp, report=None):
     return errors
 
 
-def main():
-    args = sys.argv[1:] + [None] * 3
-    config, out, data = Path(args[0] or "clubs.toml"), Path(args[1] or "public"), Path(args[2] or "data")
-    dist = Path(__file__).with_name("dist")  # the built web app (Vite)
-    if not (dist / "index.html").is_file():
-        sys.exit(f"{dist} has no built web app: run \"npm ci && npm run build\" first")
-    out.mkdir(exist_ok=True)
-    data.mkdir(exist_ok=True)
-    # The app first: everything written below (events.json, status.json, feeds) wins over a same-named file in dist/.
-    # Share pages of earlier runs go, so an event or club that left doesn't keep a stale preview.
-    for sub in ("e", "c"):
-        shutil.rmtree(out / sub, ignore_errors=True)
-    shutil.copytree(dist, out, dirs_exist_ok=True)
-    now = dt.datetime.now(TZ).replace(tzinfo=None)
-    stamp = dt.datetime.now(dt.UTC).strftime("%Y%m%dT%H%M%SZ")
-    conf = tomllib.loads(config.read_text())
+def load(path, default):
+    return json.loads(path.read_text()) if path.exists() else default
+
+
+def save(path, value):
+    path.write_text(json.dumps(value, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+
+
+def read_clubs(conf, data, now, stamp):
+    """Reads every source into data/: the histories, the side lists, the pictures, and report.json with what went wrong."""
     clubs = conf["clubs"]
     failures, histories, before, synced, report = [], {}, {}, set(), new_report()
-    news_path = data / "news.json"
-    news = json.loads(news_path.read_text()) if news_path.exists() else {}
-    projects_path = data / "projects.json"
-    projects = json.loads(projects_path.read_text()) if projects_path.exists() else {}
-    names_path = data / "rotary_clubs.json"  # Polaris host -> name of the Rotary club, for the organiser label
-    names = json.loads(names_path.read_text()) if names_path.exists() else {}
-    synced_path = data / "synced.json"  # club -> when its agenda was last read
-    read_at = json.loads(synced_path.read_text()) if synced_path.exists() else {}
+    news, projects = load(data / "news.json", {}), load(data / "projects.json", {})
+    names = load(data / "rotary_clubs.json", {})  # Polaris host -> name of the Rotary club, for the organiser label
+    read_at = load(data / "synced.json", {})  # club -> when its agenda was last read
     queue = list(clubs)  # a club that can't be reached goes to the back once: the server may answer again by then
     for n, club in enumerate(queue):
-        path = data / f"{club['id']}.json"
-        before[club["id"]] = json.loads(path.read_text()) if path.exists() else {}
+        before[club["id"]] = load(data / f"{club['id']}.json", {})
         history = copy.deepcopy(before[club["id"]])
         try:
             # "international" is not a Polaris site: Rotaract Europe's API plus the hand-entered events
@@ -1020,12 +1016,35 @@ def main():
     # Nothing reached data/ yet: a run that would cancel too much overall is dropped whole, every club keeps its last history.
     if brake := global_brake(before, histories, now):
         failures.append(brake)
-        histories = before
     else:
         for cid in synced:
-            (data / f"{cid}.json").write_text(json.dumps(histories[cid], indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+            save(data / f"{cid}.json", histories[cid])
             read_at[cid] = stamp
-        synced_path.write_text(json.dumps(read_at, indent=1, sort_keys=True) + "\n")
+        cache = load(data / "places.json", {})
+        site = site_data(clubs, histories, now, cache)  # looks up the new places
+        mirror_pictures(site["events"], data, now)
+        for name, value in (("news", news), ("projects", projects), ("rotary_clubs", names), ("places", cache), ("synced", read_at)):
+            save(data / f"{name}.json", value)
+    del report["instagram"]  # publish() asks Instagram
+    save(data / "report.json", {**report, "read": stamp, "failures": failures})
+    for w in report["warnings"]:
+        print(f"::warning::{w}")
+    for f in failures:
+        print(f"::error::{f}")
+
+
+def publish(conf, out, data, now, stamp):
+    """Builds the feeds and the site from data/ alone: no request to a club's site. Returns the failures of the last reading."""
+    clubs = conf["clubs"]
+    dist = Path(__file__).with_name("dist")  # the built web app (Vite)
+    out.mkdir(exist_ok=True)
+    # The app first: everything written below (events.json, status.json, feeds) wins over a same-named file in dist/.
+    # Pages and pictures of earlier runs go, so an event or club that left doesn't keep a stale preview.
+    for sub in ("e", "c", "pic"):
+        shutil.rmtree(out / sub, ignore_errors=True)
+    shutil.copytree(dist, out, dirs_exist_ok=True)
+    report = new_report() | {"read": stamp, "failures": []} | load(data / "report.json", {})
+    histories = {c["id"]: load(data / f"{c['id']}.json", {}) for c in clubs}
     for club in clubs:
         history = histories[club["id"]]
         (out / f"{club['id']}.ics").write_text(build_calendar(club, history, now), newline="")
@@ -1036,17 +1055,22 @@ def main():
     merged = merged_history(clubs, histories)
     everyone = {"name": "Rotaract Schweiz & Liechtenstein – alle Clubs", "lang": "de"}
     (out / "all.ics").write_text(build_calendar(everyone, merged, now), newline="")
-    cache_path = data / "places.json"
-    cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     instagram = fetch_instagram(clubs, out, os.environ.get("INSTAGRAM_TOKEN"), os.environ.get("INSTAGRAM_USER_ID"), report=report)
-    site = site_data(clubs, histories, now, cache, news, projects, instagram, read_at)
-    if not brake:
-        for path, value in ((news_path, news), (projects_path, projects), (names_path, names), (cache_path, cache)):
-            path.write_text(json.dumps(value, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
-    mirror_pictures(site["events"], out, now)
+    site = site_data(clubs, histories, now, load(data / "places.json", {}), load(data / "news.json", {}), load(data / "projects.json", {}),
+                     instagram, load(data / "synced.json", {}))
+    # the age of the events, not of this build: the app says so when no reading came in
+    read = dt.datetime.strptime(report["read"], "%Y%m%dT%H%M%SZ").replace(tzinfo=dt.UTC)
+    site["generated"] = read.astimezone(TZ).replace(tzinfo=None).isoformat(timespec="minutes")
+    if (data / "pic").is_dir():
+        shutil.copytree(data / "pic", out / "pic")
+        pics = {p.stem: f"pic/{p.name}" for p in (data / "pic").iterdir()}
+        for e in site["events"]:
+            if e["id"] in pics:
+                e["pic"] = pics[e["id"]]
     (out / "events.json").write_text(json.dumps(site, ensure_ascii=False, separators=(",", ":")))
     if not any(not e["cancelled"] and e["end"] >= now.isoformat(timespec="minutes") for e in site["events"]):
         report["warnings"].append("the site would publish no upcoming events at all")
+        print("::warning::" + report["warnings"][-1])
     by_id = {c["id"]: c for c in clubs}
     for sub in ("e", "c"):
         (out / sub).mkdir(exist_ok=True)
@@ -1057,14 +1081,29 @@ def main():
     for c in clubs:
         if c.get("source") != "rotary":
             (out / "c" / f"{c['id']}.html").write_text(club_share_page(c, site["events"], now))
-    write_status(out, site, histories, failures, stamp, report)
+    write_status(out, site, histories, report["failures"], report["read"], report)
     print(f"site: {len(site['events'])} events (+ {len(site['rotary']['events'])} Rotary), {sum(e['coords'] is None for e in site['events'])} without location")
+    return report["failures"]
 
-    for w in report["warnings"]:
-        print(f"::warning::{w}")
-    for f in failures:
-        print(f"::error::{f}")
-    sys.exit(1 if failures else 0)
+
+def main():
+    modes = {a for a in sys.argv[1:] if a.startswith("--")}
+    if modes - {"--read", "--publish"}:
+        sys.exit(__doc__)
+    args = [a for a in sys.argv[1:] if a not in modes] + [None] * 3
+    config, out, data = Path(args[0] or "clubs.toml"), Path(args[1] or "public"), Path(args[2] or "data")
+    if modes != {"--read"} and not (Path(__file__).with_name("dist") / "index.html").is_file():
+        sys.exit("dist/ has no built web app: run \"npm ci && npm run build\" first")
+    data.mkdir(exist_ok=True)
+    now = dt.datetime.now(TZ).replace(tzinfo=None)
+    stamp = dt.datetime.now(dt.UTC).strftime("%Y%m%dT%H%M%SZ")
+    conf = tomllib.loads(config.read_text())
+    if modes != {"--publish"}:
+        read_clubs(conf, data, now, stamp)
+    if modes == {"--read"}:
+        return
+    failures = publish(conf, out, data, now, stamp)
+    sys.exit(1 if failures and not modes else 0)
 
 
 if __name__ == "__main__":

@@ -149,12 +149,15 @@ function Instagram({ st, insta }: { st: Stat; insta: number }) {
   );
 }
 
-/** the workflow's cron: 17 2 * * * (UTC), once a night; a push of the scraper or the club list reads the clubs too */
+/** the nightly reading of the clubs: 03:20 on the Mac that runs it, later if it was asleep (tools/) */
 export function nextRun(n = new Date()): Date {
-  const d = new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate(), 2, 17));
-  if (d <= n) d.setUTCDate(d.getUTCDate() + 1);
+  const d = new Date(n);
+  d.setHours(3, 20, 0, 0);
+  if (d <= n) d.setDate(d.getDate() + 1);
   return d;
 }
+/** what started a run: the nightly script dispatches it (GitHub's own schedule did before) */
+const startedBy = (event: string) => (event === "schedule" || event === "workflow_dispatch" ? "nightly" : event);
 
 interface GhStep {
   name: string;
@@ -205,8 +208,7 @@ function Run({ url }: { url: string }) {
     <div className="devrun">
       <p className={cx("devstate", runClass(state, !!run.conclusion))}>
         <i />
-        {`Run: ${state.replace("_", " ")} · ${run.event === "schedule" ? "nightly" : run.event}` +
-          (mins != null ? ` · ${mins} min` : "")}
+        {`Run: ${state.replace("_", " ")} · ${startedBy(run.event)}` + (mins != null ? ` · ${mins} min` : "")}
       </p>
       {run.event === "push" ? <p className="meta">{run.display_title}</p> : null}
       <ol className="devsteps">
@@ -368,7 +370,7 @@ export function groupFailures(failures: string[], names: Record<string, string>)
     }));
 }
 
-/** Is Polaris down, or can only GitHub not reach it? This device asks one club's site itself. The answer can't be read (the site
+/** Is Polaris down, or can only the nightly reading not reach it? This device asks one club's site itself. The answer can't be read (the site
  *  allows no other origin), but that there is one is enough. It is the state now, not at the time of the run. */
 function BlockCheck({ url }: { url: string }) {
   const [up, setUp] = useState<boolean | null>(null);
@@ -382,7 +384,7 @@ function BlockCheck({ url }: { url: string }) {
   return (
     <p>
       {up
-        ? "Polaris answers this device right now. If it still fails on GitHub, GitHub is probably blocked or cut off on the way."
+        ? "Polaris answers this device right now. If the nightly reading still gets nothing, it is probably blocked or cut off on the way."
         : "Polaris doesn't answer this device either: it is probably down, or this device is offline."}
     </p>
   );
@@ -443,7 +445,7 @@ function Runs({ run }: { run?: string }) {
             <li key={x.html_url} className={cx("devstate", runLevel(x))}>
               <i />
               <a href={x.html_url} target="_blank" rel="noopener">
-                {`${state.replace("_", " ")} · ${x.event === "schedule" ? "nightly" : x.event} · ${x.head_sha.slice(0, 7)}` +
+                {`${state.replace("_", " ")} · ${startedBy(x.event)} · ${x.head_sha.slice(0, 7)}` +
                   (x.conclusion ? ` · ${mins} min` : "")}
               </a>
               <small>{when(x.created_at) + (x.html_url === run ? " · this build" : "")}</small>
@@ -491,7 +493,7 @@ function ago(d: Date): string {
 }
 /** "11 Nov, 01:58, 8 h ago" */
 const stampAgo = (d: Date) => `${fmt.stamp.format(d)}, ${ago(d)}`;
-// the app itself: built on every push; the data only when the clubs are read (nightly, or a push of the scraper or the club list)
+// the app itself: built on every push; the data only when the clubs are read (nightly)
 const APP_BUILT = new Date(__APP_BUILT__);
 const appCommit = __APP_COMMIT__ ? `commit ${__APP_COMMIT__}` : "local build";
 
@@ -602,7 +604,7 @@ function Health({ st }: { st: Stat }) {
       {c.running ? (
         <p className="meta devrunning">
           <a href={c.running.html_url} target="_blank" rel="noopener">
-            {`A run started ${ago(new Date(c.running.created_at))} (${c.running.event === "schedule" ? "nightly" : c.running.event}, ${c.running.head_sha.slice(0, 7)})`}
+            {`A run started ${ago(new Date(c.running.created_at))} (${startedBy(c.running.event)}, ${c.running.head_sha.slice(0, 7)})`}
           </a>
         </p>
       ) : null}
@@ -632,7 +634,7 @@ function Health({ st }: { st: Stat }) {
         </p>
       ))}
       <p className="meta">
-        {`Next nightly run about ${fmt.stamp.format(nextRun())}` +
+        {`Next reading about ${fmt.stamp.format(nextRun())}, or when the Mac wakes up` +
           (devFlag("Date") ? " · a pretend date is on, so ages here are shifted" : "")}
       </p>
     </section>
@@ -650,8 +652,8 @@ function Build({ st, own, up, rot }: { st: Stat; own: Event[]; up: Event[]; rot:
       <p className="meta">{`App version ${version} · ${import.meta.env.MODE} build · built ${stampAgo(APP_BUILT)} · ${appCommit}.`}</p>
       <p className="meta">
         {`The events were read ${stampAgo(gen)}` +
-          (st.commit ? ` by the run of commit ${st.commit}` : "") +
-          "; the run below is that one. The clubs are read every night (GitHub often starts it hours late) and on a push of the scraper or the club list; a push of the app alone reuses the last events."}
+          (st.commit ? `; published by the run of commit ${st.commit}, below` : "") +
+          ". A Mac reads the clubs every night and has GitHub publish them; a push of the app publishes the same events again."}
       </p>
       {st.run?.startsWith("https://github.com/") ? <Run url={st.run} /> : null}
       <Instagram st={st} insta={insta} />

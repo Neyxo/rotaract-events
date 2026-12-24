@@ -1,6 +1,23 @@
 # How events are tracked
 
-Each run syncs Polaris into `data/<club-id>.json` and builds the feeds and the site from those files. The history lives on the `data` branch (checked out into `data/` by the workflow and committed there), so `main` only has real changes.
+Each night a reading syncs Polaris into `data/<club-id>.json`, and the feeds and the site are built from those files. The history lives on the `data` branch, so `main` only has real changes.
+
+## The nightly reading
+
+The reading runs on a Mac, not on GitHub: since December 2026 Polaris often gives GitHub's machines no answer at all, while it answers a home connection. `tools/nightly.sh` pulls both branches, runs `polaris_feed.py --read` (updates `data/` only), pushes `data` and starts the workflow, which runs `polaris_feed.py --publish` (builds the site from `data/` alone). The event pictures are on Polaris too, so the reading keeps copies in `data/pic/`.
+
+launchd starts it at 03:20, or when the Mac wakes up; a Mac that is off skips the night. It works in a clone of its own, outside Documents, which macOS keeps launchd jobs out of. Set up once:
+
+```bash
+cd ~/"Library/Application Support"
+git clone git@github.com:Neyxo/rotaract-events.git && cd rotaract-events
+git worktree add data data
+python3 -m venv .venv && .venv/bin/pip install pillow
+cp tools/rotaract-events.nightly.plist ~/Library/LaunchAgents/
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/rotaract-events.nightly.plist
+```
+
+Read now, for example after a change in `clubs.toml`: `launchctl kickstart gui/$(id -u)/rotaract-events.nightly`. The log is `~/Library/Logs/rotaract-events.log`. Stop it for good: `launchctl bootout gui/$(id -u)/rotaract-events.nightly` and delete the plist. It needs `gh` signed in and an SSH key that can push.
 
 ## Rules of a run
 
@@ -21,7 +38,7 @@ Each run syncs Polaris into `data/<club-id>.json` and builds the feeds and the s
 
 ## status.json
 
-Each run writes `status.json` next to the site: when it ran, event counts per club, `failures` (the run is marked failed), `warnings` (worth a look, not a failure: an empty list, a club that had upcoming events and now lists none, a site with no upcoming events at all, unreadable list dates), `unreadable` (per club, the number of list items without a readable date), and the commit and Actions run that built it. The developer screen shows it, the failures grouped by reason. When a run got no connection or was refused, the screen also asks one club's site from the device: an answer there means Polaris is up and only GitHub can't get through. Instagram problems are warnings there and never fail a run.
+Each reading leaves `data/report.json`, and publishing turns it into `status.json` next to the site: when the clubs were read, event counts per club, `failures` (the run is marked failed), `warnings` (worth a look, not a failure: an empty list, a club that had upcoming events and now lists none, a site with no upcoming events at all, unreadable list dates), `unreadable` (per club, the number of list items without a readable date), and the commit and Actions run that built it. The developer screen shows it, the failures grouped by reason. When a run got no connection or was refused, the screen also asks one club's site from the device: an answer there means Polaris is up and only the nightly reading can't get through. Instagram problems are warnings there and never fail a run.
 
 History starts with the current year; clubs with `backfill = true` import every past year on their first run. Feeds and the site carry the last 24 months plus the future.
 
