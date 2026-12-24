@@ -357,9 +357,9 @@
    "registration": "Anmeldung bis: 05.04.2027 18:00"
   },
   "first_seen": "20261111T095123Z",
-  "modified": "20261224T001333Z",
-  "sequence": 1,
-  "status": "active",
+  "modified": "20261224T085657Z",
+  "sequence": 2,
+  "status": "cancelled",
   "vevent": [
    "UID:polaris-215568@rotary.ch",
    "SUMMARY:Plauderlunch",
@@ -1937,6 +1937,26 @@
    "URL:https://balsthal.rotary1980.ch/de/agenda/show/225340",
    "DTSTART;TZID=Europe/Zurich:20270107T180000",
    "DTEND;TZID=Europe/Zurich:20270107T200000"
+  ]
+ },
+ "225722": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/9732724810.jpg",
+   "organiser": "Rotary Baden",
+   "registration": "Anmeldung bis: 29.03.2027 18:00"
+  },
+  "first_seen": "20261224T085657Z",
+  "modified": "20261224T085657Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225722@rotary.ch",
+   "SUMMARY:Plauderlunch",
+   "LOCATION:Restaurant Paradies Obere Gasse 2 / Mittlere Gasse 3 5400 Baden",
+   "URL:https://rotary-baden.ch/de/agenda/show/225722",
+   "DTSTART;TZID=Europe/Zurich:20270330T121500",
+   "DTEND;TZID=Europe/Zurich:20270330T133000"
   ]
  }
 }
