@@ -1978,5 +1978,25 @@
    "DTSTART;TZID=Europe/Zurich:20270304T120000",
    "DTEND;TZID=Europe/Zurich:20270304T140000"
   ]
+ },
+ "225833": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary1980.ch/media/cache/rotary_website_event_grid/9371294953.png",
+   "organiser": "Rotary Laufenburg-Fricktal",
+   "registration": "Anmeldung bis: 26.04.2027 12:00"
+  },
+  "first_seen": "20261230T022008Z",
+  "modified": "20261230T022008Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225833@rotary.ch",
+   "SUMMARY:Safe the Date - argovia philharmonic",
+   "LOCATION:Hotel Schützen und Stadtkirche St. Martin Rheinfelden",
+   "URL:https://rotary-laufenburg.ch/de/agenda/show/225833",
+   "DTSTART;TZID=Europe/Zurich:20270430T180000",
+   "DTEND;TZID=Europe/Zurich:20270430T220000"
+  ]
  }
 }
