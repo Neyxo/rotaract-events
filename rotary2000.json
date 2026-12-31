@@ -1639,5 +1639,185 @@
    "DTSTART;TZID=Europe/Zurich:20270801T140000",
    "DTEND;TZID=Europe/Zurich:20270801T180000"
   ]
+ },
+ "225905": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6880386880.jpg",
+   "organiser": "Rotary Zürich-Nord",
+   "registration": "Anmeldung bis: 06.02.2027 18:30"
+  },
+  "first_seen": "20261231T022008Z",
+  "modified": "20261231T022008Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225905@rotary.ch",
+   "SUMMARY:Hyatt Apéro",
+   "LOCATION:Hotel Hyatt",
+   "URL:https://rotary-zh-nord.ch/de/agenda/show/225905",
+   "DTSTART;TZID=Europe/Zurich:20270205T173000",
+   "DTEND;TZID=Europe/Zurich:20270205T183000"
+  ]
+ },
+ "225906": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/7731364040.jpg",
+   "organiser": "Rotary Zürich-Nord",
+   "registration": "Anmeldung bis: 13.02.2027 18:30"
+  },
+  "first_seen": "20261231T022008Z",
+  "modified": "20261231T022008Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225906@rotary.ch",
+   "SUMMARY:Hyatt Apéro",
+   "LOCATION:Hotel Hyatt",
+   "URL:https://rotary-zh-nord.ch/de/agenda/show/225906",
+   "DTSTART;TZID=Europe/Zurich:20270212T173000",
+   "DTEND;TZID=Europe/Zurich:20270212T183000"
+  ]
+ },
+ "225907": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/2404227110.jpg",
+   "organiser": "Rotary Zürich-Nord",
+   "registration": "Anmeldung bis: 20.02.2027 18:30"
+  },
+  "first_seen": "20261231T022008Z",
+  "modified": "20261231T022008Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225907@rotary.ch",
+   "SUMMARY:Hyatt Apéro",
+   "LOCATION:Hotel Hyatt",
+   "URL:https://rotary-zh-nord.ch/de/agenda/show/225907",
+   "DTSTART;TZID=Europe/Zurich:20270219T173000",
+   "DTEND;TZID=Europe/Zurich:20270219T183000"
+  ]
+ },
+ "225909": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/5803206782.jpg",
+   "organiser": "Rotary Zürich-Nord",
+   "registration": "Anmeldung bis: 27.02.2027 18:30"
+  },
+  "first_seen": "20261231T022008Z",
+  "modified": "20261231T022008Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225909@rotary.ch",
+   "SUMMARY:Hyatt Apéro",
+   "LOCATION:Hotel Hyatt",
+   "URL:https://rotary-zh-nord.ch/de/agenda/show/225909",
+   "DTSTART;TZID=Europe/Zurich:20270226T173000",
+   "DTEND;TZID=Europe/Zurich:20270226T183000"
+  ]
+ },
+ "225911": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/3502252266.jpg",
+   "organiser": "Rotary Zürich-Nord",
+   "registration": "Anmeldung bis: 06.03.2027 18:30"
+  },
+  "first_seen": "20261231T022008Z",
+  "modified": "20261231T022008Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225911@rotary.ch",
+   "SUMMARY:Hyatt Apéro",
+   "LOCATION:Hotel Hyatt",
+   "URL:https://rotary-zh-nord.ch/de/agenda/show/225911",
+   "DTSTART;TZID=Europe/Zurich:20270305T173000",
+   "DTEND;TZID=Europe/Zurich:20270305T183000"
+  ]
+ },
+ "225912": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/8478569185.jpg",
+   "organiser": "Rotary Zürich-Nord",
+   "registration": "Anmeldung bis: 13.03.2027 17:30"
+  },
+  "first_seen": "20261231T022008Z",
+  "modified": "20261231T022008Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225912@rotary.ch",
+   "SUMMARY:Hyatt Apéro",
+   "LOCATION:Hotel Hyatt",
+   "URL:https://rotary-zh-nord.ch/de/agenda/show/225912",
+   "DTSTART;TZID=Europe/Zurich:20270312T173000",
+   "DTEND;TZID=Europe/Zurich:20270312T183000"
+  ]
+ },
+ "225914": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/1720621143.jpg",
+   "organiser": "Rotary Zürich-Nord",
+   "registration": "Anmeldung bis: 27.03.2027 18:30"
+  },
+  "first_seen": "20261231T022008Z",
+  "modified": "20261231T022008Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225914@rotary.ch",
+   "SUMMARY:Hyatt Apéro",
+   "LOCATION:Hotel Hyatt",
+   "URL:https://rotary-zh-nord.ch/de/agenda/show/225914",
+   "DTSTART;TZID=Europe/Zurich:20270402T173000",
+   "DTEND;TZID=Europe/Zurich:20270402T183000"
+  ]
+ },
+ "225915": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/8557480984.jpg",
+   "organiser": "Rotary Zürich-Nord",
+   "registration": "Anmeldung bis: 20.03.2027 17:30"
+  },
+  "first_seen": "20261231T022008Z",
+  "modified": "20261231T022008Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225915@rotary.ch",
+   "SUMMARY:Hyatt Apéro",
+   "LOCATION:Hotel Hyatt",
+   "URL:https://rotary-zh-nord.ch/de/agenda/show/225915",
+   "DTSTART;TZID=Europe/Zurich:20270319T173000",
+   "DTEND;TZID=Europe/Zurich:20270319T183000"
+  ]
+ },
+ "225916": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/9696176605.jpg",
+   "organiser": "Rotary Zürich-Nord",
+   "registration": ""
+  },
+  "first_seen": "20261231T022008Z",
+  "modified": "20261231T022008Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-225916@rotary.ch",
+   "SUMMARY:Kein Hyatt Apéro\\; Karfreitag",
+   "LOCATION:Hotel Hyatt",
+   "URL:https://rotary-zh-nord.ch/de/agenda/show/225916",
+   "DTSTART;TZID=Europe/Zurich:20270326T173000",
+   "DTEND;TZID=Europe/Zurich:20270326T183000"
+  ]
  }
 }
