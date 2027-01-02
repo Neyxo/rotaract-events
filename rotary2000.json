@@ -1819,5 +1819,187 @@
    "DTSTART;TZID=Europe/Zurich:20270326T173000",
    "DTEND;TZID=Europe/Zurich:20270326T183000"
   ]
+ },
+ "226070": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b37fb6cf1912.png",
+   "organiser": "Rotary Volketswil",
+   "registration": "Anmeldung bis: 14.01.2027 09:30"
+  },
+  "first_seen": "20270102T022009Z",
+  "modified": "20270102T022009Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-226070@rotary.ch",
+   "SUMMARY:Lunch mit Referat von Urs Meier: Historisches Zürich neu erleben - mit ChatGPT und Zürich 4D zu authentischen Zeitbildern",
+   "LOCATION:Parkhotel Wallberg",
+   "URL:https://rotaryvolketswil.ch/de/agenda/show/226070",
+   "DTSTART;TZID=Europe/Zurich:20270114T114500",
+   "DTEND;TZID=Europe/Zurich:20270114T134500"
+  ]
+ },
+ "226071": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b380ab32a23b.png",
+   "organiser": "Rotary Volketswil",
+   "registration": "Anmeldung bis: 21.01.2027 09:30"
+  },
+  "first_seen": "20270102T022009Z",
+  "modified": "20270102T022009Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-226071@rotary.ch",
+   "SUMMARY:Lunch und Referat: Stand und Ergebnisse zum Projekt \"be happy\" durch Allen Fuchs u. Info von Ljili zu Kommunikation neu denken im RCV",
+   "DESCRIPTION:Lunch und Referat: Stand und Ergebnisse zum Projekt \"be happy\" durch Allen Fuchs u. Info von Ljili zu Kommunikation neu denken im RCV",
+   "LOCATION:Parkhotel Wallberg",
+   "URL:https://rotaryvolketswil.ch/de/agenda/show/226071",
+   "DTSTART;TZID=Europe/Zurich:20270121T114500",
+   "DTEND;TZID=Europe/Zurich:20270121T134500"
+  ]
+ },
+ "226072": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/1828275809.png",
+   "organiser": "Rotary Volketswil",
+   "registration": "Anmeldung bis: 28.01.2027 09:30"
+  },
+  "first_seen": "20270102T022009Z",
+  "modified": "20270102T022009Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-226072@rotary.ch",
+   "SUMMARY:Plauderlunch",
+   "LOCATION:Parkhotel Wallberg",
+   "URL:https://rotaryvolketswil.ch/de/agenda/show/226072",
+   "DTSTART;TZID=Europe/Zurich:20270128T114500",
+   "DTEND;TZID=Europe/Zurich:20270128T134500"
+  ]
+ },
+ "226073": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/3120062347.png",
+   "organiser": "Rotary Volketswil",
+   "registration": "Anmeldung bis: 25.02.2027 09:30"
+  },
+  "first_seen": "20270102T022009Z",
+  "modified": "20270102T022009Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-226073@rotary.ch",
+   "SUMMARY:Plauderlunch",
+   "LOCATION:Parkhotel Wallberg",
+   "URL:https://rotaryvolketswil.ch/de/agenda/show/226073",
+   "DTSTART;TZID=Europe/Zurich:20270225T114500",
+   "DTEND;TZID=Europe/Zurich:20270225T134500"
+  ]
+ },
+ "226074": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b37fe9072203.png",
+   "organiser": "Rotary Volketswil",
+   "registration": "Anmeldung bis: 18.03.2027 09:30"
+  },
+  "first_seen": "20270102T022009Z",
+  "modified": "20270102T022009Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-226074@rotary.ch",
+   "SUMMARY:Neumitgliederanlass inkl. Mitglieder",
+   "LOCATION:Parkhotel Wallberg",
+   "URL:https://rotaryvolketswil.ch/de/agenda/show/226074",
+   "DTSTART;TZID=Europe/Zurich:20270318T114500",
+   "DTEND;TZID=Europe/Zurich:20270318T134500"
+  ]
+ },
+ "226075": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b37ffca787d1.png",
+   "organiser": "Rotary Volketswil",
+   "registration": "Anmeldung bis: 24.06.2027 09:30"
+  },
+  "first_seen": "20270102T022009Z",
+  "modified": "20270102T022009Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-226075@rotary.ch",
+   "SUMMARY:Save the date: Amts- Stabsübergabe",
+   "LOCATION:Parkhotel Wallberg",
+   "URL:https://rotaryvolketswil.ch/de/agenda/show/226075",
+   "DTSTART;TZID=Europe/Zurich:20270624T114500",
+   "DTEND;TZID=Europe/Zurich:20270624T134500"
+  ]
+ },
+ "226076": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b380169709e7.png",
+   "organiser": "Rotary Volketswil",
+   "registration": "Anmeldung bis: 03.02.2027 23:55"
+  },
+  "first_seen": "20270102T022009Z",
+  "modified": "20270102T022009Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-226076@rotary.ch",
+   "SUMMARY:Abendanlass mit Referat von Daniel Lavachy: Selgeltörn 2026",
+   "LOCATION:Parkhotel Wallberg",
+   "URL:https://rotaryvolketswil.ch/de/agenda/show/226076",
+   "DTSTART;TZID=Europe/Zurich:20270204T190000",
+   "DTEND;TZID=Europe/Zurich:20270204T223000"
+  ]
+ },
+ "226077": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b3803011317c.png",
+   "organiser": "Rotary Volketswil",
+   "registration": "Anmeldung bis: 13.05.2027 09:30"
+  },
+  "first_seen": "20270102T022009Z",
+  "modified": "20270102T022009Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-226077@rotary.ch",
+   "SUMMARY:Mitgliederversammlung",
+   "LOCATION:Parkhotel Wallberg",
+   "URL:https://rotaryvolketswil.ch/de/agenda/show/226077",
+   "DTSTART;TZID=Europe/Zurich:20270513T114500",
+   "DTEND;TZID=Europe/Zurich:20270513T134500"
+  ]
+ },
+ "226079": {
+  "detail": {
+   "description": "",
+   "image": "https://rotary2000.ch/media/cache/rotary_website_event_grid/6b38088f2f3bc.png",
+   "organiser": "Rotary Volketswil",
+   "registration": "Anmeldung bis: 18.02.2027 09:30"
+  },
+  "first_seen": "20270102T022009Z",
+  "modified": "20270102T022009Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-226079@rotary.ch",
+   "SUMMARY:Lunch mit Referat Lilly Mucibabic: Klassifikationsvortrag",
+   "DESCRIPTION:Ich verbinde Handwerk mit dem Blick fürs Ganze – und schaffe so Mehrwert für Fortschritt und Entwicklung. Kommunikation ist mehr als nur Sprache – ob in Wort\\, Bild oder Ton. Kommunikation ist Erfahrung – Lebenserfahrung.   Quelle: www.lillymucibabic.ch",
+   "LOCATION:Parkhotel Wallberg",
+   "URL:https://rotaryvolketswil.ch/de/agenda/show/226079",
+   "DTSTART;TZID=Europe/Zurich:20270218T114500",
+   "DTEND;TZID=Europe/Zurich:20270218T134500"
+  ]
  }
 }

@@ -423,13 +423,13 @@
    "registration": "Anmeldung bis: 12.01.2027 12:00"
   },
   "first_seen": "20261118T101703Z",
-  "modified": "20261118T101703Z",
-  "sequence": 0,
+  "modified": "20270102T022009Z",
+  "sequence": 1,
   "status": "active",
   "vevent": [
    "UID:polaris-220154@rotary.ch",
    "SUMMARY:Conférence: Neuro-responsabilité : qui prend soin de notre intelligence ?",
-   "DESCRIPTION:Après la responsabilité sociale et environnementale\\, les organisations devront-elles répondre de leur impact sur le cerveau humain ? Jean-Jacques et Jean-Mathieu Martin présenteront cette vision de la neuro-responsabilité etillustreront comment\\nBrainCore\\n\\, à travers ses approches d'analyse neurocog...",
+   "DESCRIPTION:Après la responsabilité sociale et environnementale\\, les organisations devront-elles répondre de leur impact sur le cerveau humain ? Jean-Jacques et Jean-Mathieu Martin présenteront cette vision de la neuro-responsabilité et illustreront comment\\nBrainCore\\n\\, à travers ses approches d'analyse neuroco...",
    "LOCATION:Hôtellerie de Châtonneyre",
    "URL:https://vevey-montreux-riviera.rotary1990.ch/de/agenda/show/220154",
    "DTSTART;TZID=Europe/Zurich:20270113T180000",
@@ -710,7 +710,7 @@
    "description": "",
    "image": "",
    "organiser": "Rotary Köniz",
-   "registration": "Anmeldung bis: 01.01.2027 21:00"
+   "registration": ""
   },
   "first_seen": "20261120T100711Z",
   "modified": "20261120T100711Z",

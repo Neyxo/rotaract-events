@@ -418,5 +418,26 @@
    "LOCATION:Opernhaus Christmas Market",
    "CATEGORIES:Rotaract"
   ]
+ },
+ "226002": {
+  "detail": {
+   "description": "Luigi Bruno leads the Security and Privacy Technical Program Management team at Google DeepMind and lectures on AI Regulation and Ethics at the Lucerne University of Applied Sciences and Arts. \n\nHis path to AI wasn't typical. He started his career in legal M&A before moving into security and privacy roles at Deloitte and IKEA. \n\nWithin the Rotary Family, Luigi co-founded and led the RAC Zurich International, and has been a member of the Rotary Club of Malmö International since 2021",
+   "image": "https://zurich-international.rotaract.ch/en/media/cache/resolve/rotary_website_content_grid_images/rc/AA34KfjN/6b379471307e9.jpeg?filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B0%5D=0&filters%5Bfocus_point_crop%5D%5Bfocus%5D%5B1%5D=0&v=1.07",
+   "registration": "Registration until: Monday, January 25, 2027 at 7:00 PM\n\nMax. number of participants: 1000"
+  },
+  "first_seen": "20270102T022009Z",
+  "modified": "20270102T022009Z",
+  "sequence": 0,
+  "status": "active",
+  "vevent": [
+   "UID:polaris-226002@rotary.ch",
+   "SUMMARY:AI Ethics and Regulation with Luigi Bruno",
+   "DESCRIPTION:",
+   "URL:https://zurich-international.rotaract.ch/en/agenda/show/226002",
+   "DTSTART;TZID=Europe/Zurich:20270126T190000",
+   "DTEND;TZID=Europe/Zurich:20270126T220000",
+   "LOCATION:Blaue Ente\\, Kulturareal Mühle Tiefenbrunnen\\, Seefeldstrasse 223\\, 8008 Zürich",
+   "CATEGORIES:Rotaract"
+  ]
  }
 }
